@@ -250,6 +250,7 @@ def normalize_name(value: str) -> str:
     )
 
 
+
 def build_character_index(
     characters: list[dict[str, Any]]
 ) -> tuple[dict[str, int], dict[str, int]]:
@@ -270,11 +271,16 @@ def build_character_index(
         if not normalized:
             continue
 
-        exact_index[normalized] = character_id
-        normalized_names[normalized] = character_id
+        # Если имена повторяются, выбираем персонажа
+        # с наименьшим ID — основную запись.
+        if (
+            normalized not in exact_index
+            or character_id < exact_index[normalized]
+        ):
+            exact_index[normalized] = character_id
+            normalized_names[normalized] = character_id
 
     return exact_index, normalized_names
-
 
 def find_character_id(
     name: str,
