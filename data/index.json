@@ -1,9 +1,11 @@
 {
   "source": "https://rickandmortyapi.com/api",
-  "generated_at": "2026-12-27T21:32:39+00:00",
+  "episodes_source": "TMDB",
+  "tmdb_show_id": 60625,
+  "generated_at": "2026-12-28T09:53:00+00:00",
   "counts": {
     "character": 826,
-    "episode": 51,
+    "episode": 91,
     "location": 126
   },
   "files": {

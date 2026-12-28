@@ -1,6 +1,6 @@
 {
   "info": {
-    "count": 51
+    "count": 91
   },
   "results": [
     {
@@ -1778,6 +1778,366 @@
       ],
       "url": "https://rickandmortyapi.com/api/episode/51",
       "created": "2021-10-15T17:00:24.105Z"
+    },
+    {
+      "id": 3891529,
+      "name": "Solaricks",
+      "air_date": "2022-09-04",
+      "episode": "S06E01",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/6/episode/1",
+      "created": ""
+    },
+    {
+      "id": 3891525,
+      "name": "Rick: A Mort Well Lived",
+      "air_date": "2022-09-11",
+      "episode": "S06E02",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/6/episode/2",
+      "created": ""
+    },
+    {
+      "id": 3854678,
+      "name": "Bethic Twinstinct",
+      "air_date": "2022-09-18",
+      "episode": "S06E03",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/6/episode/3",
+      "created": ""
+    },
+    {
+      "id": 3891527,
+      "name": "Night Family",
+      "air_date": "2022-09-25",
+      "episode": "S06E04",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/6/episode/4",
+      "created": ""
+    },
+    {
+      "id": 3891511,
+      "name": "Final DeSmithation",
+      "air_date": "2022-10-02",
+      "episode": "S06E05",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/6/episode/5",
+      "created": ""
+    },
+    {
+      "id": 3891531,
+      "name": "JuRicksic Mort",
+      "air_date": "2022-10-09",
+      "episode": "S06E06",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/6/episode/6",
+      "created": ""
+    },
+    {
+      "id": 3891510,
+      "name": "Full Meta Jackrick",
+      "air_date": "2022-11-20",
+      "episode": "S06E07",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/6/episode/7",
+      "created": ""
+    },
+    {
+      "id": 3891530,
+      "name": "Analyze Piss",
+      "air_date": "2022-11-27",
+      "episode": "S06E08",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/6/episode/8",
+      "created": ""
+    },
+    {
+      "id": 3891528,
+      "name": "A Rick in King Mortur's Mort",
+      "air_date": "2022-12-04",
+      "episode": "S06E09",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/6/episode/9",
+      "created": ""
+    },
+    {
+      "id": 3891509,
+      "name": "Ricktional Mortpoon's Rickmas Mortcation",
+      "air_date": "2022-12-11",
+      "episode": "S06E10",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/6/episode/10",
+      "created": ""
+    },
+    {
+      "id": 4678377,
+      "name": "How Poopy Got His Poop Back",
+      "air_date": "2023-10-15",
+      "episode": "S07E01",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/7/episode/1",
+      "created": ""
+    },
+    {
+      "id": 4694201,
+      "name": "The Jerrick Trap",
+      "air_date": "2023-10-22",
+      "episode": "S07E02",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/7/episode/2",
+      "created": ""
+    },
+    {
+      "id": 4694202,
+      "name": "Air Force Wong",
+      "air_date": "2023-10-29",
+      "episode": "S07E03",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/7/episode/3",
+      "created": ""
+    },
+    {
+      "id": 4694203,
+      "name": "That's Amorte",
+      "air_date": "2023-11-05",
+      "episode": "S07E04",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/7/episode/4",
+      "created": ""
+    },
+    {
+      "id": 4694204,
+      "name": "Unmortricken",
+      "air_date": "2023-11-12",
+      "episode": "S07E05",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/7/episode/5",
+      "created": ""
+    },
+    {
+      "id": 4694205,
+      "name": "Rickfending Your Mort",
+      "air_date": "2023-11-19",
+      "episode": "S07E06",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/7/episode/6",
+      "created": ""
+    },
+    {
+      "id": 4694207,
+      "name": "Wet Kuat Amortican Summer",
+      "air_date": "2023-11-26",
+      "episode": "S07E07",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/7/episode/7",
+      "created": ""
+    },
+    {
+      "id": 4694208,
+      "name": "Rise of the Numbericons: The Movie",
+      "air_date": "2023-12-03",
+      "episode": "S07E08",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/7/episode/8",
+      "created": ""
+    },
+    {
+      "id": 4694209,
+      "name": "Mort: Ragnarick",
+      "air_date": "2023-12-10",
+      "episode": "S07E09",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/7/episode/9",
+      "created": ""
+    },
+    {
+      "id": 4694210,
+      "name": "Fear No Mort",
+      "air_date": "2023-12-17",
+      "episode": "S07E10",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/7/episode/10",
+      "created": ""
+    },
+    {
+      "id": 6085790,
+      "name": "Summer of All Fears",
+      "air_date": "2025-05-25",
+      "episode": "S08E01",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/8/episode/1",
+      "created": ""
+    },
+    {
+      "id": 6122200,
+      "name": "Valkyrick",
+      "air_date": "2025-06-01",
+      "episode": "S08E02",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/8/episode/2",
+      "created": ""
+    },
+    {
+      "id": 6122201,
+      "name": "The Rick, the Mort & the Ugly",
+      "air_date": "2025-06-08",
+      "episode": "S08E03",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/8/episode/3",
+      "created": ""
+    },
+    {
+      "id": 6122203,
+      "name": "The Last Temptation of Jerry",
+      "air_date": "2025-06-15",
+      "episode": "S08E04",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/8/episode/4",
+      "created": ""
+    },
+    {
+      "id": 6122204,
+      "name": "Cryo Mort a Rickver",
+      "air_date": "2025-06-22",
+      "episode": "S08E05",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/8/episode/5",
+      "created": ""
+    },
+    {
+      "id": 6122205,
+      "name": "The CuRicksous Case of Bethjamin Button",
+      "air_date": "2025-06-29",
+      "episode": "S08E06",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/8/episode/6",
+      "created": ""
+    },
+    {
+      "id": 6122207,
+      "name": "Ricker than Fiction",
+      "air_date": "2025-07-06",
+      "episode": "S08E07",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/8/episode/7",
+      "created": ""
+    },
+    {
+      "id": 6122208,
+      "name": "Nomortland",
+      "air_date": "2025-07-13",
+      "episode": "S08E08",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/8/episode/8",
+      "created": ""
+    },
+    {
+      "id": 6122209,
+      "name": "Morty Daddy",
+      "air_date": "2025-07-20",
+      "episode": "S08E09",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/8/episode/9",
+      "created": ""
+    },
+    {
+      "id": 6122210,
+      "name": "Hot Rick",
+      "air_date": "2025-07-27",
+      "episode": "S08E10",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/8/episode/10",
+      "created": ""
+    },
+    {
+      "id": 7027105,
+      "name": "There's Something About Morty",
+      "air_date": "2026-05-24",
+      "episode": "S09E01",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/9/episode/1",
+      "created": ""
+    },
+    {
+      "id": 7045602,
+      "name": "Ricks Days, Seven Nights",
+      "air_date": "2026-05-31",
+      "episode": "S09E02",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/9/episode/2",
+      "created": ""
+    },
+    {
+      "id": 7045603,
+      "name": "Rick Fu Hustle",
+      "air_date": "2026-06-07",
+      "episode": "S09E03",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/9/episode/3",
+      "created": ""
+    },
+    {
+      "id": 7045604,
+      "name": "A Ricker Runs Through It",
+      "air_date": "2026-06-14",
+      "episode": "S09E04",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/9/episode/4",
+      "created": ""
+    },
+    {
+      "id": 7045605,
+      "name": "Jer Bud",
+      "air_date": "2026-06-21",
+      "episode": "S09E05",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/9/episode/5",
+      "created": ""
+    },
+    {
+      "id": 7045607,
+      "name": "Erickerhead",
+      "air_date": "2026-06-28",
+      "episode": "S09E06",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/9/episode/6",
+      "created": ""
+    },
+    {
+      "id": 7045608,
+      "name": "Mortgully: The Last Rickforest",
+      "air_date": "2026-07-05",
+      "episode": "S09E07",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/9/episode/7",
+      "created": ""
+    },
+    {
+      "id": 7045609,
+      "name": "Rickuiem Mort a Dream",
+      "air_date": "2026-07-12",
+      "episode": "S09E08",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/9/episode/8",
+      "created": ""
+    },
+    {
+      "id": 7045611,
+      "name": "Salute Your Morts",
+      "air_date": "2026-07-19",
+      "episode": "S09E09",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/9/episode/9",
+      "created": ""
+    },
+    {
+      "id": 7045613,
+      "name": "Field of Dreams",
+      "air_date": "2026-07-26",
+      "episode": "S09E10",
+      "characters": [],
+      "url": "https://www.themoviedb.org/tv/60625/season/9/episode/10",
+      "created": ""
     }
   ]
 }
