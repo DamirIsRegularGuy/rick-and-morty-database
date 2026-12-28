@@ -1,6 +1,6 @@
 {
   "info": {
-    "count": 972
+    "count": 942
   },
   "results": [
     {
@@ -80,7 +80,37 @@
         "https://rickandmortyapi.com/api/episode/3891528",
         "https://rickandmortyapi.com/api/episode/3891529",
         "https://rickandmortyapi.com/api/episode/3891530",
-        "https://rickandmortyapi.com/api/episode/3891531"
+        "https://rickandmortyapi.com/api/episode/3891531",
+        "https://rickandmortyapi.com/api/episode/4678377",
+        "https://rickandmortyapi.com/api/episode/4694201",
+        "https://rickandmortyapi.com/api/episode/4694202",
+        "https://rickandmortyapi.com/api/episode/4694203",
+        "https://rickandmortyapi.com/api/episode/4694204",
+        "https://rickandmortyapi.com/api/episode/4694205",
+        "https://rickandmortyapi.com/api/episode/4694207",
+        "https://rickandmortyapi.com/api/episode/4694208",
+        "https://rickandmortyapi.com/api/episode/4694209",
+        "https://rickandmortyapi.com/api/episode/4694210",
+        "https://rickandmortyapi.com/api/episode/6085790",
+        "https://rickandmortyapi.com/api/episode/6122200",
+        "https://rickandmortyapi.com/api/episode/6122201",
+        "https://rickandmortyapi.com/api/episode/6122203",
+        "https://rickandmortyapi.com/api/episode/6122204",
+        "https://rickandmortyapi.com/api/episode/6122205",
+        "https://rickandmortyapi.com/api/episode/6122207",
+        "https://rickandmortyapi.com/api/episode/6122208",
+        "https://rickandmortyapi.com/api/episode/6122209",
+        "https://rickandmortyapi.com/api/episode/6122210",
+        "https://rickandmortyapi.com/api/episode/7027105",
+        "https://rickandmortyapi.com/api/episode/7045602",
+        "https://rickandmortyapi.com/api/episode/7045603",
+        "https://rickandmortyapi.com/api/episode/7045604",
+        "https://rickandmortyapi.com/api/episode/7045605",
+        "https://rickandmortyapi.com/api/episode/7045607",
+        "https://rickandmortyapi.com/api/episode/7045608",
+        "https://rickandmortyapi.com/api/episode/7045609",
+        "https://rickandmortyapi.com/api/episode/7045611",
+        "https://rickandmortyapi.com/api/episode/7045613"
       ],
       "url": "https://rickandmortyapi.com/api/character/1",
       "created": "2017-11-04T18:48:46.250Z"
@@ -152,7 +182,47 @@
         "https://rickandmortyapi.com/api/episode/48",
         "https://rickandmortyapi.com/api/episode/49",
         "https://rickandmortyapi.com/api/episode/50",
-        "https://rickandmortyapi.com/api/episode/51"
+        "https://rickandmortyapi.com/api/episode/51",
+        "https://rickandmortyapi.com/api/episode/3854678",
+        "https://rickandmortyapi.com/api/episode/3891509",
+        "https://rickandmortyapi.com/api/episode/3891510",
+        "https://rickandmortyapi.com/api/episode/3891511",
+        "https://rickandmortyapi.com/api/episode/3891525",
+        "https://rickandmortyapi.com/api/episode/3891527",
+        "https://rickandmortyapi.com/api/episode/3891528",
+        "https://rickandmortyapi.com/api/episode/3891529",
+        "https://rickandmortyapi.com/api/episode/3891530",
+        "https://rickandmortyapi.com/api/episode/3891531",
+        "https://rickandmortyapi.com/api/episode/4678377",
+        "https://rickandmortyapi.com/api/episode/4694201",
+        "https://rickandmortyapi.com/api/episode/4694202",
+        "https://rickandmortyapi.com/api/episode/4694203",
+        "https://rickandmortyapi.com/api/episode/4694204",
+        "https://rickandmortyapi.com/api/episode/4694205",
+        "https://rickandmortyapi.com/api/episode/4694207",
+        "https://rickandmortyapi.com/api/episode/4694208",
+        "https://rickandmortyapi.com/api/episode/4694209",
+        "https://rickandmortyapi.com/api/episode/4694210",
+        "https://rickandmortyapi.com/api/episode/6085790",
+        "https://rickandmortyapi.com/api/episode/6122200",
+        "https://rickandmortyapi.com/api/episode/6122201",
+        "https://rickandmortyapi.com/api/episode/6122203",
+        "https://rickandmortyapi.com/api/episode/6122204",
+        "https://rickandmortyapi.com/api/episode/6122205",
+        "https://rickandmortyapi.com/api/episode/6122207",
+        "https://rickandmortyapi.com/api/episode/6122208",
+        "https://rickandmortyapi.com/api/episode/6122209",
+        "https://rickandmortyapi.com/api/episode/6122210",
+        "https://rickandmortyapi.com/api/episode/7027105",
+        "https://rickandmortyapi.com/api/episode/7045602",
+        "https://rickandmortyapi.com/api/episode/7045603",
+        "https://rickandmortyapi.com/api/episode/7045604",
+        "https://rickandmortyapi.com/api/episode/7045605",
+        "https://rickandmortyapi.com/api/episode/7045607",
+        "https://rickandmortyapi.com/api/episode/7045608",
+        "https://rickandmortyapi.com/api/episode/7045609",
+        "https://rickandmortyapi.com/api/episode/7045611",
+        "https://rickandmortyapi.com/api/episode/7045613"
       ],
       "url": "https://rickandmortyapi.com/api/character/2",
       "created": "2017-11-04T18:50:21.651Z"
@@ -215,7 +285,47 @@
         "https://rickandmortyapi.com/api/episode/47",
         "https://rickandmortyapi.com/api/episode/48",
         "https://rickandmortyapi.com/api/episode/49",
-        "https://rickandmortyapi.com/api/episode/51"
+        "https://rickandmortyapi.com/api/episode/51",
+        "https://rickandmortyapi.com/api/episode/3854678",
+        "https://rickandmortyapi.com/api/episode/3891509",
+        "https://rickandmortyapi.com/api/episode/3891510",
+        "https://rickandmortyapi.com/api/episode/3891511",
+        "https://rickandmortyapi.com/api/episode/3891525",
+        "https://rickandmortyapi.com/api/episode/3891527",
+        "https://rickandmortyapi.com/api/episode/3891528",
+        "https://rickandmortyapi.com/api/episode/3891529",
+        "https://rickandmortyapi.com/api/episode/3891530",
+        "https://rickandmortyapi.com/api/episode/3891531",
+        "https://rickandmortyapi.com/api/episode/4678377",
+        "https://rickandmortyapi.com/api/episode/4694201",
+        "https://rickandmortyapi.com/api/episode/4694202",
+        "https://rickandmortyapi.com/api/episode/4694203",
+        "https://rickandmortyapi.com/api/episode/4694204",
+        "https://rickandmortyapi.com/api/episode/4694205",
+        "https://rickandmortyapi.com/api/episode/4694207",
+        "https://rickandmortyapi.com/api/episode/4694208",
+        "https://rickandmortyapi.com/api/episode/4694209",
+        "https://rickandmortyapi.com/api/episode/4694210",
+        "https://rickandmortyapi.com/api/episode/6085790",
+        "https://rickandmortyapi.com/api/episode/6122200",
+        "https://rickandmortyapi.com/api/episode/6122201",
+        "https://rickandmortyapi.com/api/episode/6122203",
+        "https://rickandmortyapi.com/api/episode/6122204",
+        "https://rickandmortyapi.com/api/episode/6122205",
+        "https://rickandmortyapi.com/api/episode/6122207",
+        "https://rickandmortyapi.com/api/episode/6122208",
+        "https://rickandmortyapi.com/api/episode/6122209",
+        "https://rickandmortyapi.com/api/episode/6122210",
+        "https://rickandmortyapi.com/api/episode/7027105",
+        "https://rickandmortyapi.com/api/episode/7045602",
+        "https://rickandmortyapi.com/api/episode/7045603",
+        "https://rickandmortyapi.com/api/episode/7045604",
+        "https://rickandmortyapi.com/api/episode/7045605",
+        "https://rickandmortyapi.com/api/episode/7045607",
+        "https://rickandmortyapi.com/api/episode/7045608",
+        "https://rickandmortyapi.com/api/episode/7045609",
+        "https://rickandmortyapi.com/api/episode/7045611",
+        "https://rickandmortyapi.com/api/episode/7045613"
       ],
       "url": "https://rickandmortyapi.com/api/character/3",
       "created": "2017-11-04T19:09:56.428Z"
@@ -278,7 +388,47 @@
         "https://rickandmortyapi.com/api/episode/47",
         "https://rickandmortyapi.com/api/episode/48",
         "https://rickandmortyapi.com/api/episode/49",
-        "https://rickandmortyapi.com/api/episode/51"
+        "https://rickandmortyapi.com/api/episode/51",
+        "https://rickandmortyapi.com/api/episode/3854678",
+        "https://rickandmortyapi.com/api/episode/3891509",
+        "https://rickandmortyapi.com/api/episode/3891510",
+        "https://rickandmortyapi.com/api/episode/3891511",
+        "https://rickandmortyapi.com/api/episode/3891525",
+        "https://rickandmortyapi.com/api/episode/3891527",
+        "https://rickandmortyapi.com/api/episode/3891528",
+        "https://rickandmortyapi.com/api/episode/3891529",
+        "https://rickandmortyapi.com/api/episode/3891530",
+        "https://rickandmortyapi.com/api/episode/3891531",
+        "https://rickandmortyapi.com/api/episode/4678377",
+        "https://rickandmortyapi.com/api/episode/4694201",
+        "https://rickandmortyapi.com/api/episode/4694202",
+        "https://rickandmortyapi.com/api/episode/4694203",
+        "https://rickandmortyapi.com/api/episode/4694204",
+        "https://rickandmortyapi.com/api/episode/4694205",
+        "https://rickandmortyapi.com/api/episode/4694207",
+        "https://rickandmortyapi.com/api/episode/4694208",
+        "https://rickandmortyapi.com/api/episode/4694209",
+        "https://rickandmortyapi.com/api/episode/4694210",
+        "https://rickandmortyapi.com/api/episode/6085790",
+        "https://rickandmortyapi.com/api/episode/6122200",
+        "https://rickandmortyapi.com/api/episode/6122201",
+        "https://rickandmortyapi.com/api/episode/6122203",
+        "https://rickandmortyapi.com/api/episode/6122204",
+        "https://rickandmortyapi.com/api/episode/6122205",
+        "https://rickandmortyapi.com/api/episode/6122207",
+        "https://rickandmortyapi.com/api/episode/6122208",
+        "https://rickandmortyapi.com/api/episode/6122209",
+        "https://rickandmortyapi.com/api/episode/6122210",
+        "https://rickandmortyapi.com/api/episode/7027105",
+        "https://rickandmortyapi.com/api/episode/7045602",
+        "https://rickandmortyapi.com/api/episode/7045603",
+        "https://rickandmortyapi.com/api/episode/7045604",
+        "https://rickandmortyapi.com/api/episode/7045605",
+        "https://rickandmortyapi.com/api/episode/7045607",
+        "https://rickandmortyapi.com/api/episode/7045608",
+        "https://rickandmortyapi.com/api/episode/7045609",
+        "https://rickandmortyapi.com/api/episode/7045611",
+        "https://rickandmortyapi.com/api/episode/7045613"
       ],
       "url": "https://rickandmortyapi.com/api/character/4",
       "created": "2017-11-04T19:22:43.665Z"
@@ -338,7 +488,47 @@
         "https://rickandmortyapi.com/api/episode/48",
         "https://rickandmortyapi.com/api/episode/49",
         "https://rickandmortyapi.com/api/episode/50",
-        "https://rickandmortyapi.com/api/episode/51"
+        "https://rickandmortyapi.com/api/episode/51",
+        "https://rickandmortyapi.com/api/episode/3854678",
+        "https://rickandmortyapi.com/api/episode/3891509",
+        "https://rickandmortyapi.com/api/episode/3891510",
+        "https://rickandmortyapi.com/api/episode/3891511",
+        "https://rickandmortyapi.com/api/episode/3891525",
+        "https://rickandmortyapi.com/api/episode/3891527",
+        "https://rickandmortyapi.com/api/episode/3891528",
+        "https://rickandmortyapi.com/api/episode/3891529",
+        "https://rickandmortyapi.com/api/episode/3891530",
+        "https://rickandmortyapi.com/api/episode/3891531",
+        "https://rickandmortyapi.com/api/episode/4678377",
+        "https://rickandmortyapi.com/api/episode/4694201",
+        "https://rickandmortyapi.com/api/episode/4694202",
+        "https://rickandmortyapi.com/api/episode/4694203",
+        "https://rickandmortyapi.com/api/episode/4694204",
+        "https://rickandmortyapi.com/api/episode/4694205",
+        "https://rickandmortyapi.com/api/episode/4694207",
+        "https://rickandmortyapi.com/api/episode/4694208",
+        "https://rickandmortyapi.com/api/episode/4694209",
+        "https://rickandmortyapi.com/api/episode/4694210",
+        "https://rickandmortyapi.com/api/episode/6085790",
+        "https://rickandmortyapi.com/api/episode/6122200",
+        "https://rickandmortyapi.com/api/episode/6122201",
+        "https://rickandmortyapi.com/api/episode/6122203",
+        "https://rickandmortyapi.com/api/episode/6122204",
+        "https://rickandmortyapi.com/api/episode/6122205",
+        "https://rickandmortyapi.com/api/episode/6122207",
+        "https://rickandmortyapi.com/api/episode/6122208",
+        "https://rickandmortyapi.com/api/episode/6122209",
+        "https://rickandmortyapi.com/api/episode/6122210",
+        "https://rickandmortyapi.com/api/episode/7027105",
+        "https://rickandmortyapi.com/api/episode/7045602",
+        "https://rickandmortyapi.com/api/episode/7045603",
+        "https://rickandmortyapi.com/api/episode/7045604",
+        "https://rickandmortyapi.com/api/episode/7045605",
+        "https://rickandmortyapi.com/api/episode/7045607",
+        "https://rickandmortyapi.com/api/episode/7045608",
+        "https://rickandmortyapi.com/api/episode/7045609",
+        "https://rickandmortyapi.com/api/episode/7045611",
+        "https://rickandmortyapi.com/api/episode/7045613"
       ],
       "url": "https://rickandmortyapi.com/api/character/5",
       "created": "2017-11-04T19:26:56.301Z"
@@ -1291,9 +1481,11 @@
         "https://rickandmortyapi.com/api/episode/21",
         "https://rickandmortyapi.com/api/episode/22",
         "https://rickandmortyapi.com/api/episode/26",
-        "https://rickandmortyapi.com/api/episode/37",
         "https://rickandmortyapi.com/api/episode/49",
-        "https://rickandmortyapi.com/api/episode/51"
+        "https://rickandmortyapi.com/api/episode/51",
+        "https://rickandmortyapi.com/api/episode/4678377",
+        "https://rickandmortyapi.com/api/episode/4694205",
+        "https://rickandmortyapi.com/api/episode/6122200"
       ],
       "url": "https://rickandmortyapi.com/api/character/47",
       "created": "2017-11-05T11:13:36.018Z"
@@ -2344,7 +2536,9 @@
       "episode": [
         "https://rickandmortyapi.com/api/episode/22",
         "https://rickandmortyapi.com/api/episode/51",
-        "https://rickandmortyapi.com/api/episode/4694204"
+        "https://rickandmortyapi.com/api/episode/3891529",
+        "https://rickandmortyapi.com/api/episode/4694204",
+        "https://rickandmortyapi.com/api/episode/4694210"
       ],
       "url": "https://rickandmortyapi.com/api/character/94",
       "created": "2017-12-01T11:49:43.929Z"
@@ -3306,7 +3500,9 @@
       "image": "https://rickandmortyapi.com/api/character/avatar/137.jpeg",
       "episode": [
         "https://rickandmortyapi.com/api/episode/26",
-        "https://rickandmortyapi.com/api/episode/49"
+        "https://rickandmortyapi.com/api/episode/49",
+        "https://rickandmortyapi.com/api/episode/3891527",
+        "https://rickandmortyapi.com/api/episode/4694201"
       ],
       "url": "https://rickandmortyapi.com/api/character/137",
       "created": "2017-12-27T18:14:57.885Z"
@@ -4242,10 +4438,7 @@
       "episode": [
         "https://rickandmortyapi.com/api/episode/1",
         "https://rickandmortyapi.com/api/episode/4",
-        "https://rickandmortyapi.com/api/episode/6",
-        "https://rickandmortyapi.com/api/episode/11",
-        "https://rickandmortyapi.com/api/episode/27",
-        "https://rickandmortyapi.com/api/episode/32"
+        "https://rickandmortyapi.com/api/episode/6"
       ],
       "url": "https://rickandmortyapi.com/api/character/179",
       "created": "2017-12-29T18:34:37.806Z"
@@ -4994,7 +5187,8 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/212.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/16"
+        "https://rickandmortyapi.com/api/episode/16",
+        "https://rickandmortyapi.com/api/episode/4694208"
       ],
       "url": "https://rickandmortyapi.com/api/character/212",
       "created": "2017-12-30T14:19:10.419Z"
@@ -5394,7 +5588,8 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/230.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/7"
+        "https://rickandmortyapi.com/api/episode/7",
+        "https://rickandmortyapi.com/api/episode/6122209"
       ],
       "url": "https://rickandmortyapi.com/api/character/230",
       "created": "2017-12-30T16:20:51.391Z"
@@ -5596,8 +5791,10 @@
         "https://rickandmortyapi.com/api/episode/2",
         "https://rickandmortyapi.com/api/episode/4",
         "https://rickandmortyapi.com/api/episode/6",
-        "https://rickandmortyapi.com/api/episode/22",
-        "https://rickandmortyapi.com/api/episode/27"
+        "https://rickandmortyapi.com/api/episode/3891530",
+        "https://rickandmortyapi.com/api/episode/3891531",
+        "https://rickandmortyapi.com/api/episode/4694208",
+        "https://rickandmortyapi.com/api/episode/7045609"
       ],
       "url": "https://rickandmortyapi.com/api/character/239",
       "created": "2017-12-30T17:42:11.894Z"
@@ -5727,7 +5924,10 @@
         "https://rickandmortyapi.com/api/episode/30",
         "https://rickandmortyapi.com/api/episode/31",
         "https://rickandmortyapi.com/api/episode/34",
-        "https://rickandmortyapi.com/api/episode/51"
+        "https://rickandmortyapi.com/api/episode/51",
+        "https://rickandmortyapi.com/api/episode/4694210",
+        "https://rickandmortyapi.com/api/episode/6122210",
+        "https://rickandmortyapi.com/api/episode/7045613"
       ],
       "url": "https://rickandmortyapi.com/api/character/244",
       "created": "2017-12-30T18:03:48.054Z"
@@ -5890,7 +6090,8 @@
         "https://rickandmortyapi.com/api/episode/11",
         "https://rickandmortyapi.com/api/episode/25",
         "https://rickandmortyapi.com/api/episode/29",
-        "https://rickandmortyapi.com/api/episode/36"
+        "https://rickandmortyapi.com/api/episode/36",
+        "https://rickandmortyapi.com/api/episode/4694207"
       ],
       "url": "https://rickandmortyapi.com/api/character/251",
       "created": "2017-12-31T12:46:54.095Z"
@@ -6022,7 +6223,16 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/257.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/13"
+        "https://rickandmortyapi.com/api/episode/13",
+        "https://rickandmortyapi.com/api/episode/4694203",
+        "https://rickandmortyapi.com/api/episode/4694205",
+        "https://rickandmortyapi.com/api/episode/4694207",
+        "https://rickandmortyapi.com/api/episode/4694208",
+        "https://rickandmortyapi.com/api/episode/6122200",
+        "https://rickandmortyapi.com/api/episode/6122203",
+        "https://rickandmortyapi.com/api/episode/6122204",
+        "https://rickandmortyapi.com/api/episode/6122207",
+        "https://rickandmortyapi.com/api/episode/6122208"
       ],
       "url": "https://rickandmortyapi.com/api/character/257",
       "created": "2017-12-31T13:23:47.704Z"
@@ -6333,7 +6543,8 @@
       "episode": [
         "https://rickandmortyapi.com/api/episode/1",
         "https://rickandmortyapi.com/api/episode/5",
-        "https://rickandmortyapi.com/api/episode/6"
+        "https://rickandmortyapi.com/api/episode/6",
+        "https://rickandmortyapi.com/api/episode/6085790"
       ],
       "url": "https://rickandmortyapi.com/api/character/271",
       "created": "2017-12-31T14:08:43.602Z"
@@ -7587,7 +7798,8 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/327.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/11"
+        "https://rickandmortyapi.com/api/episode/11",
+        "https://rickandmortyapi.com/api/episode/4694204"
       ],
       "url": "https://rickandmortyapi.com/api/character/327",
       "created": "2018-01-10T16:13:26.380Z"
@@ -8253,7 +8465,8 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/356.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/3"
+        "https://rickandmortyapi.com/api/episode/3",
+        "https://rickandmortyapi.com/api/episode/4694205"
       ],
       "url": "https://rickandmortyapi.com/api/character/356",
       "created": "2018-01-10T18:07:03.215Z"
@@ -8616,7 +8829,8 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/372.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/14"
+        "https://rickandmortyapi.com/api/episode/14",
+        "https://rickandmortyapi.com/api/episode/4694202"
       ],
       "url": "https://rickandmortyapi.com/api/character/372",
       "created": "2018-01-10T19:20:50.211Z"
@@ -10262,7 +10476,8 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/446.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/13"
+        "https://rickandmortyapi.com/api/episode/13",
+        "https://rickandmortyapi.com/api/episode/3854678"
       ],
       "url": "https://rickandmortyapi.com/api/character/446",
       "created": "2018-05-01T13:11:26.665Z"
@@ -13322,7 +13537,6 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/585.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/21",
         "https://rickandmortyapi.com/api/episode/36"
       ],
       "url": "https://rickandmortyapi.com/api/character/585",
@@ -13831,7 +14045,8 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/608.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/37"
+        "https://rickandmortyapi.com/api/episode/37",
+        "https://rickandmortyapi.com/api/episode/3891510"
       ],
       "url": "https://rickandmortyapi.com/api/character/608",
       "created": "2020-08-06T12:36:05.897Z"
@@ -14183,7 +14398,6 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/624.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/2",
         "https://rickandmortyapi.com/api/episode/37"
       ],
       "url": "https://rickandmortyapi.com/api/character/624",
@@ -14206,7 +14420,8 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/625.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/37"
+        "https://rickandmortyapi.com/api/episode/37",
+        "https://rickandmortyapi.com/api/episode/3891510"
       ],
       "url": "https://rickandmortyapi.com/api/character/625",
       "created": "2020-08-06T16:24:53.547Z"
@@ -15242,7 +15457,8 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/672.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/42"
+        "https://rickandmortyapi.com/api/episode/42",
+        "https://rickandmortyapi.com/api/episode/3891530"
       ],
       "url": "https://rickandmortyapi.com/api/character/672",
       "created": "2021-10-16T11:55:58.042Z"
@@ -18640,8 +18856,8 @@
       "created": "2021-11-02T17:24:37.458Z"
     },
     {
-      "id": 1770923316,
-      "name": "Morty Smith (voice)",
+      "id": 1555493855,
+      "name": "Amortycan Grickfitti",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -18654,295 +18870,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/3854678",
-        "https://rickandmortyapi.com/api/episode/3891509",
-        "https://rickandmortyapi.com/api/episode/3891510",
-        "https://rickandmortyapi.com/api/episode/3891511",
-        "https://rickandmortyapi.com/api/episode/3891525",
-        "https://rickandmortyapi.com/api/episode/3891527",
-        "https://rickandmortyapi.com/api/episode/3891528",
-        "https://rickandmortyapi.com/api/episode/3891529",
-        "https://rickandmortyapi.com/api/episode/3891530",
-        "https://rickandmortyapi.com/api/episode/3891531",
-        "https://rickandmortyapi.com/api/episode/4678377",
-        "https://rickandmortyapi.com/api/episode/4694201",
-        "https://rickandmortyapi.com/api/episode/4694202",
-        "https://rickandmortyapi.com/api/episode/4694203",
-        "https://rickandmortyapi.com/api/episode/4694204",
-        "https://rickandmortyapi.com/api/episode/4694205",
-        "https://rickandmortyapi.com/api/episode/4694207",
-        "https://rickandmortyapi.com/api/episode/4694208",
-        "https://rickandmortyapi.com/api/episode/4694209",
-        "https://rickandmortyapi.com/api/episode/4694210",
-        "https://rickandmortyapi.com/api/episode/6085790",
-        "https://rickandmortyapi.com/api/episode/6122200",
-        "https://rickandmortyapi.com/api/episode/6122201",
-        "https://rickandmortyapi.com/api/episode/6122203",
-        "https://rickandmortyapi.com/api/episode/6122204",
-        "https://rickandmortyapi.com/api/episode/6122205",
-        "https://rickandmortyapi.com/api/episode/6122207",
-        "https://rickandmortyapi.com/api/episode/6122208",
-        "https://rickandmortyapi.com/api/episode/6122209",
-        "https://rickandmortyapi.com/api/episode/6122210",
-        "https://rickandmortyapi.com/api/episode/7027105",
-        "https://rickandmortyapi.com/api/episode/7045602",
-        "https://rickandmortyapi.com/api/episode/7045603",
-        "https://rickandmortyapi.com/api/episode/7045604",
-        "https://rickandmortyapi.com/api/episode/7045605",
-        "https://rickandmortyapi.com/api/episode/7045607",
-        "https://rickandmortyapi.com/api/episode/7045608",
-        "https://rickandmortyapi.com/api/episode/7045609",
-        "https://rickandmortyapi.com/api/episode/7045611",
-        "https://rickandmortyapi.com/api/episode/7045613"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:44:38.954+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1481621845,
-      "name": "Jerry Smith (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/3854678",
-        "https://rickandmortyapi.com/api/episode/3891509",
-        "https://rickandmortyapi.com/api/episode/3891510",
-        "https://rickandmortyapi.com/api/episode/3891511",
-        "https://rickandmortyapi.com/api/episode/3891525",
-        "https://rickandmortyapi.com/api/episode/3891527",
-        "https://rickandmortyapi.com/api/episode/3891528",
-        "https://rickandmortyapi.com/api/episode/3891529",
-        "https://rickandmortyapi.com/api/episode/3891530",
-        "https://rickandmortyapi.com/api/episode/3891531",
-        "https://rickandmortyapi.com/api/episode/4678377",
-        "https://rickandmortyapi.com/api/episode/4694201",
-        "https://rickandmortyapi.com/api/episode/4694202",
-        "https://rickandmortyapi.com/api/episode/4694203",
-        "https://rickandmortyapi.com/api/episode/4694204",
-        "https://rickandmortyapi.com/api/episode/4694205",
-        "https://rickandmortyapi.com/api/episode/4694207",
-        "https://rickandmortyapi.com/api/episode/4694208",
-        "https://rickandmortyapi.com/api/episode/4694209",
-        "https://rickandmortyapi.com/api/episode/4694210",
-        "https://rickandmortyapi.com/api/episode/6085790",
-        "https://rickandmortyapi.com/api/episode/6122200",
-        "https://rickandmortyapi.com/api/episode/6122201",
-        "https://rickandmortyapi.com/api/episode/6122203",
-        "https://rickandmortyapi.com/api/episode/6122204",
-        "https://rickandmortyapi.com/api/episode/6122205",
-        "https://rickandmortyapi.com/api/episode/6122207",
-        "https://rickandmortyapi.com/api/episode/6122208",
-        "https://rickandmortyapi.com/api/episode/6122209",
-        "https://rickandmortyapi.com/api/episode/6122210",
-        "https://rickandmortyapi.com/api/episode/7027105",
-        "https://rickandmortyapi.com/api/episode/7045602",
-        "https://rickandmortyapi.com/api/episode/7045603",
-        "https://rickandmortyapi.com/api/episode/7045604",
-        "https://rickandmortyapi.com/api/episode/7045605",
-        "https://rickandmortyapi.com/api/episode/7045607",
-        "https://rickandmortyapi.com/api/episode/7045608",
-        "https://rickandmortyapi.com/api/episode/7045609",
-        "https://rickandmortyapi.com/api/episode/7045611",
-        "https://rickandmortyapi.com/api/episode/7045613"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:44:39.593+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1911624752,
-      "name": "Summer Smith (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/3854678",
-        "https://rickandmortyapi.com/api/episode/3891509",
-        "https://rickandmortyapi.com/api/episode/3891510",
-        "https://rickandmortyapi.com/api/episode/3891511",
-        "https://rickandmortyapi.com/api/episode/3891525",
-        "https://rickandmortyapi.com/api/episode/3891527",
-        "https://rickandmortyapi.com/api/episode/3891528",
-        "https://rickandmortyapi.com/api/episode/3891529",
-        "https://rickandmortyapi.com/api/episode/3891530",
-        "https://rickandmortyapi.com/api/episode/3891531",
-        "https://rickandmortyapi.com/api/episode/4678377",
-        "https://rickandmortyapi.com/api/episode/4694201",
-        "https://rickandmortyapi.com/api/episode/4694202",
-        "https://rickandmortyapi.com/api/episode/4694203",
-        "https://rickandmortyapi.com/api/episode/4694204",
-        "https://rickandmortyapi.com/api/episode/4694205",
-        "https://rickandmortyapi.com/api/episode/4694207",
-        "https://rickandmortyapi.com/api/episode/4694208",
-        "https://rickandmortyapi.com/api/episode/4694209",
-        "https://rickandmortyapi.com/api/episode/4694210",
-        "https://rickandmortyapi.com/api/episode/6085790",
-        "https://rickandmortyapi.com/api/episode/6122200",
-        "https://rickandmortyapi.com/api/episode/6122201",
-        "https://rickandmortyapi.com/api/episode/6122203",
-        "https://rickandmortyapi.com/api/episode/6122204",
-        "https://rickandmortyapi.com/api/episode/6122205",
-        "https://rickandmortyapi.com/api/episode/6122207",
-        "https://rickandmortyapi.com/api/episode/6122208",
-        "https://rickandmortyapi.com/api/episode/6122209",
-        "https://rickandmortyapi.com/api/episode/6122210",
-        "https://rickandmortyapi.com/api/episode/7027105",
-        "https://rickandmortyapi.com/api/episode/7045602",
-        "https://rickandmortyapi.com/api/episode/7045603",
-        "https://rickandmortyapi.com/api/episode/7045604",
-        "https://rickandmortyapi.com/api/episode/7045605",
-        "https://rickandmortyapi.com/api/episode/7045607",
-        "https://rickandmortyapi.com/api/episode/7045608",
-        "https://rickandmortyapi.com/api/episode/7045609",
-        "https://rickandmortyapi.com/api/episode/7045611",
-        "https://rickandmortyapi.com/api/episode/7045613"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:44:40.405+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1223364393,
-      "name": "Beth Smith (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/3854678",
-        "https://rickandmortyapi.com/api/episode/3891509",
-        "https://rickandmortyapi.com/api/episode/3891510",
-        "https://rickandmortyapi.com/api/episode/3891511",
-        "https://rickandmortyapi.com/api/episode/3891525",
-        "https://rickandmortyapi.com/api/episode/3891527",
-        "https://rickandmortyapi.com/api/episode/3891528",
-        "https://rickandmortyapi.com/api/episode/3891529",
-        "https://rickandmortyapi.com/api/episode/3891530",
-        "https://rickandmortyapi.com/api/episode/3891531",
-        "https://rickandmortyapi.com/api/episode/4678377",
-        "https://rickandmortyapi.com/api/episode/4694201",
-        "https://rickandmortyapi.com/api/episode/4694202",
-        "https://rickandmortyapi.com/api/episode/4694203",
-        "https://rickandmortyapi.com/api/episode/4694204",
-        "https://rickandmortyapi.com/api/episode/4694205",
-        "https://rickandmortyapi.com/api/episode/4694207",
-        "https://rickandmortyapi.com/api/episode/4694208",
-        "https://rickandmortyapi.com/api/episode/4694209",
-        "https://rickandmortyapi.com/api/episode/4694210",
-        "https://rickandmortyapi.com/api/episode/6085790",
-        "https://rickandmortyapi.com/api/episode/6122200",
-        "https://rickandmortyapi.com/api/episode/6122201",
-        "https://rickandmortyapi.com/api/episode/6122203",
-        "https://rickandmortyapi.com/api/episode/6122204",
-        "https://rickandmortyapi.com/api/episode/6122205",
-        "https://rickandmortyapi.com/api/episode/6122207",
-        "https://rickandmortyapi.com/api/episode/6122208",
-        "https://rickandmortyapi.com/api/episode/6122209",
-        "https://rickandmortyapi.com/api/episode/6122210",
-        "https://rickandmortyapi.com/api/episode/7027105",
-        "https://rickandmortyapi.com/api/episode/7045602",
-        "https://rickandmortyapi.com/api/episode/7045603",
-        "https://rickandmortyapi.com/api/episode/7045604",
-        "https://rickandmortyapi.com/api/episode/7045605",
-        "https://rickandmortyapi.com/api/episode/7045607",
-        "https://rickandmortyapi.com/api/episode/7045608",
-        "https://rickandmortyapi.com/api/episode/7045609",
-        "https://rickandmortyapi.com/api/episode/7045611",
-        "https://rickandmortyapi.com/api/episode/7045613"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:44:41.147+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1150570841,
-      "name": "Diane Sanchez (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/3891529",
-        "https://rickandmortyapi.com/api/episode/4694210"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:44:41.959+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1520613161,
-      "name": "Amortycan Grickfitti (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/1/1b/Amortycan_grickffiti.PNG/revision/latest?cb=20210720003151",
       "episode": [
         "https://rickandmortyapi.com/api/episode/3891529"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Amortycan_Grickfitti",
       "created": "2026-12-28T10:44:42.721+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Amortycan_Grickfitti"
     },
     {
-      "id": 1216042259,
-      "name": "Tammy (voice)",
+      "id": 1033848693,
+      "name": "Tammy",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -18965,8 +18904,8 @@
       "external_url": ""
     },
     {
-      "id": 1430696813,
-      "name": "Chans (voice)",
+      "id": 1638602964,
+      "name": "Chans",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -18983,14 +18922,14 @@
       "episode": [
         "https://rickandmortyapi.com/api/episode/3891525"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Chans",
       "created": "2026-12-28T10:44:44.295+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Chans"
     },
     {
-      "id": 1066315533,
-      "name": "Blips and Chitz Employee (voice)",
+      "id": 1358319743,
+      "name": "Blips and Chitz Employee",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19013,8 +18952,8 @@
       "external_url": ""
     },
     {
-      "id": 1961520822,
-      "name": "Alien Terrorist (voice)",
+      "id": 1372718823,
+      "name": "Alien Terrorist",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19037,8 +18976,8 @@
       "external_url": ""
     },
     {
-      "id": 1420116701,
-      "name": "Winslow (voice)",
+      "id": 1836990116,
+      "name": "Winslow",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19051,18 +18990,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/f/f8/Winslow.jpeg/revision/latest?cb=20250225052853",
       "episode": [
         "https://rickandmortyapi.com/api/episode/3891525"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Winslow",
       "created": "2026-12-28T10:44:46.559+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Winslow"
     },
     {
-      "id": 1271046989,
-      "name": "Jerry's High School Friend (voice)",
+      "id": 1634769247,
+      "name": "Jerry's High School Friend",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19085,57 +19024,8 @@
       "external_url": ""
     },
     {
-      "id": 1761607025,
-      "name": "Jerryboree Receptionist (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/3854678"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:44:48.314+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1832107115,
-      "name": "Gene (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/3891527",
-        "https://rickandmortyapi.com/api/episode/4694201"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:44:49.229+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1627995673,
-      "name": "Panda Express Employee (voice)",
+      "id": 1037685266,
+      "name": "Panda Express Employee",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19160,8 +19050,8 @@
       "external_url": ""
     },
     {
-      "id": 1469661207,
-      "name": "Fortune 500 Bodyguard (voice)",
+      "id": 1792737722,
+      "name": "Fortune 500 Bodyguard",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19185,8 +19075,8 @@
       "external_url": ""
     },
     {
-      "id": 1456017639,
-      "name": "Jerry's Mom (voice)",
+      "id": 1524144561,
+      "name": "Jerry's Mom",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19209,8 +19099,8 @@
       "external_url": ""
     },
     {
-      "id": 1082515631,
-      "name": "Jennith Padrow-Chunt (voice)",
+      "id": 1325453932,
+      "name": "Jennith Padrow-Chunt",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19223,18 +19113,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/c/ca/JennithPadrowChunt.png/revision/latest?cb=20250209071803",
       "episode": [
         "https://rickandmortyapi.com/api/episode/3891511"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Jennith_Padrow-Chunt",
       "created": "2026-12-28T10:44:52.367+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Jennith_Padrow-Chunt"
     },
     {
-      "id": 1558670249,
-      "name": "Fortune 500 Employee (voice)",
+      "id": 1796363604,
+      "name": "Fortune 500 Employee",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19257,8 +19147,8 @@
       "external_url": ""
     },
     {
-      "id": 1794333417,
-      "name": "Old M. Hucksbee (voice)",
+      "id": 1299513907,
+      "name": "Old M. Hucksbee",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19271,18 +19161,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/a/a8/OldMHucksbee.png/revision/latest?cb=20250209071617",
       "episode": [
         "https://rickandmortyapi.com/api/episode/3891511"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Old_M._Hucksbee",
       "created": "2026-12-28T10:44:53.846+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Old_M._Hucksbee"
     },
     {
-      "id": 1133062390,
-      "name": "Fortune 500 Soldier (voice)",
+      "id": 1098725937,
+      "name": "Fortune 500 Soldier",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19332,8 +19222,8 @@
       "external_url": ""
     },
     {
-      "id": 1307863589,
-      "name": "Governor Andre Curtis (voice)",
+      "id": 1515663066,
+      "name": "Governor Andre Curtis",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19359,35 +19249,8 @@
       "external_url": ""
     },
     {
-      "id": 1058114644,
-      "name": "Mr. Goldenfold (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/3891530",
-        "https://rickandmortyapi.com/api/episode/3891531",
-        "https://rickandmortyapi.com/api/episode/4694208",
-        "https://rickandmortyapi.com/api/episode/7045609"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:44:56.981+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1046689023,
-      "name": "Tyrannosaurus Rex (voice)",
+      "id": 1636979330,
+      "name": "Tyrannosaurus Rex",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19410,8 +19273,8 @@
       "external_url": ""
     },
     {
-      "id": 1186925944,
-      "name": "Brachiosaurus (voice)",
+      "id": 1009034848,
+      "name": "Brachiosaurus",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19434,8 +19297,8 @@
       "external_url": ""
     },
     {
-      "id": 1345876167,
-      "name": "Triceratops (voice)",
+      "id": 1062334540,
+      "name": "Triceratops",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19482,8 +19345,8 @@
       "external_url": "https://rickandmorty.fandom.com/wiki/Anderson_Cooper"
     },
     {
-      "id": 1710440298,
-      "name": "Tom Hanks (voice)",
+      "id": 1738403489,
+      "name": "Tom Hanks",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19496,62 +19359,14 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/a/ac/Tom_Hanks.jpeg/revision/latest?cb=20250215071400",
       "episode": [
         "https://rickandmortyapi.com/api/episode/3891531"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Tom_Hanks",
       "created": "2026-12-28T10:45:00.428+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1986060957,
-      "name": "Storylord (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/3891510"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:45:01.376+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1156334498,
-      "name": "Jesus Christ (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/3891510"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:45:02.166+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Tom_Hanks"
     },
     {
       "id": 1217616769,
@@ -19578,8 +19393,8 @@
       "external_url": "https://rickandmorty.fandom.com/wiki/Tony_Hawk"
     },
     {
-      "id": 1456559069,
-      "name": "Marvin the Cowardly Security Guard (voice)",
+      "id": 1217516860,
+      "name": "Marvin the Cowardly Security Guard",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19592,18 +19407,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/3/35/Marvin.png/revision/latest?cb=20251104165441",
       "episode": [
         "https://rickandmortyapi.com/api/episode/3891510"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Marvin_the_Cowardly_Security_Guard",
       "created": "2026-12-28T10:45:03.620+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Marvin_the_Cowardly_Security_Guard"
     },
     {
-      "id": 1366683534,
-      "name": "Rhett Caan (voice)",
+      "id": 1361194282,
+      "name": "Rhett Caan",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19616,18 +19431,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/6/68/Rhettcaan.png/revision/latest?cb=20221128010124",
       "episode": [
         "https://rickandmortyapi.com/api/episode/3891510"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Rhett_Caan",
       "created": "2026-12-28T10:45:04.275+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Rhett_Caan"
     },
     {
-      "id": 1238391281,
-      "name": "Joseph Campbell (voice)",
+      "id": 1836778909,
+      "name": "Joseph Campbell",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19640,18 +19455,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/4/4d/Joseph_campbell.png/revision/latest?cb=20230325152210",
       "episode": [
         "https://rickandmortyapi.com/api/episode/3891510"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Joseph_Campbell",
       "created": "2026-12-28T10:45:04.914+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Joseph_Campbell"
     },
     {
-      "id": 1451929415,
-      "name": "Jan (voice)",
+      "id": 1827504477,
+      "name": "Jan",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19664,18 +19479,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/8/8a/Jan_new.jpg/revision/latest?cb=20230603070206",
       "episode": [
         "https://rickandmortyapi.com/api/episode/3891510"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Jan",
       "created": "2026-12-28T10:45:05.668+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Jan"
     },
     {
-      "id": 1739427986,
-      "name": "Mr. Twist (voice)",
+      "id": 1743543044,
+      "name": "Mr. Twist",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19688,14 +19503,14 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/2/2d/Mr.Twist_Intro_Without_Adult_Swim_Logo.jpg/revision/latest?cb=20230604211802",
       "episode": [
         "https://rickandmortyapi.com/api/episode/3891510"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Mr._Twist",
       "created": "2026-12-28T10:45:06.455+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Mr._Twist"
     },
     {
       "id": 1098283416,
@@ -19722,8 +19537,8 @@
       "external_url": "https://rickandmorty.fandom.com/wiki/Connie_TinuityError"
     },
     {
-      "id": 1460408709,
-      "name": "Katie (voice)",
+      "id": 1900389522,
+      "name": "Katie",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19736,18 +19551,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/3/31/Katie.jpeg/revision/latest?cb=20250225051529",
       "episode": [
         "https://rickandmortyapi.com/api/episode/3891510"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Katie",
       "created": "2026-12-28T10:45:07.801+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Katie"
     },
     {
-      "id": 1961867052,
-      "name": "Flash Back (voice)",
+      "id": 1193676269,
+      "name": "Flash Back",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19760,18 +19575,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/8/8b/Flash_Back.jpg/revision/latest?cb=20231021132148",
       "episode": [
         "https://rickandmortyapi.com/api/episode/3891510"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Flash_Back",
       "created": "2026-12-28T10:45:08.476+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Flash_Back"
     },
     {
-      "id": 1886036742,
-      "name": "Miss Lead (voice)",
+      "id": 1183711890,
+      "name": "Miss Lead",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19784,18 +19599,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/9/90/Miss_Lead.jpg/revision/latest?cb=20231021131750",
       "episode": [
         "https://rickandmortyapi.com/api/episode/3891510"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Miss_Lead",
       "created": "2026-12-28T10:45:09.225+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Miss_Lead"
     },
     {
-      "id": 1987691389,
-      "name": "Dr. Helen Wong (voice)",
+      "id": 1841664302,
+      "name": "Dr. Helen Wong",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19819,8 +19634,8 @@
       "external_url": ""
     },
     {
-      "id": 1354552765,
-      "name": "Mr. Nimbus (voice)",
+      "id": 1994023087,
+      "name": "Mr. Stringbean",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19833,38 +19648,14 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/3/33/Mr._Stringbean.png/revision/latest?cb=20240405061757",
       "episode": [
         "https://rickandmortyapi.com/api/episode/3891530"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:45:10.949+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1653070225,
-      "name": "Mr. Stringbean (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/3891530"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Mr._Stringbean",
       "created": "2026-12-28T10:45:11.728+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Mr._Stringbean"
     },
     {
       "id": 1718725093,
@@ -19891,8 +19682,8 @@
       "external_url": ""
     },
     {
-      "id": 1560436425,
-      "name": "Pissmaster (voice)",
+      "id": 1258076833,
+      "name": "Pissmaster",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19905,18 +19696,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/c/c5/Pissmaster_hq.png/revision/latest?cb=20240405062108",
       "episode": [
         "https://rickandmortyapi.com/api/episode/3891530"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Pissmaster",
       "created": "2026-12-28T10:45:13.033+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Pissmaster"
     },
     {
-      "id": 1658173886,
-      "name": "Eternal (voice)",
+      "id": 1042215550,
+      "name": "Eternal",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19939,8 +19730,8 @@
       "external_url": ""
     },
     {
-      "id": 1681470478,
-      "name": "Blagnar the Eternal (voice)",
+      "id": 1541871075,
+      "name": "Blagnar the Eternal",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19953,18 +19744,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/8/8d/BlagnartheEternal.png/revision/latest?cb=20250225014318",
       "episode": [
         "https://rickandmortyapi.com/api/episode/3891530"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Blagnar_the_Eternal",
       "created": "2026-12-28T10:45:14.365+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Blagnar_the_Eternal"
     },
     {
-      "id": 1453098721,
-      "name": "King of the Sun (voice)",
+      "id": 1230441533,
+      "name": "King of the Sun",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -19977,14 +19768,14 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/4/4f/KingoftheSun.png/revision/latest?cb=20250225014234",
       "episode": [
         "https://rickandmortyapi.com/api/episode/3891528"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/King_of_the_Sun",
       "created": "2026-12-28T10:45:15.353+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/King_of_the_Sun"
     },
     {
       "id": 1045309078,
@@ -20011,8 +19802,8 @@
       "external_url": ""
     },
     {
-      "id": 1464346484,
-      "name": "Special Agent Mongo Bongo (voice)",
+      "id": 1244601827,
+      "name": "Special Agent Mongo Bongo",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20035,8 +19826,8 @@
       "external_url": ""
     },
     {
-      "id": 1727832740,
-      "name": "Lithdor (voice)",
+      "id": 1535902746,
+      "name": "Lithdor",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20059,8 +19850,8 @@
       "external_url": ""
     },
     {
-      "id": 1060911827,
-      "name": "Knight of the Sun (voice)",
+      "id": 1064415445,
+      "name": "Knight of the Sun",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20083,8 +19874,8 @@
       "external_url": ""
     },
     {
-      "id": 1686028351,
-      "name": "Rick Sanchez (voice)",
+      "id": 1804504879,
+      "name": "Hugh Jackman",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20097,97 +19888,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/4678377",
-        "https://rickandmortyapi.com/api/episode/4694201",
-        "https://rickandmortyapi.com/api/episode/4694202",
-        "https://rickandmortyapi.com/api/episode/4694203",
-        "https://rickandmortyapi.com/api/episode/4694204",
-        "https://rickandmortyapi.com/api/episode/4694205",
-        "https://rickandmortyapi.com/api/episode/4694207",
-        "https://rickandmortyapi.com/api/episode/4694208",
-        "https://rickandmortyapi.com/api/episode/4694209",
-        "https://rickandmortyapi.com/api/episode/4694210",
-        "https://rickandmortyapi.com/api/episode/6085790",
-        "https://rickandmortyapi.com/api/episode/6122200",
-        "https://rickandmortyapi.com/api/episode/6122201",
-        "https://rickandmortyapi.com/api/episode/6122203",
-        "https://rickandmortyapi.com/api/episode/6122204",
-        "https://rickandmortyapi.com/api/episode/6122205",
-        "https://rickandmortyapi.com/api/episode/6122207",
-        "https://rickandmortyapi.com/api/episode/6122208",
-        "https://rickandmortyapi.com/api/episode/6122209",
-        "https://rickandmortyapi.com/api/episode/6122210",
-        "https://rickandmortyapi.com/api/episode/7027105",
-        "https://rickandmortyapi.com/api/episode/7045602",
-        "https://rickandmortyapi.com/api/episode/7045603",
-        "https://rickandmortyapi.com/api/episode/7045604",
-        "https://rickandmortyapi.com/api/episode/7045605",
-        "https://rickandmortyapi.com/api/episode/7045607",
-        "https://rickandmortyapi.com/api/episode/7045608",
-        "https://rickandmortyapi.com/api/episode/7045609",
-        "https://rickandmortyapi.com/api/episode/7045611",
-        "https://rickandmortyapi.com/api/episode/7045613"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:45:19.577+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1047359651,
-      "name": "Birdperson (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/4678377",
-        "https://rickandmortyapi.com/api/episode/4694205",
-        "https://rickandmortyapi.com/api/episode/6122200"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:45:20.181+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1959640012,
-      "name": "Hugh Jackman (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/8/87/Hugh_Jackman.jpeg/revision/latest?cb=20250219015900",
       "episode": [
         "https://rickandmortyapi.com/api/episode/4678377"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Hugh_Jackman",
       "created": "2026-12-28T10:45:20.918+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Hugh_Jackman"
     },
     {
-      "id": 1080748383,
-      "name": "Sheriff (voice)",
+      "id": 1839881270,
+      "name": "Sheriff",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20200,18 +19912,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/3/3e/Sheriff.png/revision/latest?cb=20250224044547",
       "episode": [
         "https://rickandmortyapi.com/api/episode/4678377"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Sheriff",
       "created": "2026-12-28T10:45:21.526+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Sheriff"
     },
     {
-      "id": 1909925308,
-      "name": "Wayne (voice)",
+      "id": 1479676293,
+      "name": "Wayne",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20234,8 +19946,8 @@
       "external_url": ""
     },
     {
-      "id": 1328461209,
-      "name": "Gearhead (voice)",
+      "id": 1693747545,
+      "name": "Gearhead",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20248,18 +19960,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/c/c5/GearheadShort.png/revision/latest?cb=20250209215627",
       "episode": [
         "https://rickandmortyapi.com/api/episode/4678377"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Gear_Head",
       "created": "2026-12-28T10:45:22.726+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Gear_Head"
     },
     {
-      "id": 1435692371,
-      "name": "Officer (voice)",
+      "id": 1188627930,
+      "name": "Officer",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20298,16 +20010,17 @@
       },
       "image": "https://static.wikia.nocookie.net/rickandmorty/images/0/02/RedHair_Birddaughter.png/revision/latest?cb=20250620093246",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/4678377"
+        "https://rickandmortyapi.com/api/episode/4678377",
+        "https://rickandmortyapi.com/api/episode/6122200"
       ],
       "url": "https://rickandmorty.fandom.com/wiki/Birddaughter",
-      "created": "2026-12-28T10:45:24.170+00:00",
+      "created": "2026-12-28T10:45:48.295+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
       "external_url": "https://rickandmorty.fandom.com/wiki/Birddaughter"
     },
     {
-      "id": 1666963270,
-      "name": "Amy (voice)",
+      "id": 1339991159,
+      "name": "Amy",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20331,56 +20044,8 @@
       "external_url": ""
     },
     {
-      "id": 1892009019,
-      "name": "(voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/4678377",
-        "https://rickandmortyapi.com/api/episode/4694203",
-        "https://rickandmortyapi.com/api/episode/4694204",
-        "https://rickandmortyapi.com/api/episode/4694205",
-        "https://rickandmortyapi.com/api/episode/4694207",
-        "https://rickandmortyapi.com/api/episode/4694208",
-        "https://rickandmortyapi.com/api/episode/4694209",
-        "https://rickandmortyapi.com/api/episode/6085790",
-        "https://rickandmortyapi.com/api/episode/6122200",
-        "https://rickandmortyapi.com/api/episode/6122203",
-        "https://rickandmortyapi.com/api/episode/6122204",
-        "https://rickandmortyapi.com/api/episode/6122205",
-        "https://rickandmortyapi.com/api/episode/6122207",
-        "https://rickandmortyapi.com/api/episode/6122209",
-        "https://rickandmortyapi.com/api/episode/6122210",
-        "https://rickandmortyapi.com/api/episode/7027105",
-        "https://rickandmortyapi.com/api/episode/7045602",
-        "https://rickandmortyapi.com/api/episode/7045603",
-        "https://rickandmortyapi.com/api/episode/7045604",
-        "https://rickandmortyapi.com/api/episode/7045605",
-        "https://rickandmortyapi.com/api/episode/7045607",
-        "https://rickandmortyapi.com/api/episode/7045608",
-        "https://rickandmortyapi.com/api/episode/7045609",
-        "https://rickandmortyapi.com/api/episode/7045611",
-        "https://rickandmortyapi.com/api/episode/7045613"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:45:25.332+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1037386789,
-      "name": "Gene Gilligan (voice)",
+      "id": 1857190870,
+      "name": "Gene Gilligan",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20403,8 +20068,8 @@
       "external_url": ""
     },
     {
-      "id": 1565341384,
-      "name": "Garage AI (voice)",
+      "id": 1490744006,
+      "name": "Garage AI",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20427,8 +20092,8 @@
       "external_url": ""
     },
     {
-      "id": 1324708194,
-      "name": "Chuxley (voice)",
+      "id": 1749897667,
+      "name": "Chuxley",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20447,30 +20112,6 @@
       ],
       "url": "https://www.themoviedb.org/tv/60625",
       "created": "2026-12-28T10:45:27.679+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1174875163,
-      "name": "Unity (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/4694202"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:45:28.548+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
       "external_url": ""
     },
@@ -20499,8 +20140,8 @@
       "external_url": ""
     },
     {
-      "id": 1775961517,
-      "name": "Tom (voice)",
+      "id": 1111795987,
+      "name": "Tom",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20523,40 +20164,8 @@
       "external_url": ""
     },
     {
-      "id": 1204963791,
-      "name": "Paul Fleishman (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/4694203",
-        "https://rickandmortyapi.com/api/episode/4694205",
-        "https://rickandmortyapi.com/api/episode/4694207",
-        "https://rickandmortyapi.com/api/episode/4694208",
-        "https://rickandmortyapi.com/api/episode/6122200",
-        "https://rickandmortyapi.com/api/episode/6122203",
-        "https://rickandmortyapi.com/api/episode/6122204",
-        "https://rickandmortyapi.com/api/episode/6122207",
-        "https://rickandmortyapi.com/api/episode/6122208"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:45:30.608+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1664615901,
-      "name": "Priest (voice)",
+      "id": 1656369567,
+      "name": "Priest",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20579,8 +20188,8 @@
       "external_url": ""
     },
     {
-      "id": 1529037147,
-      "name": "'Real Spaghetti' Alien Terrorist (voice)",
+      "id": 1880366368,
+      "name": "'Real Spaghetti' Alien Terrorist",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20603,8 +20212,8 @@
       "external_url": ""
     },
     {
-      "id": 1330559624,
-      "name": "Pope (voice)",
+      "id": 1454500284,
+      "name": "Pope",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20630,32 +20239,8 @@
       "external_url": ""
     },
     {
-      "id": 1187265939,
-      "name": "Slow Mobius (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/4694204"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:45:33.729+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1199019955,
-      "name": "Rick's Computer (voice)",
+      "id": 1390905269,
+      "name": "Rick's Computer",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20671,16 +20256,17 @@
       "image": "",
       "episode": [
         "https://rickandmortyapi.com/api/episode/4694204",
-        "https://rickandmortyapi.com/api/episode/4694209"
+        "https://rickandmortyapi.com/api/episode/4694209",
+        "https://rickandmortyapi.com/api/episode/6122204"
       ],
       "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:45:34.357+00:00",
+      "created": "2026-12-28T10:45:59.756+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
       "external_url": ""
     },
     {
-      "id": 1071173514,
-      "name": "Nana Smith (voice)",
+      "id": 1321866508,
+      "name": "Nana Smith",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20706,32 +20292,8 @@
       "external_url": ""
     },
     {
-      "id": 1409561824,
-      "name": "Tom Randolph (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/4694205"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:45:35.854+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1495846371,
-      "name": "Observer Offering Money (voice)",
+      "id": 1668691792,
+      "name": "Observer Offering Money",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20754,32 +20316,8 @@
       "external_url": ""
     },
     {
-      "id": 1360177292,
-      "name": "Nancy (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/4694207"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:45:37.394+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1451447482,
-      "name": "Cake or Fake? Contestant (voice)",
+      "id": 1947912875,
+      "name": "Cake or Fake? Contestant",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20802,8 +20340,8 @@
       "external_url": ""
     },
     {
-      "id": 1857448723,
-      "name": "Kwyatt (voice)",
+      "id": 1675923763,
+      "name": "Kwyatt",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20816,14 +20354,14 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/1/1e/Kwyatt.png/revision/latest?cb=20250209072714",
       "episode": [
         "https://rickandmortyapi.com/api/episode/4694207"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Kwyatt",
       "created": "2026-12-28T10:45:38.818+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Kwyatt"
     },
     {
       "id": 1818345078,
@@ -20850,8 +20388,8 @@
       "external_url": ""
     },
     {
-      "id": 1564525882,
-      "name": "Magma-T (voice)",
+      "id": 1821023184,
+      "name": "Magma-T",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20864,42 +20402,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/5/5d/Magmat.PNG/revision/latest?cb=20231208223041",
       "episode": [
         "https://rickandmortyapi.com/api/episode/4694208"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Magma-T",
       "created": "2026-12-28T10:45:40.381+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Magma-T"
     },
     {
-      "id": 1902668425,
-      "name": "Magma-Q (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/4694208"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:45:40.993+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1872299241,
-      "name": "Viking Armorer (voice)",
+      "id": 1674165486,
+      "name": "Viking Armorer",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20922,8 +20436,8 @@
       "external_url": ""
     },
     {
-      "id": 1295521160,
-      "name": "Bigfoot (voice)",
+      "id": 1835504114,
+      "name": "Bigfoot",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20936,18 +20450,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/9/9c/Bigfoot.png/revision/latest?cb=20240101131055",
       "episode": [
         "https://rickandmortyapi.com/api/episode/4694209"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Bigfoot",
       "created": "2026-12-28T10:45:42.450+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Bigfoot"
     },
     {
-      "id": 1091033661,
-      "name": "Fear Hole Demon (voice)",
+      "id": 1758151791,
+      "name": "Fear Hole Demon",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -20970,58 +20484,8 @@
       "external_url": ""
     },
     {
-      "id": 1879544810,
-      "name": "Mr. Poopybutthole (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/4694210",
-        "https://rickandmortyapi.com/api/episode/6122210",
-        "https://rickandmortyapi.com/api/episode/7045613"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:45:44.267+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1924780251,
-      "name": "Principal Vagina (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/6085790"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:45:45.274+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1364705969,
-      "name": "Gromflomite General (voice)",
+      "id": 1999909227,
+      "name": "Gromflomite General",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21068,8 +20532,8 @@
       "external_url": "https://rickandmorty.fandom.com/wiki/Cisco"
     },
     {
-      "id": 1031218330,
-      "name": "Additional Voices (voice)",
+      "id": 1392892753,
+      "name": "Corsica",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21082,66 +20546,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/b/bd/Corsica.png/revision/latest?cb=20250602113936",
       "episode": [
         "https://rickandmortyapi.com/api/episode/6122200"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:45:47.733+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1021525325,
-      "name": "Birddaughter (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/6122200"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:45:48.295+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1261186797,
-      "name": "Corsica (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/6122200"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Corsica",
       "created": "2026-12-28T10:45:48.846+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Corsica"
     },
     {
-      "id": 1849702169,
-      "name": "Reinhard Kincaid (voice)",
+      "id": 1040183019,
+      "name": "Reinhard Kincaid",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21154,14 +20570,14 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/2/2d/ReinhardtKincaid.jpeg/revision/latest?cb=20250705025053",
       "episode": [
         "https://rickandmortyapi.com/api/episode/6122203"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Reinhard_Kincaid",
       "created": "2026-12-28T10:45:50.130+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Reinhard_Kincaid"
     },
     {
       "id": 1103081882,
@@ -21188,8 +20604,8 @@
       "external_url": "https://rickandmorty.fandom.com/wiki/Karen_Jamerson"
     },
     {
-      "id": 1284230551,
-      "name": "Casino Worker (voice)",
+      "id": 1457329231,
+      "name": "Casino Worker",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21234,54 +20650,6 @@
       "created": "2026-12-28T10:45:52.779+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
       "external_url": "https://rickandmorty.fandom.com/wiki/Jimmy_Jamerson"
-    },
-    {
-      "id": 1478687164,
-      "name": "Takey Member (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/6122204"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:45:53.543+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1582177833,
-      "name": "Child",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/6122204"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:45:54.145+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
     },
     {
       "id": 1853680726,
@@ -21332,8 +20700,8 @@
       "external_url": ""
     },
     {
-      "id": 1658201508,
-      "name": "Alien Who Got to Pay (voice)",
+      "id": 1126486266,
+      "name": "Alien Who Got to Pay",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21380,30 +20748,6 @@
       "external_url": "https://rickandmorty.fandom.com/wiki/Guffy_Chachaco"
     },
     {
-      "id": 1234090048,
-      "name": "Doctor (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/6122204"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:45:57.574+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
       "id": 1983789029,
       "name": "Doug Jamerson",
       "status": "unknown",
@@ -21428,8 +20772,8 @@
       "external_url": "https://rickandmorty.fandom.com/wiki/Doug_Jamerson"
     },
     {
-      "id": 1891009926,
-      "name": "Alien Police Officer (voice)",
+      "id": 1776899481,
+      "name": "Alien Police Officer",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21452,8 +20796,8 @@
       "external_url": ""
     },
     {
-      "id": 1390905269,
-      "name": "Rick's Computer",
+      "id": 1170975394,
+      "name": "Dr. Dogballs",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21466,66 +20810,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/6122204"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:45:59.756+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1030247893,
-      "name": "Woman (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/6122204"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:46:00.466+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1012883459,
-      "name": "Dr. Dogballs (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/1/12/DrDogballs.png/revision/latest?cb=20250705002113",
       "episode": [
         "https://rickandmortyapi.com/api/episode/6122205"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Dr._Dogballs",
       "created": "2026-12-28T10:46:01.597+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Dr._Dogballs"
     },
     {
-      "id": 1257451396,
-      "name": "James Gunn (voice)",
+      "id": 1593192213,
+      "name": "James Gunn",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21538,18 +20834,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/1/1e/JamesGunn.png/revision/latest?cb=20250707224710",
       "episode": [
         "https://rickandmortyapi.com/api/episode/6122207"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/James_Gunn",
       "created": "2026-12-28T10:46:02.575+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/James_Gunn"
     },
     {
-      "id": 1398345668,
-      "name": "Zack Snyder (voice)",
+      "id": 1404784348,
+      "name": "Zack Snyder",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21562,18 +20858,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/3/3c/ZackSnyder.png/revision/latest?cb=20250707224726",
       "episode": [
         "https://rickandmortyapi.com/api/episode/6122207"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Zack_Snyder",
       "created": "2026-12-28T10:46:03.316+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Zack_Snyder"
     },
     {
-      "id": 1168388033,
-      "name": "Salva-tron (voice)",
+      "id": 1246629865,
+      "name": "Salva-tron",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21586,18 +20882,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/e/ed/Salvatron.jpeg/revision/latest?cb=20250722133614",
       "episode": [
         "https://rickandmortyapi.com/api/episode/6122209"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Salvatron",
       "created": "2026-12-28T10:46:04.448+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Salvatron"
     },
     {
-      "id": 1078251209,
-      "name": "PreCogs (voice)",
+      "id": 1019475124,
+      "name": "PreCogs",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21610,18 +20906,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/7/72/Precogs.jpeg/revision/latest?cb=20250722133648",
       "episode": [
         "https://rickandmortyapi.com/api/episode/6122209"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Precogs",
       "created": "2026-12-28T10:46:05.092+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Precogs"
     },
     {
-      "id": 1854065399,
-      "name": "Morty Jr. (voice)",
+      "id": 1063982892,
+      "name": "BugAnne's Father",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21634,42 +20930,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
-      "episode": [
-        "https://rickandmortyapi.com/api/episode/6122209"
-      ],
-      "url": "https://www.themoviedb.org/tv/60625",
-      "created": "2026-12-28T10:46:05.858+00:00",
-      "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
-    },
-    {
-      "id": 1306663524,
-      "name": "BugAnne's Father (voice)",
-      "status": "unknown",
-      "species": "unknown",
-      "type": "",
-      "gender": "unknown",
-      "origin": {
-        "name": "unknown",
-        "url": ""
-      },
-      "location": {
-        "name": "unknown",
-        "url": ""
-      },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/8/83/BugAnnesFather.jpeg/revision/latest?cb=20250730144806",
       "episode": [
         "https://rickandmortyapi.com/api/episode/6122210"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/BugAnne%27s_Father",
       "created": "2026-12-28T10:46:06.936+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/BugAnne%27s_Father"
     },
     {
-      "id": 1319338177,
-      "name": "Jackpoo (voice)",
+      "id": 1674106948,
+      "name": "Jackpoo",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21682,18 +20954,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/3/3b/Jackpoo.jpeg/revision/latest?cb=20250730144748",
       "episode": [
         "https://rickandmortyapi.com/api/episode/6122210"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Jackpoo",
       "created": "2026-12-28T10:46:07.706+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Jackpoo"
     },
     {
-      "id": 1800057235,
-      "name": "Buganne's Mother (voice)",
+      "id": 1666704782,
+      "name": "Buganne's Mother",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21706,18 +20978,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/d/dc/BugAnnesMother.jpeg/revision/latest?cb=20250730144824",
       "episode": [
         "https://rickandmortyapi.com/api/episode/6122210"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/BugAnne%27s_Mother",
       "created": "2026-12-28T10:46:08.429+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/BugAnne%27s_Mother"
     },
     {
-      "id": 1803402841,
-      "name": "BugAnne (voice)",
+      "id": 1140634159,
+      "name": "BugAnne",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21730,14 +21002,14 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/4/40/BugAnne1.jpg/revision/latest?cb=20250728204507",
       "episode": [
         "https://rickandmortyapi.com/api/episode/6122210"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/BugAnne",
       "created": "2026-12-28T10:46:09.107+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/BugAnne"
     },
     {
       "id": 1644486132,
@@ -21764,8 +21036,8 @@
       "external_url": "https://rickandmorty.fandom.com/wiki/Mr._Stabby%21"
     },
     {
-      "id": 1451890310,
-      "name": "Scientist #2 (voice)",
+      "id": 1545364105,
+      "name": "Scientist #2",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21788,8 +21060,8 @@
       "external_url": ""
     },
     {
-      "id": 1491652648,
-      "name": "Scientist #1 (voice)",
+      "id": 1112749363,
+      "name": "Scientist #1",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21812,8 +21084,8 @@
       "external_url": ""
     },
     {
-      "id": 1711738912,
-      "name": "Fourth-Dimensional Being (voice)",
+      "id": 1863772765,
+      "name": "Fourth-Dimensional Being",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21836,8 +21108,8 @@
       "external_url": ""
     },
     {
-      "id": 1993803749,
-      "name": "Fourth-Dimensional Prisoner (voice)",
+      "id": 1880669126,
+      "name": "Fourth-Dimensional Prisoner",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21860,8 +21132,8 @@
       "external_url": ""
     },
     {
-      "id": 1436047093,
-      "name": "The Collective (voice)",
+      "id": 1777405384,
+      "name": "The Collective",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21874,18 +21146,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/8/80/The_Collective.png/revision/latest?cb=20260528095932",
       "episode": [
         "https://rickandmortyapi.com/api/episode/7027105"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/The_Collective",
       "created": "2026-12-28T10:46:13.836+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/The_Collective"
     },
     {
-      "id": 1408673331,
-      "name": "Fourth-Dimensional Being #2 (voice)",
+      "id": 1266985274,
+      "name": "Fourth-Dimensional Being #2",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21908,8 +21180,8 @@
       "external_url": ""
     },
     {
-      "id": 1791486287,
-      "name": "Bunker Gene (voice)",
+      "id": 1891070718,
+      "name": "Bunker Gene",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21922,18 +21194,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/b/ba/Bunker_Gene.png/revision/latest?cb=20260801175451",
       "episode": [
         "https://rickandmortyapi.com/api/episode/7027105"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Bunker_Gene",
       "created": "2026-12-28T10:46:15.289+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Bunker_Gene"
     },
     {
-      "id": 1902264831,
-      "name": "Big Mike (voice)",
+      "id": 1956431287,
+      "name": "Big Mike",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21946,18 +21218,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/a/a2/Big_Mike.png/revision/latest?cb=20260609145354",
       "episode": [
         "https://rickandmortyapi.com/api/episode/7045602"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Big_Mike",
       "created": "2026-12-28T10:46:16.274+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Big_Mike"
     },
     {
-      "id": 1347095656,
-      "name": "Little Mike (voice)",
+      "id": 1090699763,
+      "name": "Little Mike",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21970,18 +21242,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/f/f8/Little_Mike.png/revision/latest?cb=20260609141404",
       "episode": [
         "https://rickandmortyapi.com/api/episode/7045602"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Little_Mike",
       "created": "2026-12-28T10:46:17.009+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Little_Mike"
     },
     {
-      "id": 1050084791,
-      "name": "Antonio (voice)",
+      "id": 1326025042,
+      "name": "Antonio",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -21994,18 +21266,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/f/f0/Antonio.png/revision/latest?cb=20260609144449",
       "episode": [
         "https://rickandmortyapi.com/api/episode/7045602"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Antonio",
       "created": "2026-12-28T10:46:17.659+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Antonio"
     },
     {
-      "id": 1265867049,
-      "name": "Bowser (voice)",
+      "id": 1913428656,
+      "name": "Bowser",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -22018,18 +21290,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/7/71/Bowser.png/revision/latest?cb=20260609151614",
       "episode": [
         "https://rickandmortyapi.com/api/episode/7045602"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Bowser",
       "created": "2026-12-28T10:46:18.336+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Bowser"
     },
     {
-      "id": 1679522095,
-      "name": "Marjorie (voice)",
+      "id": 1733147174,
+      "name": "Marjorie",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -22042,18 +21314,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/d/d8/Marjorie.png/revision/latest?cb=20260813060126",
       "episode": [
         "https://rickandmortyapi.com/api/episode/7045602"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Marjorie",
       "created": "2026-12-28T10:46:19.014+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Marjorie"
     },
     {
-      "id": 1792441484,
-      "name": "Master Liu Sin (voice)",
+      "id": 1039696869,
+      "name": "Master Liu Sin",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -22076,8 +21348,8 @@
       "external_url": ""
     },
     {
-      "id": 1038409612,
-      "name": "Stephanie Jergins (voice)",
+      "id": 1456587019,
+      "name": "Stephanie Jergins",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -22090,18 +21362,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/b/b9/StephanieJergins.jpeg/revision/latest?cb=20260619144740",
       "episode": [
         "https://rickandmortyapi.com/api/episode/7045603"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Stephanie_Jergins",
       "created": "2026-12-28T10:46:20.554+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Stephanie_Jergins"
     },
     {
-      "id": 1000975518,
-      "name": "Reese (voice)",
+      "id": 1042216362,
+      "name": "Reese",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -22114,18 +21386,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/5/56/Reese_20260617172841.png/revision/latest?cb=20260718111755",
       "episode": [
         "https://rickandmortyapi.com/api/episode/7045604"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Reese",
       "created": "2026-12-28T10:46:21.359+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Reese"
     },
     {
-      "id": 1133057263,
-      "name": "Carl (voice)",
+      "id": 1416223457,
+      "name": "Carl",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -22138,18 +21410,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/c/c1/CarlGeneral.jpeg/revision/latest?cb=20250225051515",
       "episode": [
         "https://rickandmortyapi.com/api/episode/7045605"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Carl",
       "created": "2026-12-28T10:46:22.224+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Carl"
     },
     {
-      "id": 1656576592,
-      "name": "Snowball (voice)",
+      "id": 1068998325,
+      "name": "Snowball",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -22172,8 +21444,8 @@
       "external_url": ""
     },
     {
-      "id": 1309145786,
-      "name": "Rachel (voice)",
+      "id": 1621304176,
+      "name": "Rachel",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -22186,18 +21458,18 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/c/c9/Rachel_Main.png/revision/latest?cb=20260705104929",
       "episode": [
         "https://rickandmortyapi.com/api/episode/7045607"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Rachel",
       "created": "2026-12-28T10:46:23.650+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Rachel"
     },
     {
-      "id": 1204145455,
-      "name": "Seb (voice)",
+      "id": 1314609805,
+      "name": "Seb",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -22210,14 +21482,14 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/6/66/Seb.jpeg/revision/latest?cb=20260629132116",
       "episode": [
         "https://rickandmortyapi.com/api/episode/7045607"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Seb",
       "created": "2026-12-28T10:46:24.346+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Seb"
     },
     {
       "id": 1647604077,
@@ -22268,8 +21540,8 @@
       "external_url": ""
     },
     {
-      "id": 1601826773,
-      "name": "Hyena #3 (voice)",
+      "id": 1740324545,
+      "name": "Hyena #3",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -22292,8 +21564,8 @@
       "external_url": ""
     },
     {
-      "id": 1282474936,
-      "name": "Uli (voice)",
+      "id": 1348308734,
+      "name": "Uli",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -22306,14 +21578,14 @@
         "name": "unknown",
         "url": ""
       },
-      "image": "",
+      "image": "https://static.wikia.nocookie.net/rickandmorty/images/0/06/Uli_after_served_sandwiches.png/revision/latest?cb=20260804135005",
       "episode": [
         "https://rickandmortyapi.com/api/episode/7045613"
       ],
-      "url": "https://www.themoviedb.org/tv/60625",
+      "url": "https://rickandmorty.fandom.com/wiki/Uli",
       "created": "2026-12-28T10:46:27.900+00:00",
       "data_source": "TMDB + Rick and Morty Wiki",
-      "external_url": ""
+      "external_url": "https://rickandmorty.fandom.com/wiki/Uli"
     },
     {
       "id": 1357628580,
@@ -22340,8 +21612,8 @@
       "external_url": ""
     },
     {
-      "id": 1886852940,
-      "name": "Sausage Fella Scientist (voice)",
+      "id": 1431451810,
+      "name": "Sausage Fella Scientist",
       "status": "unknown",
       "species": "unknown",
       "type": "",
@@ -22364,8 +21636,8 @@
       "external_url": ""
     },
     {
-      "id": 1788636133,
-      "name": "MIT Director (voice)",
+      "id": 1197712681,
+      "name": "MIT Director",
       "status": "unknown",
       "species": "unknown",
       "type": "",
