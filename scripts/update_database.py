@@ -226,151 +226,141 @@ def download_resource(
 # TMDB
 # ---------------------------------------------------------
 
-def download_tmdb_episodes(
-    old_episodes: list[dict[str, Any]]
-) -> list[dict[str, Any]]:
-    """
-    Download all regular seasons from TMDB.
 
-    Existing episodes are preserved to retain their original
-    IDs, character links and creation dates.
-    """
+def normalize_character_name(value: str) -> str:
+    import re
+    return re.sub(r"[^a-z0-9]", "", (value or "").casefold())
+
+
+def download_tmdb_episodes(
+    old_episodes: list[dict[str, Any]],
+    characters: list[dict[str, Any]]
+) -> list[dict[str, Any]]:
 
     if not TMDB_TOKEN:
-        raise RuntimeError(
-            "TMDB_BEARER_TOKEN environment variable is missing."
-        )
+        raise RuntimeError("TMDB_BEARER_TOKEN is missing.")
 
     TMDB_SESSION.headers.update({
         "Authorization": f"Bearer {TMDB_TOKEN}"
     })
 
-    show_url = (
-        f"{TMDB_BASE_URL}/tv/{TMDB_SHOW_ID}"
-    )
+    character_ids = {
+        normalize_character_name(c["name"]): int(c["id"])
+        for c in characters
+        if c.get("name") and c.get("id") is not None
+    }
 
-    print(
-        "\nGetting TV show information from TMDB...",
-        flush=True
-    )
+    if not character_ids:
+        raise RuntimeError("Character database is empty.")
 
-    show_data = get_json(
-        show_url,
+    show = get_json(
+        f"{TMDB_BASE_URL}/tv/{TMDB_SHOW_ID}",
         TMDB_SESSION
     )
 
-    seasons = show_data.get("seasons", [])
+    seasons = show.get("seasons", [])
 
-    if not isinstance(seasons, list) or not seasons:
-        raise RuntimeError(
-            "TMDB returned no seasons for the TV show."
-        )
-
-    # Index existing episodes by their SxxExx code.
-    old_by_code = {}
-
-    for episode in old_episodes:
-        code = episode.get("episode")
-
-        if code:
-            old_by_code[code] = episode
+    old_by_code = {
+        e["episode"]: e
+        for e in old_episodes
+        if e.get("episode")
+    }
 
     result = []
-    seen_codes = set()
+    seen = set()
 
-    regular_seasons = sorted(
-        (
-            season for season in seasons
-            if int(season.get("season_number", 0)) > 0
-        ),
-        key=lambda season: int(season["season_number"])
-    )
+    for season in sorted(
+        seasons,
+        key=lambda s: int(s.get("season_number", 0))
+    ):
+        season_number = int(season.get("season_number", 0))
 
-    for season in regular_seasons:
-        season_number = int(season["season_number"])
-
-        season_url = (
-            f"{TMDB_BASE_URL}/tv/{TMDB_SHOW_ID}"
-            f"/season/{season_number}"
-        )
-
-        print(
-            f"Downloading TMDB season {season_number}...",
-            flush=True
-        )
+        if season_number <= 0:
+            continue
 
         season_data = get_json(
-            season_url,
+            f"{TMDB_BASE_URL}/tv/{TMDB_SHOW_ID}/season/{season_number}",
             TMDB_SESSION
         )
 
-        episodes = season_data.get("episodes", [])
+        for ep in season_data.get("episodes", []):
+            episode_number = int(ep["episode_number"])
+            code = f"S{season_number:02d}E{episode_number:02d}"
 
-        if not isinstance(episodes, list):
-            raise ValueError(
-                f"Unexpected episodes format "
-                f"for season {season_number}"
-            )
+            if code in seen:
+                continue
+            seen.add(code)
 
-        for tmdb_episode in episodes:
-            episode_number = int(
-                tmdb_episode["episode_number"]
-            )
+            old = old_by_code.get(code)
 
-            code = (
-                f"S{season_number:02d}"
-                f"E{episode_number:02d}"
-            )
-
-            # Avoid duplicate episode codes.
-            if code in seen_codes:
+            # Сохраняем старые эпизоды с их оригинальными персонажами.
+            if old and old.get("characters"):
+                result.append(old)
                 continue
 
-            seen_codes.add(code)
+            credits = get_json(
+                f"{TMDB_BASE_URL}/tv/{TMDB_SHOW_ID}"
+                f"/season/{season_number}/episode/{episode_number}/credits",
+                TMDB_SESSION
+            )
 
-            # Preserve the original Rick and Morty API data
-            # whenever this episode already exists.
-            old_episode = old_by_code.get(code)
+            matched = []
+            used = set()
 
-            if old_episode is not None:
-                result.append(old_episode)
-                continue
+            for person in (
+                credits.get("cast", []) +
+                credits.get("guest_stars", [])
+            ):
+                name = normalize_character_name(
+                    person.get("character", "")
+                )
 
-            tmdb_id = tmdb_episode.get("id")
+                character_id = character_ids.get(name)
+
+                if character_id and character_id not in used:
+                    used.add(character_id)
+                    matched.append(character_id)
+
+            if not matched:
+                print(f"WARNING: No characters matched for {code}")
+
+            tmdb_id = ep.get("id")
 
             if tmdb_id is None:
-                raise ValueError(
-                    f"TMDB episode {code} has no ID."
-                )
+                raise RuntimeError(f"Missing TMDB ID for {code}")
 
             result.append({
                 "id": int(tmdb_id),
-                "name": tmdb_episode.get("name") or "",
-                "air_date": tmdb_episode.get("air_date") or "",
+                "name": ep.get("name") or "",
+                "air_date": ep.get("air_date") or "",
                 "episode": code,
-                "characters": [],
+                "characters": [
+                    f"https://rickandmortyapi.com/api/character/{cid}"
+                    for cid in matched
+                ],
                 "url": (
-                    f"https://www.themoviedb.org/tv/"
-                    f"{TMDB_SHOW_ID}/season/{season_number}"
-                    f"/episode/{episode_number}"
+                    f"https://www.themoviedb.org/tv/{TMDB_SHOW_ID}"
+                    f"/season/{season_number}/episode/{episode_number}"
                 ),
                 "created": ""
             })
 
-        time.sleep(PAGE_DELAY_SECONDS)
+            time.sleep(0.25)
 
     if not result:
-        raise RuntimeError(
-            "TMDB returned zero episodes. "
-            "Existing database will not be overwritten."
-        )
+        raise RuntimeError("TMDB returned zero episodes.")
 
-    # Sort episodes by season and episode number.
-    result.sort(
-        key=lambda episode: (
-            int(episode["episode"][1:3]),
-            int(episode["episode"][4:6])
-        )
+    result.sort(key=lambda e: (
+        int(e["episode"][1:3]),
+        int(e["episode"][4:6])
+    ))
+
+    with_characters = sum(
+        bool(e.get("characters")) for e in result
+    )
+
+    print(
+        f"Characters matched: {with_characters}/{len(result)} episodes."
     )
 
     return result
