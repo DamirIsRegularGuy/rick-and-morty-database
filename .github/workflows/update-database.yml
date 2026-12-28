@@ -3,8 +3,8 @@ name: Update Rick and Morty database
 on:
   workflow_dispatch:
   schedule:
-    # Every day at 06:20 UTC
-    - cron: "20 6 * * *"
+    # 1-го числа каждого месяца в 06:20 UTC
+    - cron: "20 6 1 * *"
 
 permissions:
   contents: write
