@@ -444,7 +444,8 @@ def main() -> int:
     # Replace the old episode list with the combined
     # TMDB + original API dataset.
     downloaded["episode"] = download_tmdb_episodes(
-        downloaded["episode"]
+        downloaded["episode"],
+        downloaded["character"]
     )
 
     print(
