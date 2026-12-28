@@ -1,12 +1,16 @@
+
 #!/usr/bin/env python3
 
 from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 import time
+
 from datetime import datetime, timezone
+from difflib import SequenceMatcher
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Any
@@ -14,9 +18,9 @@ from typing import Any
 import requests
 
 
-# ---------------------------------------------------------
-# Configuration
-# ---------------------------------------------------------
+# =========================================================
+# CONFIGURATION
+# =========================================================
 
 BASE_URL = os.getenv(
     "SOURCE_API_URL",
@@ -37,13 +41,13 @@ PAGE_DELAY_SECONDS = 1.0
 
 API_SESSION = requests.Session()
 API_SESSION.headers.update({
-    "User-Agent": "rick-and-morty-database-mirror/1.0",
+    "User-Agent": "rick-andmorty-database-mirror/2.0",
     "Accept": "application/json",
 })
 
 TMDB_SESSION = requests.Session()
 TMDB_SESSION.headers.update({
-    "User-Agent": "rick-and-morty-database-mirror/1.0",
+    "User-Agent": "rick-and-morty-database-mirror/2.0",
     "Accept": "application/json",
 })
 
@@ -54,15 +58,14 @@ RESOURCES = {
 }
 
 
-# ---------------------------------------------------------
-# HTTP utilities
-# ---------------------------------------------------------
+# =========================================================
+# HTTP
+# =========================================================
 
 def retry_delay(
     response: requests.Response | None,
     attempt: int
 ) -> float:
-    """Calculate delay before retrying a failed request."""
 
     if response is not None:
         retry_after = response.headers.get("Retry-After")
@@ -103,7 +106,6 @@ def get_json(
     url: str,
     session: requests.Session
 ) -> dict[str, Any]:
-    """Download JSON with retries and rate-limit handling."""
 
     last_error = None
 
@@ -129,8 +131,7 @@ def get_json(
 
                 print(
                     f"HTTP {response.status_code}. "
-                    f"Waiting {wait_seconds:.0f} seconds "
-                    f"before retry {attempt + 1}/{MAX_RETRIES}...",
+                    f"Retry in {wait_seconds:.0f} seconds...",
                     flush=True
                 )
 
@@ -165,8 +166,7 @@ def get_json(
 
             print(
                 f"Request failed: {exc}. "
-                f"Waiting {wait_seconds:.0f} seconds "
-                f"before retry {attempt + 1}/{MAX_RETRIES}...",
+                f"Retry in {wait_seconds:.0f} seconds...",
                 flush=True
             )
 
@@ -177,14 +177,13 @@ def get_json(
     ) from last_error
 
 
-# ---------------------------------------------------------
-# Rick and Morty API
-# ---------------------------------------------------------
+# =========================================================
+# ORIGINAL RICK AND MORTY API
+# =========================================================
 
 def download_resource(
     resource: str
 ) -> list[dict[str, Any]]:
-    """Download all pages of a Rick and Morty API resource."""
 
     url = f"{BASE_URL}/{resource}"
 
@@ -222,36 +221,154 @@ def download_resource(
     return records
 
 
-# ---------------------------------------------------------
-# TMDB
-# ---------------------------------------------------------
+# =========================================================
+# CHARACTER MATCHING
+# =========================================================
+
+def normalize_name(value: str) -> str:
+    """
+    Normalize names for comparison.
+
+    Examples:
+        Rick Sanchez       -> ricksanchez
+        Rick-Sanchez       -> ricksanchez
+        Rick Sanchez (voice) -> ricksanchez
+    """
+
+    value = (value or "").casefold().strip()
+
+    value = re.sub(
+        r"\s*\((voice|uncredited|archive footage)\)\s*$",
+        "",
+        value
+    )
+
+    return re.sub(
+        r"[^a-z0-9]",
+        "",
+        value
+    )
 
 
-def normalize_character_name(value: str) -> str:
-    import re
-    return re.sub(r"[^a-z0-9]", "", (value or "").casefold())
+def build_character_index(
+    characters: list[dict[str, Any]]
+) -> tuple[dict[str, int], dict[str, int]]:
 
+    exact_index = {}
+    normalized_names = {}
+
+    for character in characters:
+        name = character.get("name")
+        character_id = character.get("id")
+
+        if not name or character_id is None:
+            continue
+
+        character_id = int(character_id)
+        normalized = normalize_name(name)
+
+        if not normalized:
+            continue
+
+        exact_index[normalized] = character_id
+        normalized_names[normalized] = character_id
+
+    return exact_index, normalized_names
+
+
+def find_character_id(
+    name: str,
+    exact_index: dict[str, int],
+    normalized_names: dict[str, int]
+) -> int | None:
+
+    normalized = normalize_name(name)
+
+    if not normalized:
+        return None
+
+    # First: exact normalized match.
+    if normalized in exact_index:
+        return exact_index[normalized]
+
+    # Second: conservative fuzzy matching.
+    # We accept only a very close and unambiguous match.
+
+    candidates = []
+
+    for known_name, character_id in normalized_names.items():
+
+        score = SequenceMatcher(
+            None,
+            normalized,
+            known_name
+        ).ratio()
+
+        if score >= 0.92:
+            candidates.append((score, character_id))
+
+    candidates.sort(
+        key=lambda item: item[0],
+        reverse=True
+    )
+
+    if not candidates:
+        return None
+
+    best_score, best_id = candidates[0]
+
+    if len(candidates) > 1:
+        second_score = candidates[1][0]
+
+        # Avoid ambiguous matches.
+        if best_score - second_score < 0.05:
+            return None
+
+    return best_id
+
+
+def extract_id_from_url(url: str) -> int | None:
+
+    if not isinstance(url, str):
+        return None
+
+    match = re.search(r"/(\d+)/?$", url)
+
+    if not match:
+        return None
+
+    return int(match.group(1))
+
+
+# =========================================================
+# TMDB EPISODES AND CREDITS
+# =========================================================
 
 def download_tmdb_episodes(
     old_episodes: list[dict[str, Any]],
     characters: list[dict[str, Any]]
-) -> list[dict[str, Any]]:
+) -> tuple[
+    list[dict[str, Any]],
+    list[dict[str, Any]]
+]:
 
     if not TMDB_TOKEN:
-        raise RuntimeError("TMDB_BEARER_TOKEN is missing.")
+        raise RuntimeError(
+            "TMDB_BEARER_TOKEN is missing."
+        )
 
     TMDB_SESSION.headers.update({
         "Authorization": f"Bearer {TMDB_TOKEN}"
     })
 
-    character_ids = {
-        normalize_character_name(c["name"]): int(c["id"])
-        for c in characters
-        if c.get("name") and c.get("id") is not None
-    }
+    exact_index, normalized_names = build_character_index(
+        characters
+    )
 
-    if not character_ids:
-        raise RuntimeError("Character database is empty.")
+    if not exact_index:
+        raise RuntimeError(
+            "Character database is empty."
+        )
 
     show = get_json(
         f"{TMDB_BASE_URL}/tv/{TMDB_SHOW_ID}",
@@ -261,120 +378,304 @@ def download_tmdb_episodes(
     seasons = show.get("seasons", [])
 
     old_by_code = {
-        e["episode"]: e
-        for e in old_episodes
-        if e.get("episode")
+        episode["episode"]: episode
+        for episode in old_episodes
+        if episode.get("episode")
     }
 
     result = []
     seen = set()
 
+    total_matched = 0
+    total_unmatched = 0
+
     for season in sorted(
         seasons,
-        key=lambda s: int(s.get("season_number", 0))
+        key=lambda item: int(item.get("season_number", 0))
     ):
-        season_number = int(season.get("season_number", 0))
 
+        season_number = int(
+            season.get("season_number", 0)
+        )
+
+        # Skip specials.
         if season_number <= 0:
             continue
 
+        print(
+            f"\nProcessing season {season_number}...",
+            flush=True
+        )
+
         season_data = get_json(
-            f"{TMDB_BASE_URL}/tv/{TMDB_SHOW_ID}/season/{season_number}",
+            f"{TMDB_BASE_URL}/tv/{TMDB_SHOW_ID}"
+            f"/season/{season_number}",
             TMDB_SESSION
         )
 
         for ep in season_data.get("episodes", []):
+
             episode_number = int(ep["episode_number"])
-            code = f"S{season_number:02d}E{episode_number:02d}"
+
+            code = (
+                f"S{season_number:02d}"
+                f"E{episode_number:02d}"
+            )
 
             if code in seen:
                 continue
+
             seen.add(code)
 
             old = old_by_code.get(code)
 
-            # Сохраняем старые эпизоды с их оригинальными персонажами.
-            if old and old.get("characters"):
-                result.append(old)
-                continue
+            # -------------------------------------------------
+            # IMPORTANT:
+            # We DO NOT skip old episodes.
+            # Credits are downloaded for every episode.
+            # -------------------------------------------------
 
             credits = get_json(
                 f"{TMDB_BASE_URL}/tv/{TMDB_SHOW_ID}"
-                f"/season/{season_number}/episode/{episode_number}/credits",
+                f"/season/{season_number}"
+                f"/episode/{episode_number}/credits",
                 TMDB_SESSION
             )
 
-            matched = []
-            used = set()
+            matched_ids = set()
 
-            for person in (
+            # Keep all old character links.
+            if old:
+                for character_url in old.get("characters", []):
+                    character_id = extract_id_from_url(
+                        character_url
+                    )
+
+                    if character_id is not None:
+                        matched_ids.add(character_id)
+
+            unmatched_names = []
+
+            cast = (
                 credits.get("cast", []) +
                 credits.get("guest_stars", [])
-            ):
-                name = normalize_character_name(
-                    person.get("character", "")
+            )
+
+            for person in cast:
+
+                role_name = person.get("character", "")
+
+                character_id = find_character_id(
+                    role_name,
+                    exact_index,
+                    normalized_names
                 )
 
-                character_id = character_ids.get(name)
+                if character_id is not None:
+                    matched_ids.add(character_id)
+                elif role_name:
+                    unmatched_names.append(role_name)
 
-                if character_id and character_id not in used:
-                    used.add(character_id)
-                    matched.append(character_id)
+            character_urls = [
+                f"{BASE_URL}/character/{character_id}"
+                for character_id in sorted(matched_ids)
+            ]
 
-            if not matched:
-                print(f"WARNING: No characters matched for {code}")
+            if matched_ids:
+                total_matched += 1
+            else:
+                total_unmatched += 1
 
-            tmdb_id = ep.get("id")
+            # -------------------------------------------------
+            # Preserve the original ID for existing episodes.
+            # Use TMDB ID only for new episodes.
+            # -------------------------------------------------
 
-            if tmdb_id is None:
-                raise RuntimeError(f"Missing TMDB ID for {code}")
+            if old:
+                episode_record = dict(old)
+            else:
+                tmdb_id = ep.get("id")
 
-            result.append({
-                "id": int(tmdb_id),
-                "name": ep.get("name") or "",
-                "air_date": ep.get("air_date") or "",
-                "episode": code,
-                "characters": [
-                    f"https://rickandmortyapi.com/api/character/{cid}"
-                    for cid in matched
-                ],
-                "url": (
+                if tmdb_id is None:
+                    raise RuntimeError(
+                        f"Missing TMDB ID for {code}"
+                    )
+
+                episode_record = {
+                    "id": int(tmdb_id),
+                    "name": "",
+                    "air_date": "",
+                    "episode": code,
+                    "characters": [],
+                    "url": "",
+                    "created": ""
+                }
+
+            episode_record["name"] = (
+                ep.get("name") or
+                episode_record.get("name") or
+                ""
+            )
+
+            episode_record["air_date"] = (
+                ep.get("air_date") or
+                episode_record.get("air_date") or
+                ""
+            )
+
+            episode_record["episode"] = code
+
+            # Merge old and newly matched characters.
+            episode_record["characters"] = character_urls
+
+            if not episode_record.get("url"):
+                episode_record["url"] = (
                     f"https://www.themoviedb.org/tv/{TMDB_SHOW_ID}"
-                    f"/season/{season_number}/episode/{episode_number}"
-                ),
-                "created": ""
-            })
+                    f"/season/{season_number}"
+                    f"/episode/{episode_number}"
+                )
+
+            if not episode_record.get("created"):
+                episode_record["created"] = ""
+
+            result.append(episode_record)
+
+            if unmatched_names:
+                print(
+                    f"  {code}: unmatched roles: "
+                    f"{', '.join(sorted(set(unmatched_names))[:10])}",
+                    flush=True
+                )
+
+            print(
+                f"  {code}: {len(matched_ids)} characters",
+                flush=True
+            )
 
             time.sleep(0.25)
 
     if not result:
-        raise RuntimeError("TMDB returned zero episodes.")
+        raise RuntimeError(
+            "TMDB returned zero episodes."
+        )
 
-    result.sort(key=lambda e: (
-        int(e["episode"][1:3]),
-        int(e["episode"][4:6])
-    ))
-
-    with_characters = sum(
-        bool(e.get("characters")) for e in result
+    result.sort(
+        key=lambda episode: (
+            int(episode["episode"][1:3]),
+            int(episode["episode"][4:6])
+        )
     )
+
+    print("\nTMDB processing results:")
+    print(f"Episodes with characters: {total_matched}")
+    print(f"Episodes without matches: {total_unmatched}")
+    print(f"Total episodes: {len(result)}")
+
+    # ---------------------------------------------------------
+    # Update reverse links:
+    # characters.json -> character.episode
+    # ---------------------------------------------------------
+
+    updated_characters = update_character_episode_links(
+        characters,
+        result
+    )
+
+    return result, updated_characters
+
+
+# =========================================================
+# REVERSE RELATIONSHIPS
+# =========================================================
+
+def update_character_episode_links(
+    characters: list[dict[str, Any]],
+    episodes: list[dict[str, Any]]
+) -> list[dict[str, Any]]:
 
     print(
-        f"Characters matched: {with_characters}/{len(result)} episodes."
+        "\nUpdating character -> episode relationships...",
+        flush=True
     )
 
-    return result
+    character_map = {
+        int(character["id"]): character
+        for character in characters
+        if character.get("id") is not None
+    }
+
+    # Start with existing links.
+    episode_links = {}
+
+    for character_id, character in character_map.items():
+
+        existing = character.get("episode", [])
+
+        if not isinstance(existing, list):
+            existing = []
+
+        episode_links[character_id] = set(existing)
+
+    # Add links from every episode.
+    for episode in episodes:
+
+        episode_id = episode.get("id")
+
+        if episode_id is None:
+            continue
+
+        episode_url = (
+            f"{BASE_URL}/episode/{int(episode_id)}"
+        )
+
+        for character_url in episode.get("characters", []):
+
+            character_id = extract_id_from_url(
+                character_url
+            )
+
+            if character_id not in character_map:
+                continue
+
+            episode_links[character_id].add(
+                episode_url
+            )
+
+    # Write updated links back to characters.
+    updated_count = 0
+
+    for character_id, character in character_map.items():
+
+        old_links = character.get("episode", [])
+
+        new_links = sorted(
+            episode_links[character_id],
+            key=lambda url: (
+                extract_id_from_url(url) or 0
+            )
+        )
+
+        if set(old_links) != set(new_links):
+            updated_count += 1
+
+        character["episode"] = new_links
+
+    print(
+        f"Updated episode links for {updated_count} characters.",
+        flush=True
+    )
+
+    return characters
 
 
-# ---------------------------------------------------------
-# JSON utilities
-# ---------------------------------------------------------
+# =========================================================
+# JSON
+# =========================================================
 
 def write_json(
     path: Path,
     payload: Any
 ) -> None:
-    """Safely write JSON to disk."""
 
     path.parent.mkdir(
         parents=True,
@@ -397,9 +698,9 @@ def write_json(
     temporary_path.replace(path)
 
 
-# ---------------------------------------------------------
-# Main
-# ---------------------------------------------------------
+# =========================================================
+# MAIN
+# =========================================================
 
 def main() -> int:
 
@@ -415,8 +716,10 @@ def main() -> int:
 
     downloaded = {}
 
-    # Download characters, episodes and locations from
-    # the original API before modifying any existing files.
+    # ---------------------------------------------------------
+    # Download original API resources.
+    # ---------------------------------------------------------
+
     for resource, filename in RESOURCES.items():
 
         print(
@@ -441,19 +744,28 @@ def main() -> int:
             flush=True
         )
 
-    # Replace the old episode list with the combined
-    # TMDB + original API dataset.
-    downloaded["episode"] = download_tmdb_episodes(
+    # ---------------------------------------------------------
+    # Download TMDB episodes and update both directions
+    # of character/episode relationships.
+    # ---------------------------------------------------------
+
+    (
+        downloaded["episode"],
+        downloaded["character"]
+    ) = download_tmdb_episodes(
         downloaded["episode"],
         downloaded["character"]
     )
 
-    print(
-        f"\nTotal episodes: {len(downloaded['episode'])}",
-        flush=True
-    )
+    print("\nFinal database counts:")
 
-    # Save all resources.
+    for resource, records in downloaded.items():
+        print(f"{resource}: {len(records)}")
+
+    # ---------------------------------------------------------
+    # Save resources.
+    # ---------------------------------------------------------
+
     for resource, filename in RESOURCES.items():
 
         write_json(
@@ -466,7 +778,10 @@ def main() -> int:
             }
         )
 
-    # Save database metadata.
+    # ---------------------------------------------------------
+    # Save index.
+    # ---------------------------------------------------------
+
     index = {
         "source": BASE_URL,
         "episodes_source": "TMDB",
@@ -507,7 +822,7 @@ if __name__ == "__main__":
     except Exception as error:
 
         print(
-            f"ERROR: {error}",
+            f"\nERROR: {error}",
             file=sys.stderr
         )
 
