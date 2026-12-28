@@ -8,11 +8,11 @@ import os
 import re
 import sys
 import time
+import zlib
 
 from datetime import datetime, timezone
-from difflib import SequenceMatcher
-from email.utils import parsedate_to_datetime
 from pathlib import Path
+from urllib.parse import quote
 from typing import Any
 
 import requests
@@ -22,34 +22,18 @@ import requests
 # CONFIGURATION
 # =========================================================
 
-BASE_URL = os.getenv(
-    "SOURCE_API_URL",
-    "https://rickandmortyapi.com/api"
-).rstrip("/")
+BASE_URL = "https://rickandmortyapi.com/api"
 
 TMDB_BASE_URL = "https://api.themoviedb.org/3"
 TMDB_SHOW_ID = 60625
-
 TMDB_TOKEN = os.getenv("TMDB_BEARER_TOKEN")
+
+FANDOM_API = "https://rickandmorty.fandom.com/api.php"
 
 OUTPUT_DIR = Path(__file__).resolve().parents[1] / "data"
 
 TIMEOUT = 30
-MAX_RETRIES = 8
-MAX_RETRY_DELAY_SECONDS = 120
-PAGE_DELAY_SECONDS = 1.0
-
-API_SESSION = requests.Session()
-API_SESSION.headers.update({
-    "User-Agent": "rick-andmorty-database-mirror/2.0",
-    "Accept": "application/json",
-})
-
-TMDB_SESSION = requests.Session()
-TMDB_SESSION.headers.update({
-    "User-Agent": "rick-and-morty-database-mirror/2.0",
-    "Accept": "application/json",
-})
+MAX_RETRIES = 6
 
 RESOURCES = {
     "character": "characters.json",
@@ -57,191 +41,142 @@ RESOURCES = {
     "location": "locations.json",
 }
 
+API_SESSION = requests.Session()
+API_SESSION.headers.update({
+    "User-Agent": "RickMortyDatabase/3.0",
+    "Accept": "application/json",
+})
+
+TMDB_SESSION = requests.Session()
+TMDB_SESSION.headers.update({
+    "User-Agent": "RickMortyDatabase/3.0",
+    "Accept": "application/json",
+})
+
+FANDOM_SESSION = requests.Session()
+FANDOM_SESSION.headers.update({
+    "User-Agent": "RickMortyDatabase/3.0",
+    "Accept": "application/json",
+})
+
+FANDOM_CACHE = {}
+
 
 # =========================================================
 # HTTP
 # =========================================================
 
-def retry_delay(
-    response: requests.Response | None,
-    attempt: int
-) -> float:
-
-    if response is not None:
-        retry_after = response.headers.get("Retry-After")
-
-        if retry_after:
-            try:
-                return min(
-                    float(retry_after),
-                    MAX_RETRY_DELAY_SECONDS
-                )
-            except ValueError:
-                try:
-                    retry_at = parsedate_to_datetime(retry_after)
-
-                    seconds = (
-                        retry_at - datetime.now(timezone.utc)
-                    ).total_seconds()
-
-                    return min(
-                        max(seconds, 1.0),
-                        MAX_RETRY_DELAY_SECONDS
-                    )
-
-                except (
-                    TypeError,
-                    ValueError,
-                    OverflowError
-                ):
-                    pass
-
-    return min(
-        2 ** (attempt + 1),
-        MAX_RETRY_DELAY_SECONDS
-    )
-
-
 def get_json(
     url: str,
-    session: requests.Session
-) -> dict[str, Any]:
+    session: requests.Session,
+    params: dict | None = None
+) -> dict:
 
     last_error = None
 
-    for attempt in range(MAX_RETRIES + 1):
-        response = None
+    for attempt in range(MAX_RETRIES):
 
         try:
             response = session.get(
                 url,
+                params=params,
                 timeout=TIMEOUT
             )
 
-            if response.status_code in (
-                429, 500, 502, 503, 504
-            ):
-                if attempt >= MAX_RETRIES:
-                    response.raise_for_status()
-
-                wait_seconds = retry_delay(
-                    response,
-                    attempt
+            if response.status_code == 429:
+                wait = int(
+                    response.headers.get("Retry-After", 10)
                 )
+                time.sleep(min(wait, 120))
+                continue
 
-                print(
-                    f"HTTP {response.status_code}. "
-                    f"Retry in {wait_seconds:.0f} seconds...",
-                    flush=True
-                )
-
-                time.sleep(wait_seconds)
+            if response.status_code in (500, 502, 503, 504):
+                time.sleep(2 ** attempt)
                 continue
 
             response.raise_for_status()
 
-            payload = response.json()
+            data = response.json()
 
-            if not isinstance(payload, dict):
-                raise ValueError(
-                    f"Expected JSON object from {url}"
-                )
+            if not isinstance(data, dict):
+                raise ValueError("Invalid JSON response")
 
-            return payload
+            return data
 
         except (
             requests.RequestException,
             ValueError
-        ) as exc:
+        ) as error:
 
-            last_error = exc
+            last_error = error
 
-            if attempt >= MAX_RETRIES:
-                break
-
-            wait_seconds = retry_delay(
-                response,
-                attempt
-            )
-
-            print(
-                f"Request failed: {exc}. "
-                f"Retry in {wait_seconds:.0f} seconds...",
-                flush=True
-            )
-
-            time.sleep(wait_seconds)
+            if attempt + 1 < MAX_RETRIES:
+                time.sleep(2 ** attempt)
 
     raise RuntimeError(
-        f"Could not download {url}: {last_error}"
-    ) from last_error
+        f"Request failed: {url}: {last_error}"
+    )
 
 
 # =========================================================
-# ORIGINAL RICK AND MORTY API
+# ORIGINAL API
 # =========================================================
 
-def download_resource(
-    resource: str
-) -> list[dict[str, Any]]:
+def download_resource(resource: str) -> list[dict]:
 
     url = f"{BASE_URL}/{resource}"
-
     records = []
-    page_number = 0
 
     while url:
-        page_number += 1
 
-        print(
-            f"Downloading {resource}, page {page_number}...",
-            flush=True
-        )
+        print(f"Downloading {resource}: {url}")
 
         payload = get_json(
             url,
             API_SESSION
         )
 
-        page_records = payload.get("results", [])
+        records.extend(
+            payload.get("results", [])
+        )
 
-        if not isinstance(page_records, list):
-            raise ValueError(
-                f"Unexpected results format for {resource}"
-            )
+        url = (payload.get("info") or {}).get("next")
 
-        records.extend(page_records)
-
-        info = payload.get("info") or {}
-        url = info.get("next")
-
-        if url:
-            time.sleep(PAGE_DELAY_SECONDS)
+        time.sleep(0.5)
 
     return records
 
 
+def read_existing_characters() -> list[dict]:
+
+    path = OUTPUT_DIR / "characters.json"
+
+    if not path.exists():
+        return []
+
+    try:
+        data = json.loads(
+            path.read_text(encoding="utf-8")
+        )
+
+        return data.get("results", [])
+
+    except Exception as error:
+
+        print(
+            f"WARNING: Could not read old characters: {error}"
+        )
+
+        return []
+
+
 # =========================================================
-# CHARACTER MATCHING
+# CHARACTER NAMES
 # =========================================================
 
 def normalize_name(value: str) -> str:
-    """
-    Normalize names for comparison.
-
-    Examples:
-        Rick Sanchez       -> ricksanchez
-        Rick-Sanchez       -> ricksanchez
-        Rick Sanchez (voice) -> ricksanchez
-    """
 
     value = (value or "").casefold().strip()
-
-    value = re.sub(
-        r"\s*\((voice|uncredited|archive footage)\)\s*$",
-        "",
-        value
-    )
 
     return re.sub(
         r"[^a-z0-9]",
@@ -250,42 +185,196 @@ def normalize_name(value: str) -> str:
     )
 
 
+# Explicit aliases for the main characters.
+ALIASES = {
+    "Rick Sanchez C-137": "Rick Sanchez",
+    "Morty Smith Prime": "Morty Smith",
+    "Summer Smith C-131": "Summer Smith",
+    "Beth Smith C-131": "Beth Smith",
+    "Jerry Smith 5126": "Jerry Smith",
+}
+
 
 def build_character_index(
-    characters: list[dict[str, Any]]
-) -> tuple[dict[str, int], dict[str, int]]:
+    characters: list[dict]
+) -> dict[str, int]:
 
-    exact_index = {}
-    normalized_names = {}
+    index = {}
 
-    for character in characters:
+    # IMPORTANT:
+    # Sort by ID and keep the first occurrence.
+    # This prevents alternate Ricks/Mortys from
+    # replacing the main character records.
+
+    for character in sorted(
+        characters,
+        key=lambda c: int(c.get("id", 0))
+    ):
+
         name = character.get("name")
         character_id = character.get("id")
 
         if not name or character_id is None:
             continue
 
-        character_id = int(character_id)
         normalized = normalize_name(name)
 
-        if not normalized:
-            continue
+        if normalized and normalized not in index:
+            index[normalized] = int(character_id)
 
-        # Если имена повторяются, выбираем персонажа
-        # с наименьшим ID — основную запись.
-        if (
-            normalized not in exact_index
-            or character_id < exact_index[normalized]
-        ):
-            exact_index[normalized] = character_id
-            normalized_names[normalized] = character_id
+    for alias, original in ALIASES.items():
 
-    return exact_index, normalized_names
+        alias_key = normalize_name(alias)
+        original_key = normalize_name(original)
+
+        if original_key in index:
+            index[alias_key] = index[original_key]
+
+    return index
+
 
 def find_character_id(
     name: str,
-    exact_index: dict[str, int],
-    normalized_names: dict[str, int]
+    index: dict[str, int]
+) -> int | None:
+
+    return index.get(
+        normalize_name(name)
+    )
+
+
+# =========================================================
+# FANDOM WIKI
+# =========================================================
+
+def get_fandom_data(name: str) -> dict | None:
+
+    normalized = normalize_name(name)
+
+    if not normalized:
+        return None
+
+    if normalized in FANDOM_CACHE:
+        return FANDOM_CACHE[normalized]
+
+    result = None
+
+    try:
+
+        search = FANDOM_SESSION.get(
+            FANDOM_API,
+            params={
+                "action": "query",
+                "list": "search",
+                "srsearch": name,
+                "srlimit": 5,
+                "format": "json"
+            },
+            timeout=15
+        )
+
+        search.raise_for_status()
+
+        search_data = search.json()
+
+        candidates = (
+            search_data.get("query", {})
+            .get("search", [])
+        )
+
+        # Only accept an exact title match.
+        page_title = None
+
+        for candidate in candidates:
+
+            title = candidate.get("title", "")
+
+            if normalize_name(title) == normalized:
+                page_title = title
+                break
+
+        if page_title:
+
+            page_data = get_json(
+                FANDOM_API,
+                FANDOM_SESSION,
+                {
+                    "action": "query",
+                    "titles": page_title,
+                    "prop": "pageimages",
+                    "piprop": "original",
+                    "format": "json"
+                }
+            )
+
+            pages = (
+                page_data.get("query", {})
+                .get("pages", {})
+            )
+
+            page = next(
+                iter(pages.values()),
+                {}
+            )
+
+            image = (
+                page.get("original", {})
+                .get("source", "")
+            )
+
+            page_url = (
+                "https://rickandmorty.fandom.com/wiki/"
+                + quote(page_title.replace(" ", "_"))
+            )
+
+            result = {
+                "image": image,
+                "url": page_url
+            }
+
+    except Exception as error:
+
+        print(
+            f"  Wiki lookup failed for {name}: {error}"
+        )
+
+    FANDOM_CACHE[normalized] = result
+
+    time.sleep(0.2)
+
+    return result
+
+
+# =========================================================
+# NEW CHARACTERS
+# =========================================================
+
+def generate_character_id(
+    name: str,
+    existing_ids: set[int]
+) -> int:
+
+    normalized = normalize_name(name)
+
+    # Stable ID in a reserved range.
+    # It does not depend on the order of API results.
+
+    character_id = (
+        1_000_000_000
+        + zlib.crc32(normalized.encode("utf-8"))
+        % 1_000_000_000
+    )
+
+    while character_id in existing_ids:
+        character_id += 1
+
+    return character_id
+
+
+def create_new_character(
+    name: str,
+    characters: list[dict],
+    index: dict[str, int]
 ) -> int | None:
 
     normalized = normalize_name(name)
@@ -293,70 +382,167 @@ def find_character_id(
     if not normalized:
         return None
 
-    # First: exact normalized match.
-    if normalized in exact_index:
-        return exact_index[normalized]
+    # Character already exists?
+    existing_id = index.get(normalized)
 
-    # Second: conservative fuzzy matching.
-    # We accept only a very close and unambiguous match.
+    if existing_id is not None:
+        return existing_id
 
-    candidates = []
+    # Do not create generic cast entries.
+    ignored = {
+        "additionalvoices",
+        "various",
+        "uncredited",
+        "archivefootage",
+        "unknown",
+        "himself",
+        "herself",
+        "themselves",
+        "self",
+    }
 
-    for known_name, character_id in normalized_names.items():
+    if normalized in ignored:
+        return None
 
-        score = SequenceMatcher(
-            None,
-            normalized,
-            known_name
-        ).ratio()
+    existing_ids = {
+        int(c["id"])
+        for c in characters
+        if c.get("id") is not None
+    }
 
-        if score >= 0.92:
-            candidates.append((score, character_id))
-
-    candidates.sort(
-        key=lambda item: item[0],
-        reverse=True
+    character_id = generate_character_id(
+        name,
+        existing_ids
     )
 
-    if not candidates:
-        return None
+    print(
+        f"  NEW CHARACTER: {name} (ID {character_id})",
+        flush=True
+    )
 
-    best_score, best_id = candidates[0]
+    # Try to find a character image and Wiki page.
+    wiki = get_fandom_data(name) or {}
 
-    if len(candidates) > 1:
-        second_score = candidates[1][0]
+    image = wiki.get("image", "")
+    external_url = wiki.get("url", "")
 
-        # Avoid ambiguous matches.
-        if best_score - second_score < 0.05:
-            return None
+    character = {
+        "id": character_id,
+        "name": name,
+        "status": "unknown",
+        "species": "unknown",
+        "type": "",
+        "gender": "unknown",
 
-    return best_id
+        "origin": {
+            "name": "unknown",
+            "url": ""
+        },
+
+        "location": {
+            "name": "unknown",
+            "url": ""
+        },
+
+        "image": image,
+        "episode": [],
+
+        "url": (
+            external_url
+            or f"https://www.themoviedb.org/tv/{TMDB_SHOW_ID}"
+        ),
+
+        "created": datetime.now(
+            timezone.utc
+        ).isoformat(timespec="milliseconds"),
+
+        "data_source": "TMDB + Rick and Morty Wiki",
+        "external_url": external_url
+    }
+
+    characters.append(character)
+
+    index[normalized] = character_id
+
+    return character_id
 
 
-def extract_id_from_url(url: str) -> int | None:
+def preserve_generated_characters(
+    fresh_characters: list[dict],
+    old_characters: list[dict]
+) -> list[dict]:
 
-    if not isinstance(url, str):
-        return None
+    fresh_ids = {
+        int(c["id"])
+        for c in fresh_characters
+        if c.get("id") is not None
+    }
 
-    match = re.search(r"/(\d+)/?$", url)
+    fresh_names = {
+        normalize_name(c.get("name", ""))
+        for c in fresh_characters
+    }
 
-    if not match:
-        return None
+    preserved = 0
 
-    return int(match.group(1))
+    for character in old_characters:
+
+        if character.get("data_source") != (
+            "TMDB + Rick and Morty Wiki"
+        ):
+            continue
+
+        character_id = int(character["id"])
+        normalized = normalize_name(
+            character.get("name", "")
+        )
+
+        if character_id in fresh_ids:
+            continue
+
+        if normalized in fresh_names:
+            continue
+
+        # Links are rebuilt from the current episode list.
+        character["episode"] = []
+
+        fresh_characters.append(character)
+
+        fresh_ids.add(character_id)
+        fresh_names.add(normalized)
+
+        preserved += 1
+
+    print(
+        f"Preserved generated characters: {preserved}"
+    )
+
+    return fresh_characters
 
 
 # =========================================================
-# TMDB EPISODES AND CREDITS
+# TMDB
 # =========================================================
+
+def split_role_names(value: str) -> list[str]:
+
+    if not value:
+        return []
+
+    # Some actors have multiple roles separated by slash.
+    parts = re.split(r"\s*/\s*", value)
+
+    return [
+        part.strip()
+        for part in parts
+        if part.strip()
+    ]
+
 
 def download_tmdb_episodes(
-    old_episodes: list[dict[str, Any]],
-    characters: list[dict[str, Any]]
-) -> tuple[
-    list[dict[str, Any]],
-    list[dict[str, Any]]
-]:
+    old_episodes: list[dict],
+    characters: list[dict]
+) -> tuple[list[dict], list[dict]]:
 
     if not TMDB_TOKEN:
         raise RuntimeError(
@@ -367,14 +553,9 @@ def download_tmdb_episodes(
         "Authorization": f"Bearer {TMDB_TOKEN}"
     })
 
-    exact_index, normalized_names = build_character_index(
+    character_index = build_character_index(
         characters
     )
-
-    if not exact_index:
-        raise RuntimeError(
-            "Character database is empty."
-        )
 
     show = get_json(
         f"{TMDB_BASE_URL}/tv/{TMDB_SHOW_ID}",
@@ -384,33 +565,31 @@ def download_tmdb_episodes(
     seasons = show.get("seasons", [])
 
     old_by_code = {
-        episode["episode"]: episode
-        for episode in old_episodes
-        if episode.get("episode")
+        e["episode"]: e
+        for e in old_episodes
+        if e.get("episode")
     }
 
     result = []
     seen = set()
 
+    total_new_characters = 0
     total_matched = 0
-    total_unmatched = 0
 
     for season in sorted(
         seasons,
-        key=lambda item: int(item.get("season_number", 0))
+        key=lambda s: int(s.get("season_number", 0))
     ):
 
         season_number = int(
             season.get("season_number", 0)
         )
 
-        # Skip specials.
         if season_number <= 0:
             continue
 
         print(
-            f"\nProcessing season {season_number}...",
-            flush=True
+            f"\nProcessing season {season_number}..."
         )
 
         season_data = get_json(
@@ -421,7 +600,9 @@ def download_tmdb_episodes(
 
         for ep in season_data.get("episodes", []):
 
-            episode_number = int(ep["episode_number"])
+            episode_number = int(
+                ep["episode_number"]
+            )
 
             code = (
                 f"S{season_number:02d}"
@@ -435,11 +616,8 @@ def download_tmdb_episodes(
 
             old = old_by_code.get(code)
 
-            # -------------------------------------------------
-            # IMPORTANT:
-            # We DO NOT skip old episodes.
-            # Credits are downloaded for every episode.
-            # -------------------------------------------------
+            # Download credits for EVERY episode,
+            # including old episodes.
 
             credits = get_json(
                 f"{TMDB_BASE_URL}/tv/{TMDB_SHOW_ID}"
@@ -450,56 +628,77 @@ def download_tmdb_episodes(
 
             matched_ids = set()
 
-            # Keep all old character links.
+            # Preserve original character links.
             if old:
-                for character_url in old.get("characters", []):
-                    character_id = extract_id_from_url(
+
+                for character_url in old.get(
+                    "characters", []
+                ):
+
+                    match = re.search(
+                        r"/(\d+)/?$",
                         character_url
                     )
 
-                    if character_id is not None:
-                        matched_ids.add(character_id)
-
-            unmatched_names = []
+                    if match:
+                        matched_ids.add(
+                            int(match.group(1))
+                        )
 
             cast = (
-                credits.get("cast", []) +
-                credits.get("guest_stars", [])
+                credits.get("cast", [])
+                + credits.get("guest_stars", [])
             )
 
             for person in cast:
 
-                role_name = person.get("character", "")
+                role = person.get("character", "")
 
-                character_id = find_character_id(
-                    role_name,
-                    exact_index,
-                    normalized_names
-                )
+                for role_name in split_role_names(role):
 
-                if character_id is not None:
-                    matched_ids.add(character_id)
-                elif role_name:
-                    unmatched_names.append(role_name)
+                    character_id = find_character_id(
+                        role_name,
+                        character_index
+                    )
 
-            character_urls = [
-                f"{BASE_URL}/character/{character_id}"
-                for character_id in sorted(matched_ids)
-            ]
+                    if character_id is None:
+
+                        # The original API only covers
+                        # the first five seasons.
+                        # Add new records from later seasons.
+
+                        if season_number >= 6:
+
+                            before = len(characters)
+
+                            character_id = create_new_character(
+                                role_name,
+                                characters,
+                                character_index
+                            )
+
+                            if len(characters) > before:
+                                total_new_characters += 1
+
+                    if character_id is not None:
+                        matched_ids.add(character_id)
 
             if matched_ids:
                 total_matched += 1
-            else:
-                total_unmatched += 1
 
-            # -------------------------------------------------
-            # Preserve the original ID for existing episodes.
-            # Use TMDB ID only for new episodes.
-            # -------------------------------------------------
+            character_urls = [
+                f"{BASE_URL}/character/{cid}"
+                for cid in sorted(matched_ids)
+            ]
+
+            # Keep original episode IDs for S01-S05.
+            # Use TMDB IDs for new episodes.
 
             if old:
                 episode_record = dict(old)
+
             else:
+
                 tmdb_id = ep.get("id")
 
                 if tmdb_id is None:
@@ -518,23 +717,22 @@ def download_tmdb_episodes(
                 }
 
             episode_record["name"] = (
-                ep.get("name") or
-                episode_record.get("name") or
-                ""
+                ep.get("name")
+                or episode_record.get("name")
+                or ""
             )
 
             episode_record["air_date"] = (
-                ep.get("air_date") or
-                episode_record.get("air_date") or
-                ""
+                ep.get("air_date")
+                or episode_record.get("air_date")
+                or ""
             )
 
             episode_record["episode"] = code
-
-            # Merge old and newly matched characters.
             episode_record["characters"] = character_urls
 
             if not episode_record.get("url"):
+
                 episode_record["url"] = (
                     f"https://www.themoviedb.org/tv/{TMDB_SHOW_ID}"
                     f"/season/{season_number}"
@@ -546,19 +744,11 @@ def download_tmdb_episodes(
 
             result.append(episode_record)
 
-            if unmatched_names:
-                print(
-                    f"  {code}: unmatched roles: "
-                    f"{', '.join(sorted(set(unmatched_names))[:10])}",
-                    flush=True
-                )
-
             print(
-                f"  {code}: {len(matched_ids)} characters",
-                flush=True
+                f"  {code}: {len(matched_ids)} characters"
             )
 
-            time.sleep(0.25)
+            time.sleep(0.2)
 
     if not result:
         raise RuntimeError(
@@ -566,63 +756,58 @@ def download_tmdb_episodes(
         )
 
     result.sort(
-        key=lambda episode: (
-            int(episode["episode"][1:3]),
-            int(episode["episode"][4:6])
+        key=lambda e: (
+            int(e["episode"][1:3]),
+            int(e["episode"][4:6])
         )
     )
 
-    print("\nTMDB processing results:")
+    print("\nTMDB RESULTS")
+    print(f"Episodes: {len(result)}")
     print(f"Episodes with characters: {total_matched}")
-    print(f"Episodes without matches: {total_unmatched}")
-    print(f"Total episodes: {len(result)}")
+    print(f"New characters added: {total_new_characters}")
 
-    # ---------------------------------------------------------
-    # Update reverse links:
-    # characters.json -> character.episode
-    # ---------------------------------------------------------
-
-    updated_characters = update_character_episode_links(
-        characters,
-        result
-    )
-
-    return result, updated_characters
+    return result, characters
 
 
 # =========================================================
-# REVERSE RELATIONSHIPS
+# CHARACTER <-> EPISODE LINKS
 # =========================================================
 
 def update_character_episode_links(
-    characters: list[dict[str, Any]],
-    episodes: list[dict[str, Any]]
-) -> list[dict[str, Any]]:
+    characters: list[dict],
+    episodes: list[dict]
+) -> list[dict]:
 
     print(
-        "\nUpdating character -> episode relationships...",
-        flush=True
+        "\nUpdating character episode links..."
     )
 
     character_map = {
-        int(character["id"]): character
-        for character in characters
-        if character.get("id") is not None
+        int(c["id"]): c
+        for c in characters
+        if c.get("id") is not None
     }
 
-    # Start with existing links.
     episode_links = {}
 
     for character_id, character in character_map.items():
 
-        existing = character.get("episode", [])
+        # Generated character links are rebuilt
+        # completely on every run.
 
-        if not isinstance(existing, list):
-            existing = []
+        if character.get("data_source") == (
+            "TMDB + Rick and Morty Wiki"
+        ):
 
-        episode_links[character_id] = set(existing)
+            episode_links[character_id] = set()
 
-    # Add links from every episode.
+        else:
+
+            episode_links[character_id] = set(
+                character.get("episode", [])
+            )
+
     for episode in episodes:
 
         episode_id = episode.get("id")
@@ -634,11 +819,19 @@ def update_character_episode_links(
             f"{BASE_URL}/episode/{int(episode_id)}"
         )
 
-        for character_url in episode.get("characters", []):
+        for character_url in episode.get(
+            "characters", []
+        ):
 
-            character_id = extract_id_from_url(
+            match = re.search(
+                r"/(\d+)/?$",
                 character_url
             )
+
+            if not match:
+                continue
+
+            character_id = int(match.group(1))
 
             if character_id not in character_map:
                 continue
@@ -647,35 +840,33 @@ def update_character_episode_links(
                 episode_url
             )
 
-    # Write updated links back to characters.
-    updated_count = 0
+    updated = 0
 
     for character_id, character in character_map.items():
-
-        old_links = character.get("episode", [])
 
         new_links = sorted(
             episode_links[character_id],
             key=lambda url: (
-                extract_id_from_url(url) or 0
+                int(re.search(r"/(\d+)/?$", url).group(1))
             )
         )
 
+        old_links = character.get("episode", [])
+
         if set(old_links) != set(new_links):
-            updated_count += 1
+            updated += 1
 
         character["episode"] = new_links
 
     print(
-        f"Updated episode links for {updated_count} characters.",
-        flush=True
+        f"Updated {updated} character records."
     )
 
     return characters
 
 
 # =========================================================
-# JSON
+# SAVE JSON
 # =========================================================
 
 def write_json(
@@ -712,7 +903,7 @@ def main() -> int:
 
     if not TMDB_TOKEN:
         raise RuntimeError(
-            "TMDB_BEARER_TOKEN is not configured in GitHub Secrets."
+            "TMDB_BEARER_TOKEN is not configured."
         )
 
     OUTPUT_DIR.mkdir(
@@ -720,41 +911,39 @@ def main() -> int:
         exist_ok=True
     )
 
-    downloaded = {}
+    # Read old generated characters BEFORE downloading
+    # the fresh original API database.
 
-    # ---------------------------------------------------------
-    # Download original API resources.
-    # ---------------------------------------------------------
+    old_characters = read_existing_characters()
+
+    downloaded = {}
 
     for resource, filename in RESOURCES.items():
 
         print(
-            f"\nDownloading {resource}...",
-            flush=True
+            f"\nDownloading {resource}..."
         )
 
         records = download_resource(resource)
 
-        destination = OUTPUT_DIR / filename
-
-        if not records and destination.exists():
+        if not records:
             raise RuntimeError(
-                f"API returned zero {resource} records. "
-                f"Keeping existing {destination}"
+                f"Empty response for {resource}"
             )
 
         downloaded[resource] = records
 
         print(
-            f"Received {len(records)} {resource} records.",
-            flush=True
+            f"Downloaded {len(records)} {resource} records."
         )
 
-    # ---------------------------------------------------------
-    # Download TMDB episodes and update both directions
-    # of character/episode relationships.
-    # ---------------------------------------------------------
+    # Preserve previously generated characters.
+    downloaded["character"] = preserve_generated_characters(
+        downloaded["character"],
+        old_characters
+    )
 
+    # Download TMDB episodes and add new characters.
     (
         downloaded["episode"],
         downloaded["character"]
@@ -763,42 +952,46 @@ def main() -> int:
         downloaded["character"]
     )
 
-    print("\nFinal database counts:")
+    # Update reverse relationships.
+    downloaded["character"] = update_character_episode_links(
+        downloaded["character"],
+        downloaded["episode"]
+    )
 
-    for resource, records in downloaded.items():
-        print(f"{resource}: {len(records)}")
-
-    # ---------------------------------------------------------
-    # Save resources.
-    # ---------------------------------------------------------
-
+    # Save all resources.
     for resource, filename in RESOURCES.items():
+
+        records = downloaded[resource]
 
         write_json(
             OUTPUT_DIR / filename,
             {
                 "info": {
-                    "count": len(downloaded[resource])
+                    "count": len(records)
                 },
-                "results": downloaded[resource]
+                "results": records
             }
         )
 
-    # ---------------------------------------------------------
-    # Save index.
-    # ---------------------------------------------------------
-
+    # Database index.
     index = {
         "source": BASE_URL,
         "episodes_source": "TMDB",
+        "new_characters_source": [
+            "TMDB episode credits",
+            "Rick and Morty Wiki"
+        ],
         "tmdb_show_id": TMDB_SHOW_ID,
+
         "generated_at": datetime.now(
             timezone.utc
         ).isoformat(timespec="seconds"),
+
         "counts": {
             resource: len(records)
             for resource, records in downloaded.items()
         },
+
         "files": RESOURCES
     }
 
@@ -807,15 +1000,33 @@ def main() -> int:
         index
     )
 
-    print(
-        "\nDatabase updated successfully!",
-        flush=True
-    )
+    print("\n================================")
+    print("DATABASE UPDATED SUCCESSFULLY")
+    print("================================")
 
-    print(
-        f"Files saved to: {OUTPUT_DIR}",
-        flush=True
-    )
+    for resource, records in downloaded.items():
+        print(f"{resource}: {len(records)}")
+
+    # Check main characters.
+    for name in (
+        "Rick Sanchez",
+        "Morty Smith"
+    ):
+
+        character = next(
+            (
+                c for c in downloaded["character"]
+                if c.get("name") == name
+                and int(c.get("id", 0)) < 1_000_000_000
+                and int(c.get("id", 0)) <= 5
+            ),
+            None
+        )
+
+        if character:
+            print(
+                f"{name}: {len(character.get('episode', []))} episodes"
+            )
 
     return 0
 
