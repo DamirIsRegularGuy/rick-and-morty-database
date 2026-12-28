@@ -2332,7 +2332,9 @@
       "image": "https://rickandmortyapi.com/api/character/avatar/94.jpeg",
       "episode": [
         "https://rickandmortyapi.com/api/episode/22",
-        "https://rickandmortyapi.com/api/episode/51"
+        "https://rickandmortyapi.com/api/episode/51",
+        "https://rickandmortyapi.com/api/episode/3891529",
+        "https://rickandmortyapi.com/api/episode/4694210"
       ],
       "url": "https://rickandmortyapi.com/api/character/94",
       "created": "2017-12-01T11:49:43.929Z"
@@ -2796,6 +2798,7 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/115.jpeg",
       "episode": [
+        "https://rickandmortyapi.com/api/episode/3",
         "https://rickandmortyapi.com/api/episode/16",
         "https://rickandmortyapi.com/api/episode/26"
       ],
@@ -3294,7 +3297,9 @@
       "image": "https://rickandmortyapi.com/api/character/avatar/137.jpeg",
       "episode": [
         "https://rickandmortyapi.com/api/episode/26",
-        "https://rickandmortyapi.com/api/episode/49"
+        "https://rickandmortyapi.com/api/episode/49",
+        "https://rickandmortyapi.com/api/episode/3891527",
+        "https://rickandmortyapi.com/api/episode/4694201"
       ],
       "url": "https://rickandmortyapi.com/api/character/137",
       "created": "2017-12-27T18:14:57.885Z"
@@ -3780,6 +3785,7 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/159.jpeg",
       "episode": [
+        "https://rickandmortyapi.com/api/episode/12",
         "https://rickandmortyapi.com/api/episode/17"
       ],
       "url": "https://rickandmortyapi.com/api/character/159",
@@ -4183,7 +4189,97 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/177.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/10"
+        "https://rickandmortyapi.com/api/episode/1",
+        "https://rickandmortyapi.com/api/episode/2",
+        "https://rickandmortyapi.com/api/episode/3",
+        "https://rickandmortyapi.com/api/episode/4",
+        "https://rickandmortyapi.com/api/episode/5",
+        "https://rickandmortyapi.com/api/episode/6",
+        "https://rickandmortyapi.com/api/episode/7",
+        "https://rickandmortyapi.com/api/episode/8",
+        "https://rickandmortyapi.com/api/episode/9",
+        "https://rickandmortyapi.com/api/episode/10",
+        "https://rickandmortyapi.com/api/episode/11",
+        "https://rickandmortyapi.com/api/episode/12",
+        "https://rickandmortyapi.com/api/episode/13",
+        "https://rickandmortyapi.com/api/episode/14",
+        "https://rickandmortyapi.com/api/episode/15",
+        "https://rickandmortyapi.com/api/episode/16",
+        "https://rickandmortyapi.com/api/episode/17",
+        "https://rickandmortyapi.com/api/episode/18",
+        "https://rickandmortyapi.com/api/episode/19",
+        "https://rickandmortyapi.com/api/episode/20",
+        "https://rickandmortyapi.com/api/episode/21",
+        "https://rickandmortyapi.com/api/episode/22",
+        "https://rickandmortyapi.com/api/episode/23",
+        "https://rickandmortyapi.com/api/episode/24",
+        "https://rickandmortyapi.com/api/episode/25",
+        "https://rickandmortyapi.com/api/episode/26",
+        "https://rickandmortyapi.com/api/episode/27",
+        "https://rickandmortyapi.com/api/episode/28",
+        "https://rickandmortyapi.com/api/episode/29",
+        "https://rickandmortyapi.com/api/episode/30",
+        "https://rickandmortyapi.com/api/episode/31",
+        "https://rickandmortyapi.com/api/episode/32",
+        "https://rickandmortyapi.com/api/episode/33",
+        "https://rickandmortyapi.com/api/episode/34",
+        "https://rickandmortyapi.com/api/episode/35",
+        "https://rickandmortyapi.com/api/episode/36",
+        "https://rickandmortyapi.com/api/episode/37",
+        "https://rickandmortyapi.com/api/episode/38",
+        "https://rickandmortyapi.com/api/episode/39",
+        "https://rickandmortyapi.com/api/episode/40",
+        "https://rickandmortyapi.com/api/episode/41",
+        "https://rickandmortyapi.com/api/episode/42",
+        "https://rickandmortyapi.com/api/episode/43",
+        "https://rickandmortyapi.com/api/episode/44",
+        "https://rickandmortyapi.com/api/episode/45",
+        "https://rickandmortyapi.com/api/episode/46",
+        "https://rickandmortyapi.com/api/episode/47",
+        "https://rickandmortyapi.com/api/episode/48",
+        "https://rickandmortyapi.com/api/episode/49",
+        "https://rickandmortyapi.com/api/episode/50",
+        "https://rickandmortyapi.com/api/episode/51",
+        "https://rickandmortyapi.com/api/episode/3854678",
+        "https://rickandmortyapi.com/api/episode/3891509",
+        "https://rickandmortyapi.com/api/episode/3891510",
+        "https://rickandmortyapi.com/api/episode/3891511",
+        "https://rickandmortyapi.com/api/episode/3891525",
+        "https://rickandmortyapi.com/api/episode/3891527",
+        "https://rickandmortyapi.com/api/episode/3891528",
+        "https://rickandmortyapi.com/api/episode/3891529",
+        "https://rickandmortyapi.com/api/episode/3891530",
+        "https://rickandmortyapi.com/api/episode/3891531",
+        "https://rickandmortyapi.com/api/episode/4678377",
+        "https://rickandmortyapi.com/api/episode/4694201",
+        "https://rickandmortyapi.com/api/episode/4694202",
+        "https://rickandmortyapi.com/api/episode/4694203",
+        "https://rickandmortyapi.com/api/episode/4694204",
+        "https://rickandmortyapi.com/api/episode/4694205",
+        "https://rickandmortyapi.com/api/episode/4694207",
+        "https://rickandmortyapi.com/api/episode/4694208",
+        "https://rickandmortyapi.com/api/episode/4694209",
+        "https://rickandmortyapi.com/api/episode/4694210",
+        "https://rickandmortyapi.com/api/episode/6085790",
+        "https://rickandmortyapi.com/api/episode/6122200",
+        "https://rickandmortyapi.com/api/episode/6122201",
+        "https://rickandmortyapi.com/api/episode/6122203",
+        "https://rickandmortyapi.com/api/episode/6122204",
+        "https://rickandmortyapi.com/api/episode/6122205",
+        "https://rickandmortyapi.com/api/episode/6122207",
+        "https://rickandmortyapi.com/api/episode/6122208",
+        "https://rickandmortyapi.com/api/episode/6122209",
+        "https://rickandmortyapi.com/api/episode/6122210",
+        "https://rickandmortyapi.com/api/episode/7027105",
+        "https://rickandmortyapi.com/api/episode/7045602",
+        "https://rickandmortyapi.com/api/episode/7045603",
+        "https://rickandmortyapi.com/api/episode/7045604",
+        "https://rickandmortyapi.com/api/episode/7045605",
+        "https://rickandmortyapi.com/api/episode/7045607",
+        "https://rickandmortyapi.com/api/episode/7045608",
+        "https://rickandmortyapi.com/api/episode/7045609",
+        "https://rickandmortyapi.com/api/episode/7045611",
+        "https://rickandmortyapi.com/api/episode/7045613"
       ],
       "url": "https://rickandmortyapi.com/api/character/177",
       "created": "2017-12-29T18:28:19.424Z"
@@ -4262,6 +4358,7 @@
         "https://rickandmortyapi.com/api/episode/30",
         "https://rickandmortyapi.com/api/episode/32",
         "https://rickandmortyapi.com/api/episode/39",
+        "https://rickandmortyapi.com/api/episode/41",
         "https://rickandmortyapi.com/api/episode/42"
       ],
       "url": "https://rickandmortyapi.com/api/character/180",
@@ -4978,7 +5075,8 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/212.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/16"
+        "https://rickandmortyapi.com/api/episode/16",
+        "https://rickandmortyapi.com/api/episode/4694208"
       ],
       "url": "https://rickandmortyapi.com/api/character/212",
       "created": "2017-12-30T14:19:10.419Z"
@@ -5378,7 +5476,8 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/230.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/7"
+        "https://rickandmortyapi.com/api/episode/7",
+        "https://rickandmortyapi.com/api/episode/6122209"
       ],
       "url": "https://rickandmortyapi.com/api/character/230",
       "created": "2017-12-30T16:20:51.391Z"
@@ -5601,6 +5700,8 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/240.jpeg",
       "episode": [
+        "https://rickandmortyapi.com/api/episode/1",
+        "https://rickandmortyapi.com/api/episode/6",
         "https://rickandmortyapi.com/api/episode/9",
         "https://rickandmortyapi.com/api/episode/16",
         "https://rickandmortyapi.com/api/episode/17",
@@ -5610,7 +5711,12 @@
         "https://rickandmortyapi.com/api/episode/24",
         "https://rickandmortyapi.com/api/episode/27",
         "https://rickandmortyapi.com/api/episode/30",
-        "https://rickandmortyapi.com/api/episode/39"
+        "https://rickandmortyapi.com/api/episode/32",
+        "https://rickandmortyapi.com/api/episode/39",
+        "https://rickandmortyapi.com/api/episode/3891530",
+        "https://rickandmortyapi.com/api/episode/3891531",
+        "https://rickandmortyapi.com/api/episode/4694208",
+        "https://rickandmortyapi.com/api/episode/7045609"
       ],
       "url": "https://rickandmortyapi.com/api/character/240",
       "created": "2017-12-30T17:42:56.349Z"
@@ -5709,7 +5815,10 @@
         "https://rickandmortyapi.com/api/episode/30",
         "https://rickandmortyapi.com/api/episode/31",
         "https://rickandmortyapi.com/api/episode/34",
-        "https://rickandmortyapi.com/api/episode/51"
+        "https://rickandmortyapi.com/api/episode/51",
+        "https://rickandmortyapi.com/api/episode/4694210",
+        "https://rickandmortyapi.com/api/episode/6122210",
+        "https://rickandmortyapi.com/api/episode/7045613"
       ],
       "url": "https://rickandmortyapi.com/api/character/244",
       "created": "2017-12-30T18:03:48.054Z"
@@ -5872,7 +5981,8 @@
         "https://rickandmortyapi.com/api/episode/11",
         "https://rickandmortyapi.com/api/episode/25",
         "https://rickandmortyapi.com/api/episode/29",
-        "https://rickandmortyapi.com/api/episode/36"
+        "https://rickandmortyapi.com/api/episode/36",
+        "https://rickandmortyapi.com/api/episode/4694207"
       ],
       "url": "https://rickandmortyapi.com/api/character/251",
       "created": "2017-12-31T12:46:54.095Z"
@@ -6004,7 +6114,16 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/257.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/13"
+        "https://rickandmortyapi.com/api/episode/13",
+        "https://rickandmortyapi.com/api/episode/4694203",
+        "https://rickandmortyapi.com/api/episode/4694205",
+        "https://rickandmortyapi.com/api/episode/4694207",
+        "https://rickandmortyapi.com/api/episode/4694208",
+        "https://rickandmortyapi.com/api/episode/6122200",
+        "https://rickandmortyapi.com/api/episode/6122203",
+        "https://rickandmortyapi.com/api/episode/6122204",
+        "https://rickandmortyapi.com/api/episode/6122207",
+        "https://rickandmortyapi.com/api/episode/6122208"
       ],
       "url": "https://rickandmortyapi.com/api/character/257",
       "created": "2017-12-31T13:23:47.704Z"
@@ -6342,7 +6461,8 @@
         "https://rickandmortyapi.com/api/episode/18",
         "https://rickandmortyapi.com/api/episode/24",
         "https://rickandmortyapi.com/api/episode/27",
-        "https://rickandmortyapi.com/api/episode/29"
+        "https://rickandmortyapi.com/api/episode/29",
+        "https://rickandmortyapi.com/api/episode/6085790"
       ],
       "url": "https://rickandmortyapi.com/api/character/272",
       "created": "2017-12-31T14:09:09.071Z"
@@ -7569,7 +7689,8 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/327.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/11"
+        "https://rickandmortyapi.com/api/episode/11",
+        "https://rickandmortyapi.com/api/episode/4694204"
       ],
       "url": "https://rickandmortyapi.com/api/character/327",
       "created": "2018-01-10T16:13:26.380Z"
@@ -7667,7 +7788,9 @@
       "episode": [
         "https://rickandmortyapi.com/api/episode/11",
         "https://rickandmortyapi.com/api/episode/16",
-        "https://rickandmortyapi.com/api/episode/21"
+        "https://rickandmortyapi.com/api/episode/21",
+        "https://rickandmortyapi.com/api/episode/41",
+        "https://rickandmortyapi.com/api/episode/49"
       ],
       "url": "https://rickandmortyapi.com/api/character/331",
       "created": "2018-01-10T16:29:25.344Z"
@@ -8234,7 +8357,8 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/356.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/3"
+        "https://rickandmortyapi.com/api/episode/3",
+        "https://rickandmortyapi.com/api/episode/4694205"
       ],
       "url": "https://rickandmortyapi.com/api/character/356",
       "created": "2018-01-10T18:07:03.215Z"
@@ -8440,6 +8564,7 @@
       "episode": [
         "https://rickandmortyapi.com/api/episode/26",
         "https://rickandmortyapi.com/api/episode/27",
+        "https://rickandmortyapi.com/api/episode/32",
         "https://rickandmortyapi.com/api/episode/36",
         "https://rickandmortyapi.com/api/episode/38",
         "https://rickandmortyapi.com/api/episode/46"
@@ -8597,7 +8722,8 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/372.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/14"
+        "https://rickandmortyapi.com/api/episode/14",
+        "https://rickandmortyapi.com/api/episode/4694202"
       ],
       "url": "https://rickandmortyapi.com/api/character/372",
       "created": "2018-01-10T19:20:50.211Z"
@@ -10242,7 +10368,8 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/446.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/13"
+        "https://rickandmortyapi.com/api/episode/13",
+        "https://rickandmortyapi.com/api/episode/3854678"
       ],
       "url": "https://rickandmortyapi.com/api/character/446",
       "created": "2018-05-01T13:11:26.665Z"
@@ -12202,6 +12329,7 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/535.jpeg",
       "episode": [
+        "https://rickandmortyapi.com/api/episode/17",
         "https://rickandmortyapi.com/api/episode/33"
       ],
       "url": "https://rickandmortyapi.com/api/character/535",
@@ -13612,7 +13740,11 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/599.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/37"
+        "https://rickandmortyapi.com/api/episode/11",
+        "https://rickandmortyapi.com/api/episode/37",
+        "https://rickandmortyapi.com/api/episode/4678377",
+        "https://rickandmortyapi.com/api/episode/4694205",
+        "https://rickandmortyapi.com/api/episode/6122200"
       ],
       "url": "https://rickandmortyapi.com/api/character/599",
       "created": "2020-08-06T11:39:56.623Z"
@@ -13810,7 +13942,8 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/608.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/37"
+        "https://rickandmortyapi.com/api/episode/37",
+        "https://rickandmortyapi.com/api/episode/3891510"
       ],
       "url": "https://rickandmortyapi.com/api/character/608",
       "created": "2020-08-06T12:36:05.897Z"
@@ -14008,7 +14141,8 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/617.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/37"
+        "https://rickandmortyapi.com/api/episode/37",
+        "https://rickandmortyapi.com/api/episode/41"
       ],
       "url": "https://rickandmortyapi.com/api/character/617",
       "created": "2020-08-06T12:54:15.895Z"
@@ -14184,7 +14318,8 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/625.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/37"
+        "https://rickandmortyapi.com/api/episode/37",
+        "https://rickandmortyapi.com/api/episode/3891510"
       ],
       "url": "https://rickandmortyapi.com/api/character/625",
       "created": "2020-08-06T16:24:53.547Z"
@@ -14206,7 +14341,13 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/626.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/37"
+        "https://rickandmortyapi.com/api/episode/11",
+        "https://rickandmortyapi.com/api/episode/16",
+        "https://rickandmortyapi.com/api/episode/21",
+        "https://rickandmortyapi.com/api/episode/22",
+        "https://rickandmortyapi.com/api/episode/37",
+        "https://rickandmortyapi.com/api/episode/41",
+        "https://rickandmortyapi.com/api/episode/49"
       ],
       "url": "https://rickandmortyapi.com/api/character/626",
       "created": "2020-08-06T16:34:20.500Z"
@@ -14250,7 +14391,97 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/628.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/37"
+        "https://rickandmortyapi.com/api/episode/1",
+        "https://rickandmortyapi.com/api/episode/2",
+        "https://rickandmortyapi.com/api/episode/3",
+        "https://rickandmortyapi.com/api/episode/4",
+        "https://rickandmortyapi.com/api/episode/5",
+        "https://rickandmortyapi.com/api/episode/6",
+        "https://rickandmortyapi.com/api/episode/7",
+        "https://rickandmortyapi.com/api/episode/8",
+        "https://rickandmortyapi.com/api/episode/9",
+        "https://rickandmortyapi.com/api/episode/10",
+        "https://rickandmortyapi.com/api/episode/11",
+        "https://rickandmortyapi.com/api/episode/12",
+        "https://rickandmortyapi.com/api/episode/13",
+        "https://rickandmortyapi.com/api/episode/14",
+        "https://rickandmortyapi.com/api/episode/15",
+        "https://rickandmortyapi.com/api/episode/16",
+        "https://rickandmortyapi.com/api/episode/17",
+        "https://rickandmortyapi.com/api/episode/18",
+        "https://rickandmortyapi.com/api/episode/19",
+        "https://rickandmortyapi.com/api/episode/20",
+        "https://rickandmortyapi.com/api/episode/21",
+        "https://rickandmortyapi.com/api/episode/22",
+        "https://rickandmortyapi.com/api/episode/23",
+        "https://rickandmortyapi.com/api/episode/24",
+        "https://rickandmortyapi.com/api/episode/25",
+        "https://rickandmortyapi.com/api/episode/26",
+        "https://rickandmortyapi.com/api/episode/27",
+        "https://rickandmortyapi.com/api/episode/28",
+        "https://rickandmortyapi.com/api/episode/29",
+        "https://rickandmortyapi.com/api/episode/30",
+        "https://rickandmortyapi.com/api/episode/31",
+        "https://rickandmortyapi.com/api/episode/32",
+        "https://rickandmortyapi.com/api/episode/33",
+        "https://rickandmortyapi.com/api/episode/34",
+        "https://rickandmortyapi.com/api/episode/35",
+        "https://rickandmortyapi.com/api/episode/36",
+        "https://rickandmortyapi.com/api/episode/37",
+        "https://rickandmortyapi.com/api/episode/38",
+        "https://rickandmortyapi.com/api/episode/39",
+        "https://rickandmortyapi.com/api/episode/40",
+        "https://rickandmortyapi.com/api/episode/41",
+        "https://rickandmortyapi.com/api/episode/42",
+        "https://rickandmortyapi.com/api/episode/43",
+        "https://rickandmortyapi.com/api/episode/44",
+        "https://rickandmortyapi.com/api/episode/45",
+        "https://rickandmortyapi.com/api/episode/46",
+        "https://rickandmortyapi.com/api/episode/47",
+        "https://rickandmortyapi.com/api/episode/48",
+        "https://rickandmortyapi.com/api/episode/49",
+        "https://rickandmortyapi.com/api/episode/50",
+        "https://rickandmortyapi.com/api/episode/51",
+        "https://rickandmortyapi.com/api/episode/3854678",
+        "https://rickandmortyapi.com/api/episode/3891509",
+        "https://rickandmortyapi.com/api/episode/3891510",
+        "https://rickandmortyapi.com/api/episode/3891511",
+        "https://rickandmortyapi.com/api/episode/3891525",
+        "https://rickandmortyapi.com/api/episode/3891527",
+        "https://rickandmortyapi.com/api/episode/3891528",
+        "https://rickandmortyapi.com/api/episode/3891529",
+        "https://rickandmortyapi.com/api/episode/3891530",
+        "https://rickandmortyapi.com/api/episode/3891531",
+        "https://rickandmortyapi.com/api/episode/4678377",
+        "https://rickandmortyapi.com/api/episode/4694201",
+        "https://rickandmortyapi.com/api/episode/4694202",
+        "https://rickandmortyapi.com/api/episode/4694203",
+        "https://rickandmortyapi.com/api/episode/4694204",
+        "https://rickandmortyapi.com/api/episode/4694205",
+        "https://rickandmortyapi.com/api/episode/4694207",
+        "https://rickandmortyapi.com/api/episode/4694208",
+        "https://rickandmortyapi.com/api/episode/4694209",
+        "https://rickandmortyapi.com/api/episode/4694210",
+        "https://rickandmortyapi.com/api/episode/6085790",
+        "https://rickandmortyapi.com/api/episode/6122200",
+        "https://rickandmortyapi.com/api/episode/6122201",
+        "https://rickandmortyapi.com/api/episode/6122203",
+        "https://rickandmortyapi.com/api/episode/6122204",
+        "https://rickandmortyapi.com/api/episode/6122205",
+        "https://rickandmortyapi.com/api/episode/6122207",
+        "https://rickandmortyapi.com/api/episode/6122208",
+        "https://rickandmortyapi.com/api/episode/6122209",
+        "https://rickandmortyapi.com/api/episode/6122210",
+        "https://rickandmortyapi.com/api/episode/7027105",
+        "https://rickandmortyapi.com/api/episode/7045602",
+        "https://rickandmortyapi.com/api/episode/7045603",
+        "https://rickandmortyapi.com/api/episode/7045604",
+        "https://rickandmortyapi.com/api/episode/7045605",
+        "https://rickandmortyapi.com/api/episode/7045607",
+        "https://rickandmortyapi.com/api/episode/7045608",
+        "https://rickandmortyapi.com/api/episode/7045609",
+        "https://rickandmortyapi.com/api/episode/7045611",
+        "https://rickandmortyapi.com/api/episode/7045613"
       ],
       "url": "https://rickandmortyapi.com/api/character/628",
       "created": "2020-08-06T16:36:20.255Z"
@@ -14272,7 +14503,97 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/629.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/37"
+        "https://rickandmortyapi.com/api/episode/1",
+        "https://rickandmortyapi.com/api/episode/2",
+        "https://rickandmortyapi.com/api/episode/3",
+        "https://rickandmortyapi.com/api/episode/4",
+        "https://rickandmortyapi.com/api/episode/5",
+        "https://rickandmortyapi.com/api/episode/6",
+        "https://rickandmortyapi.com/api/episode/7",
+        "https://rickandmortyapi.com/api/episode/8",
+        "https://rickandmortyapi.com/api/episode/9",
+        "https://rickandmortyapi.com/api/episode/10",
+        "https://rickandmortyapi.com/api/episode/11",
+        "https://rickandmortyapi.com/api/episode/12",
+        "https://rickandmortyapi.com/api/episode/13",
+        "https://rickandmortyapi.com/api/episode/14",
+        "https://rickandmortyapi.com/api/episode/15",
+        "https://rickandmortyapi.com/api/episode/16",
+        "https://rickandmortyapi.com/api/episode/17",
+        "https://rickandmortyapi.com/api/episode/18",
+        "https://rickandmortyapi.com/api/episode/19",
+        "https://rickandmortyapi.com/api/episode/20",
+        "https://rickandmortyapi.com/api/episode/21",
+        "https://rickandmortyapi.com/api/episode/22",
+        "https://rickandmortyapi.com/api/episode/23",
+        "https://rickandmortyapi.com/api/episode/24",
+        "https://rickandmortyapi.com/api/episode/25",
+        "https://rickandmortyapi.com/api/episode/26",
+        "https://rickandmortyapi.com/api/episode/27",
+        "https://rickandmortyapi.com/api/episode/28",
+        "https://rickandmortyapi.com/api/episode/29",
+        "https://rickandmortyapi.com/api/episode/30",
+        "https://rickandmortyapi.com/api/episode/31",
+        "https://rickandmortyapi.com/api/episode/32",
+        "https://rickandmortyapi.com/api/episode/33",
+        "https://rickandmortyapi.com/api/episode/34",
+        "https://rickandmortyapi.com/api/episode/35",
+        "https://rickandmortyapi.com/api/episode/36",
+        "https://rickandmortyapi.com/api/episode/37",
+        "https://rickandmortyapi.com/api/episode/38",
+        "https://rickandmortyapi.com/api/episode/39",
+        "https://rickandmortyapi.com/api/episode/40",
+        "https://rickandmortyapi.com/api/episode/41",
+        "https://rickandmortyapi.com/api/episode/42",
+        "https://rickandmortyapi.com/api/episode/43",
+        "https://rickandmortyapi.com/api/episode/44",
+        "https://rickandmortyapi.com/api/episode/45",
+        "https://rickandmortyapi.com/api/episode/46",
+        "https://rickandmortyapi.com/api/episode/47",
+        "https://rickandmortyapi.com/api/episode/48",
+        "https://rickandmortyapi.com/api/episode/49",
+        "https://rickandmortyapi.com/api/episode/50",
+        "https://rickandmortyapi.com/api/episode/51",
+        "https://rickandmortyapi.com/api/episode/3854678",
+        "https://rickandmortyapi.com/api/episode/3891509",
+        "https://rickandmortyapi.com/api/episode/3891510",
+        "https://rickandmortyapi.com/api/episode/3891511",
+        "https://rickandmortyapi.com/api/episode/3891525",
+        "https://rickandmortyapi.com/api/episode/3891527",
+        "https://rickandmortyapi.com/api/episode/3891528",
+        "https://rickandmortyapi.com/api/episode/3891529",
+        "https://rickandmortyapi.com/api/episode/3891530",
+        "https://rickandmortyapi.com/api/episode/3891531",
+        "https://rickandmortyapi.com/api/episode/4678377",
+        "https://rickandmortyapi.com/api/episode/4694201",
+        "https://rickandmortyapi.com/api/episode/4694202",
+        "https://rickandmortyapi.com/api/episode/4694203",
+        "https://rickandmortyapi.com/api/episode/4694204",
+        "https://rickandmortyapi.com/api/episode/4694205",
+        "https://rickandmortyapi.com/api/episode/4694207",
+        "https://rickandmortyapi.com/api/episode/4694208",
+        "https://rickandmortyapi.com/api/episode/4694209",
+        "https://rickandmortyapi.com/api/episode/4694210",
+        "https://rickandmortyapi.com/api/episode/6085790",
+        "https://rickandmortyapi.com/api/episode/6122200",
+        "https://rickandmortyapi.com/api/episode/6122201",
+        "https://rickandmortyapi.com/api/episode/6122203",
+        "https://rickandmortyapi.com/api/episode/6122204",
+        "https://rickandmortyapi.com/api/episode/6122205",
+        "https://rickandmortyapi.com/api/episode/6122207",
+        "https://rickandmortyapi.com/api/episode/6122208",
+        "https://rickandmortyapi.com/api/episode/6122209",
+        "https://rickandmortyapi.com/api/episode/6122210",
+        "https://rickandmortyapi.com/api/episode/7027105",
+        "https://rickandmortyapi.com/api/episode/7045602",
+        "https://rickandmortyapi.com/api/episode/7045603",
+        "https://rickandmortyapi.com/api/episode/7045604",
+        "https://rickandmortyapi.com/api/episode/7045605",
+        "https://rickandmortyapi.com/api/episode/7045607",
+        "https://rickandmortyapi.com/api/episode/7045608",
+        "https://rickandmortyapi.com/api/episode/7045609",
+        "https://rickandmortyapi.com/api/episode/7045611",
+        "https://rickandmortyapi.com/api/episode/7045613"
       ],
       "url": "https://rickandmortyapi.com/api/character/629",
       "created": "2020-08-06T16:37:48.051Z"
@@ -14294,7 +14615,37 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/630.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/37"
+        "https://rickandmortyapi.com/api/episode/37",
+        "https://rickandmortyapi.com/api/episode/4678377",
+        "https://rickandmortyapi.com/api/episode/4694201",
+        "https://rickandmortyapi.com/api/episode/4694202",
+        "https://rickandmortyapi.com/api/episode/4694203",
+        "https://rickandmortyapi.com/api/episode/4694204",
+        "https://rickandmortyapi.com/api/episode/4694205",
+        "https://rickandmortyapi.com/api/episode/4694207",
+        "https://rickandmortyapi.com/api/episode/4694208",
+        "https://rickandmortyapi.com/api/episode/4694209",
+        "https://rickandmortyapi.com/api/episode/4694210",
+        "https://rickandmortyapi.com/api/episode/6085790",
+        "https://rickandmortyapi.com/api/episode/6122200",
+        "https://rickandmortyapi.com/api/episode/6122201",
+        "https://rickandmortyapi.com/api/episode/6122203",
+        "https://rickandmortyapi.com/api/episode/6122204",
+        "https://rickandmortyapi.com/api/episode/6122205",
+        "https://rickandmortyapi.com/api/episode/6122207",
+        "https://rickandmortyapi.com/api/episode/6122208",
+        "https://rickandmortyapi.com/api/episode/6122209",
+        "https://rickandmortyapi.com/api/episode/6122210",
+        "https://rickandmortyapi.com/api/episode/7027105",
+        "https://rickandmortyapi.com/api/episode/7045602",
+        "https://rickandmortyapi.com/api/episode/7045603",
+        "https://rickandmortyapi.com/api/episode/7045604",
+        "https://rickandmortyapi.com/api/episode/7045605",
+        "https://rickandmortyapi.com/api/episode/7045607",
+        "https://rickandmortyapi.com/api/episode/7045608",
+        "https://rickandmortyapi.com/api/episode/7045609",
+        "https://rickandmortyapi.com/api/episode/7045611",
+        "https://rickandmortyapi.com/api/episode/7045613"
       ],
       "url": "https://rickandmortyapi.com/api/character/630",
       "created": "2020-08-06T16:38:30.136Z"
@@ -14316,7 +14667,37 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/631.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/37"
+        "https://rickandmortyapi.com/api/episode/37",
+        "https://rickandmortyapi.com/api/episode/4678377",
+        "https://rickandmortyapi.com/api/episode/4694201",
+        "https://rickandmortyapi.com/api/episode/4694202",
+        "https://rickandmortyapi.com/api/episode/4694203",
+        "https://rickandmortyapi.com/api/episode/4694204",
+        "https://rickandmortyapi.com/api/episode/4694205",
+        "https://rickandmortyapi.com/api/episode/4694207",
+        "https://rickandmortyapi.com/api/episode/4694208",
+        "https://rickandmortyapi.com/api/episode/4694209",
+        "https://rickandmortyapi.com/api/episode/4694210",
+        "https://rickandmortyapi.com/api/episode/6085790",
+        "https://rickandmortyapi.com/api/episode/6122200",
+        "https://rickandmortyapi.com/api/episode/6122201",
+        "https://rickandmortyapi.com/api/episode/6122203",
+        "https://rickandmortyapi.com/api/episode/6122204",
+        "https://rickandmortyapi.com/api/episode/6122205",
+        "https://rickandmortyapi.com/api/episode/6122207",
+        "https://rickandmortyapi.com/api/episode/6122208",
+        "https://rickandmortyapi.com/api/episode/6122209",
+        "https://rickandmortyapi.com/api/episode/6122210",
+        "https://rickandmortyapi.com/api/episode/7027105",
+        "https://rickandmortyapi.com/api/episode/7045602",
+        "https://rickandmortyapi.com/api/episode/7045603",
+        "https://rickandmortyapi.com/api/episode/7045604",
+        "https://rickandmortyapi.com/api/episode/7045605",
+        "https://rickandmortyapi.com/api/episode/7045607",
+        "https://rickandmortyapi.com/api/episode/7045608",
+        "https://rickandmortyapi.com/api/episode/7045609",
+        "https://rickandmortyapi.com/api/episode/7045611",
+        "https://rickandmortyapi.com/api/episode/7045613"
       ],
       "url": "https://rickandmortyapi.com/api/character/631",
       "created": "2020-08-06T16:39:08.485Z"
@@ -15020,6 +15401,7 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/663.jpeg",
       "episode": [
+        "https://rickandmortyapi.com/api/episode/10",
         "https://rickandmortyapi.com/api/episode/40"
       ],
       "url": "https://rickandmortyapi.com/api/character/663",
@@ -15219,7 +15601,8 @@
       },
       "image": "https://rickandmortyapi.com/api/character/avatar/672.jpeg",
       "episode": [
-        "https://rickandmortyapi.com/api/episode/42"
+        "https://rickandmortyapi.com/api/episode/42",
+        "https://rickandmortyapi.com/api/episode/3891530"
       ],
       "url": "https://rickandmortyapi.com/api/character/672",
       "created": "2021-10-16T11:55:58.042Z"
