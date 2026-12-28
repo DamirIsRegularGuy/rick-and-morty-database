@@ -27,6 +27,8 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Update JSON database
+        env:
+          TMDB_BEARER_TOKEN: ${{ secrets.TMDB_BEARER_TOKEN }}
         run: python scripts/update_database.py
 
       - name: Commit updated data
