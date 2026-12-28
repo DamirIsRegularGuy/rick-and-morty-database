@@ -1,10 +1,14 @@
 {
   "source": "https://rickandmortyapi.com/api",
   "episodes_source": "TMDB",
+  "new_characters_source": [
+    "TMDB episode credits",
+    "Rick and Morty Wiki"
+  ],
   "tmdb_show_id": 60625,
-  "generated_at": "2026-12-28T10:36:31+00:00",
+  "generated_at": "2026-12-28T10:46:30+00:00",
   "counts": {
-    "character": 826,
+    "character": 972,
     "episode": 91,
     "location": 126
   },

@@ -11,9 +11,6 @@
       "characters": [
         "https://rickandmortyapi.com/api/character/1",
         "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
         "https://rickandmortyapi.com/api/character/35",
         "https://rickandmortyapi.com/api/character/38",
         "https://rickandmortyapi.com/api/character/62",
@@ -43,9 +40,6 @@
       "characters": [
         "https://rickandmortyapi.com/api/character/1",
         "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
         "https://rickandmortyapi.com/api/character/38",
         "https://rickandmortyapi.com/api/character/46",
         "https://rickandmortyapi.com/api/character/63",
@@ -62,7 +56,8 @@
         "https://rickandmortyapi.com/api/character/396",
         "https://rickandmortyapi.com/api/character/397",
         "https://rickandmortyapi.com/api/character/398",
-        "https://rickandmortyapi.com/api/character/405"
+        "https://rickandmortyapi.com/api/character/405",
+        "https://rickandmortyapi.com/api/character/624"
       ],
       "url": "https://rickandmortyapi.com/api/episode/2",
       "created": "2017-11-10T12:56:33.916Z"
@@ -75,9 +70,6 @@
       "characters": [
         "https://rickandmortyapi.com/api/character/1",
         "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
         "https://rickandmortyapi.com/api/character/12",
         "https://rickandmortyapi.com/api/character/17",
         "https://rickandmortyapi.com/api/character/38",
@@ -112,9 +104,6 @@
       "characters": [
         "https://rickandmortyapi.com/api/character/1",
         "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
         "https://rickandmortyapi.com/api/character/38",
         "https://rickandmortyapi.com/api/character/87",
         "https://rickandmortyapi.com/api/character/175",
@@ -138,9 +127,6 @@
       "characters": [
         "https://rickandmortyapi.com/api/character/1",
         "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
         "https://rickandmortyapi.com/api/character/38",
         "https://rickandmortyapi.com/api/character/41",
         "https://rickandmortyapi.com/api/character/89",
@@ -301,7 +287,6 @@
         "https://rickandmortyapi.com/api/character/5",
         "https://rickandmortyapi.com/api/character/88",
         "https://rickandmortyapi.com/api/character/192",
-        "https://rickandmortyapi.com/api/character/239",
         "https://rickandmortyapi.com/api/character/240",
         "https://rickandmortyapi.com/api/character/243",
         "https://rickandmortyapi.com/api/character/251",
@@ -402,6 +387,7 @@
         "https://rickandmortyapi.com/api/character/47",
         "https://rickandmortyapi.com/api/character/58",
         "https://rickandmortyapi.com/api/character/88",
+        "https://rickandmortyapi.com/api/character/179",
         "https://rickandmortyapi.com/api/character/180",
         "https://rickandmortyapi.com/api/character/181",
         "https://rickandmortyapi.com/api/character/210",
@@ -414,7 +400,6 @@
         "https://rickandmortyapi.com/api/character/327",
         "https://rickandmortyapi.com/api/character/331",
         "https://rickandmortyapi.com/api/character/333",
-        "https://rickandmortyapi.com/api/character/343",
         "https://rickandmortyapi.com/api/character/344",
         "https://rickandmortyapi.com/api/character/362",
         "https://rickandmortyapi.com/api/character/389",
@@ -440,7 +425,6 @@
         "https://rickandmortyapi.com/api/character/5",
         "https://rickandmortyapi.com/api/character/11",
         "https://rickandmortyapi.com/api/character/64",
-        "https://rickandmortyapi.com/api/character/159",
         "https://rickandmortyapi.com/api/character/237",
         "https://rickandmortyapi.com/api/character/313",
         "https://rickandmortyapi.com/api/character/437",
@@ -459,8 +443,6 @@
       "characters": [
         "https://rickandmortyapi.com/api/character/1",
         "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
         "https://rickandmortyapi.com/api/character/5",
         "https://rickandmortyapi.com/api/character/23",
         "https://rickandmortyapi.com/api/character/28",
@@ -570,7 +552,6 @@
         "https://rickandmortyapi.com/api/character/5",
         "https://rickandmortyapi.com/api/character/24",
         "https://rickandmortyapi.com/api/character/47",
-        "https://rickandmortyapi.com/api/character/114",
         "https://rickandmortyapi.com/api/character/115",
         "https://rickandmortyapi.com/api/character/124",
         "https://rickandmortyapi.com/api/character/138",
@@ -581,7 +562,6 @@
         "https://rickandmortyapi.com/api/character/199",
         "https://rickandmortyapi.com/api/character/212",
         "https://rickandmortyapi.com/api/character/213",
-        "https://rickandmortyapi.com/api/character/239",
         "https://rickandmortyapi.com/api/character/240",
         "https://rickandmortyapi.com/api/character/241",
         "https://rickandmortyapi.com/api/character/253",
@@ -590,7 +570,6 @@
         "https://rickandmortyapi.com/api/character/309",
         "https://rickandmortyapi.com/api/character/329",
         "https://rickandmortyapi.com/api/character/331",
-        "https://rickandmortyapi.com/api/character/343",
         "https://rickandmortyapi.com/api/character/344",
         "https://rickandmortyapi.com/api/character/346",
         "https://rickandmortyapi.com/api/character/347",
@@ -610,8 +589,6 @@
         "https://rickandmortyapi.com/api/character/1",
         "https://rickandmortyapi.com/api/character/2",
         "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
         "https://rickandmortyapi.com/api/character/28",
         "https://rickandmortyapi.com/api/character/34",
         "https://rickandmortyapi.com/api/character/65",
@@ -627,7 +604,6 @@
         "https://rickandmortyapi.com/api/character/348",
         "https://rickandmortyapi.com/api/character/364",
         "https://rickandmortyapi.com/api/character/388",
-        "https://rickandmortyapi.com/api/character/535",
         "https://rickandmortyapi.com/api/character/753"
       ],
       "url": "https://rickandmortyapi.com/api/episode/17",
@@ -653,10 +629,8 @@
         "https://rickandmortyapi.com/api/character/148",
         "https://rickandmortyapi.com/api/character/163",
         "https://rickandmortyapi.com/api/character/178",
-        "https://rickandmortyapi.com/api/character/179",
         "https://rickandmortyapi.com/api/character/180",
         "https://rickandmortyapi.com/api/character/181",
-        "https://rickandmortyapi.com/api/character/239",
         "https://rickandmortyapi.com/api/character/240",
         "https://rickandmortyapi.com/api/character/272",
         "https://rickandmortyapi.com/api/character/310",
@@ -771,12 +745,12 @@
         "https://rickandmortyapi.com/api/character/309",
         "https://rickandmortyapi.com/api/character/311",
         "https://rickandmortyapi.com/api/character/331",
-        "https://rickandmortyapi.com/api/character/343",
         "https://rickandmortyapi.com/api/character/344",
         "https://rickandmortyapi.com/api/character/358",
         "https://rickandmortyapi.com/api/character/362",
         "https://rickandmortyapi.com/api/character/379",
-        "https://rickandmortyapi.com/api/character/454"
+        "https://rickandmortyapi.com/api/character/454",
+        "https://rickandmortyapi.com/api/character/585"
       ],
       "url": "https://rickandmortyapi.com/api/episode/21",
       "created": "2017-11-10T12:56:35.875Z"
@@ -811,6 +785,7 @@
         "https://rickandmortyapi.com/api/character/200",
         "https://rickandmortyapi.com/api/character/215",
         "https://rickandmortyapi.com/api/character/231",
+        "https://rickandmortyapi.com/api/character/239",
         "https://rickandmortyapi.com/api/character/240",
         "https://rickandmortyapi.com/api/character/274",
         "https://rickandmortyapi.com/api/character/285",
@@ -819,7 +794,6 @@
         "https://rickandmortyapi.com/api/character/295",
         "https://rickandmortyapi.com/api/character/330",
         "https://rickandmortyapi.com/api/character/338",
-        "https://rickandmortyapi.com/api/character/343",
         "https://rickandmortyapi.com/api/character/344",
         "https://rickandmortyapi.com/api/character/378",
         "https://rickandmortyapi.com/api/character/380",
@@ -874,14 +848,12 @@
         "https://rickandmortyapi.com/api/character/2",
         "https://rickandmortyapi.com/api/character/3",
         "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
         "https://rickandmortyapi.com/api/character/9",
         "https://rickandmortyapi.com/api/character/70",
         "https://rickandmortyapi.com/api/character/107",
         "https://rickandmortyapi.com/api/character/167",
         "https://rickandmortyapi.com/api/character/171",
         "https://rickandmortyapi.com/api/character/189",
-        "https://rickandmortyapi.com/api/character/239",
         "https://rickandmortyapi.com/api/character/240",
         "https://rickandmortyapi.com/api/character/265",
         "https://rickandmortyapi.com/api/character/272",
@@ -901,7 +873,6 @@
         "https://rickandmortyapi.com/api/character/2",
         "https://rickandmortyapi.com/api/character/3",
         "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
         "https://rickandmortyapi.com/api/character/10",
         "https://rickandmortyapi.com/api/character/23",
         "https://rickandmortyapi.com/api/character/35",
@@ -945,7 +916,6 @@
         "https://rickandmortyapi.com/api/character/5",
         "https://rickandmortyapi.com/api/character/23",
         "https://rickandmortyapi.com/api/character/47",
-        "https://rickandmortyapi.com/api/character/114",
         "https://rickandmortyapi.com/api/character/115",
         "https://rickandmortyapi.com/api/character/137",
         "https://rickandmortyapi.com/api/character/142",
@@ -974,13 +944,14 @@
         "https://rickandmortyapi.com/api/character/2",
         "https://rickandmortyapi.com/api/character/3",
         "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
         "https://rickandmortyapi.com/api/character/6",
         "https://rickandmortyapi.com/api/character/124",
         "https://rickandmortyapi.com/api/character/170",
+        "https://rickandmortyapi.com/api/character/179",
         "https://rickandmortyapi.com/api/character/180",
         "https://rickandmortyapi.com/api/character/181",
         "https://rickandmortyapi.com/api/character/227",
+        "https://rickandmortyapi.com/api/character/239",
         "https://rickandmortyapi.com/api/character/240",
         "https://rickandmortyapi.com/api/character/246",
         "https://rickandmortyapi.com/api/character/272",
@@ -1002,9 +973,7 @@
       "characters": [
         "https://rickandmortyapi.com/api/character/1",
         "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
         "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
         "https://rickandmortyapi.com/api/character/8",
         "https://rickandmortyapi.com/api/character/18",
         "https://rickandmortyapi.com/api/character/22",
@@ -1086,7 +1055,6 @@
         "https://rickandmortyapi.com/api/character/67",
         "https://rickandmortyapi.com/api/character/147",
         "https://rickandmortyapi.com/api/character/149",
-        "https://rickandmortyapi.com/api/character/179",
         "https://rickandmortyapi.com/api/character/180",
         "https://rickandmortyapi.com/api/character/242",
         "https://rickandmortyapi.com/api/character/244",
@@ -1114,11 +1082,9 @@
         "https://rickandmortyapi.com/api/character/4",
         "https://rickandmortyapi.com/api/character/5",
         "https://rickandmortyapi.com/api/character/58",
-        "https://rickandmortyapi.com/api/character/179",
         "https://rickandmortyapi.com/api/character/180",
         "https://rickandmortyapi.com/api/character/185",
         "https://rickandmortyapi.com/api/character/190",
-        "https://rickandmortyapi.com/api/character/239",
         "https://rickandmortyapi.com/api/character/240",
         "https://rickandmortyapi.com/api/character/244",
         "https://rickandmortyapi.com/api/character/245",
@@ -1167,10 +1133,9 @@
         "https://rickandmortyapi.com/api/character/3",
         "https://rickandmortyapi.com/api/character/4",
         "https://rickandmortyapi.com/api/character/5",
+        "https://rickandmortyapi.com/api/character/179",
         "https://rickandmortyapi.com/api/character/180",
-        "https://rickandmortyapi.com/api/character/239",
         "https://rickandmortyapi.com/api/character/242",
-        "https://rickandmortyapi.com/api/character/365",
         "https://rickandmortyapi.com/api/character/494",
         "https://rickandmortyapi.com/api/character/495",
         "https://rickandmortyapi.com/api/character/496",
@@ -1250,7 +1215,6 @@
         "https://rickandmortyapi.com/api/character/2",
         "https://rickandmortyapi.com/api/character/3",
         "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
         "https://rickandmortyapi.com/api/character/244",
         "https://rickandmortyapi.com/api/character/544",
         "https://rickandmortyapi.com/api/character/545",
@@ -1345,11 +1309,7 @@
       "characters": [
         "https://rickandmortyapi.com/api/character/1",
         "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/7",
-        "https://rickandmortyapi.com/api/character/343",
+        "https://rickandmortyapi.com/api/character/47",
         "https://rickandmortyapi.com/api/character/593",
         "https://rickandmortyapi.com/api/character/594",
         "https://rickandmortyapi.com/api/character/595",
@@ -1436,9 +1396,7 @@
         "https://rickandmortyapi.com/api/character/3",
         "https://rickandmortyapi.com/api/character/4",
         "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/179",
         "https://rickandmortyapi.com/api/character/180",
-        "https://rickandmortyapi.com/api/character/239",
         "https://rickandmortyapi.com/api/character/240",
         "https://rickandmortyapi.com/api/character/648",
         "https://rickandmortyapi.com/api/character/649",
@@ -1490,9 +1448,6 @@
         "https://rickandmortyapi.com/api/character/4",
         "https://rickandmortyapi.com/api/character/5",
         "https://rickandmortyapi.com/api/character/107",
-        "https://rickandmortyapi.com/api/character/179",
-        "https://rickandmortyapi.com/api/character/331",
-        "https://rickandmortyapi.com/api/character/343",
         "https://rickandmortyapi.com/api/character/344",
         "https://rickandmortyapi.com/api/character/592",
         "https://rickandmortyapi.com/api/character/667",
@@ -1515,7 +1470,6 @@
         "https://rickandmortyapi.com/api/character/3",
         "https://rickandmortyapi.com/api/character/4",
         "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/179",
         "https://rickandmortyapi.com/api/character/180",
         "https://rickandmortyapi.com/api/character/672",
         "https://rickandmortyapi.com/api/character/673",
@@ -1748,8 +1702,6 @@
         "https://rickandmortyapi.com/api/character/5",
         "https://rickandmortyapi.com/api/character/47",
         "https://rickandmortyapi.com/api/character/137",
-        "https://rickandmortyapi.com/api/character/331",
-        "https://rickandmortyapi.com/api/character/343",
         "https://rickandmortyapi.com/api/character/592",
         "https://rickandmortyapi.com/api/character/779",
         "https://rickandmortyapi.com/api/character/780",
@@ -1771,8 +1723,6 @@
       "characters": [
         "https://rickandmortyapi.com/api/character/1",
         "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
         "https://rickandmortyapi.com/api/character/5",
         "https://rickandmortyapi.com/api/character/787",
         "https://rickandmortyapi.com/api/character/788",
@@ -1843,10 +1793,14 @@
       "air_date": "2022-09-04",
       "episode": "S06E01",
       "characters": [
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/94"
+        "https://rickandmortyapi.com/api/character/1",
+        "https://rickandmortyapi.com/api/character/1150570841",
+        "https://rickandmortyapi.com/api/character/1216042259",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1520613161",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/6/episode/1",
       "created": ""
@@ -1857,9 +1811,15 @@
       "air_date": "2022-09-11",
       "episode": "S06E02",
       "characters": [
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5"
+        "https://rickandmortyapi.com/api/character/1",
+        "https://rickandmortyapi.com/api/character/1066315533",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1420116701",
+        "https://rickandmortyapi.com/api/character/1430696813",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1911624752",
+        "https://rickandmortyapi.com/api/character/1961520822"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/6/episode/2",
       "created": ""
@@ -1870,10 +1830,13 @@
       "air_date": "2022-09-18",
       "episode": "S06E03",
       "characters": [
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/446"
+        "https://rickandmortyapi.com/api/character/1",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1271046989",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1761607025",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/6/episode/3",
       "created": ""
@@ -1884,10 +1847,12 @@
       "air_date": "2022-09-25",
       "episode": "S06E04",
       "characters": [
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/137"
+        "https://rickandmortyapi.com/api/character/1",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1832107115",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/6/episode/4",
       "created": ""
@@ -1898,9 +1863,18 @@
       "air_date": "2022-10-02",
       "episode": "S06E05",
       "characters": [
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5"
+        "https://rickandmortyapi.com/api/character/1",
+        "https://rickandmortyapi.com/api/character/1082515631",
+        "https://rickandmortyapi.com/api/character/1133062390",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1456017639",
+        "https://rickandmortyapi.com/api/character/1469661207",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1558670249",
+        "https://rickandmortyapi.com/api/character/1627995673",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1794333417",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/6/episode/5",
       "created": ""
@@ -1911,10 +1885,19 @@
       "air_date": "2022-10-09",
       "episode": "S06E06",
       "characters": [
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/239"
+        "https://rickandmortyapi.com/api/character/1",
+        "https://rickandmortyapi.com/api/character/1046689023",
+        "https://rickandmortyapi.com/api/character/1058114644",
+        "https://rickandmortyapi.com/api/character/1186925944",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1307863589",
+        "https://rickandmortyapi.com/api/character/1345876167",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1544981246",
+        "https://rickandmortyapi.com/api/character/1710440298",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1854657044",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/6/episode/6",
       "created": ""
@@ -1925,11 +1908,23 @@
       "air_date": "2022-11-20",
       "episode": "S06E07",
       "characters": [
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/608",
-        "https://rickandmortyapi.com/api/character/625"
+        "https://rickandmortyapi.com/api/character/1",
+        "https://rickandmortyapi.com/api/character/1098283416",
+        "https://rickandmortyapi.com/api/character/1156334498",
+        "https://rickandmortyapi.com/api/character/1217616769",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1238391281",
+        "https://rickandmortyapi.com/api/character/1366683534",
+        "https://rickandmortyapi.com/api/character/1451929415",
+        "https://rickandmortyapi.com/api/character/1456559069",
+        "https://rickandmortyapi.com/api/character/1460408709",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1739427986",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1886036742",
+        "https://rickandmortyapi.com/api/character/1911624752",
+        "https://rickandmortyapi.com/api/character/1961867052",
+        "https://rickandmortyapi.com/api/character/1986060957"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/6/episode/7",
       "created": ""
@@ -1940,11 +1935,19 @@
       "air_date": "2022-11-27",
       "episode": "S06E08",
       "characters": [
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/239",
-        "https://rickandmortyapi.com/api/character/672"
+        "https://rickandmortyapi.com/api/character/1",
+        "https://rickandmortyapi.com/api/character/1058114644",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1354552765",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1560436425",
+        "https://rickandmortyapi.com/api/character/1653070225",
+        "https://rickandmortyapi.com/api/character/1658173886",
+        "https://rickandmortyapi.com/api/character/1681470478",
+        "https://rickandmortyapi.com/api/character/1718725093",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1911624752",
+        "https://rickandmortyapi.com/api/character/1987691389"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/6/episode/8",
       "created": ""
@@ -1955,9 +1958,18 @@
       "air_date": "2022-12-04",
       "episode": "S06E09",
       "characters": [
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5"
+        "https://rickandmortyapi.com/api/character/1",
+        "https://rickandmortyapi.com/api/character/1045309078",
+        "https://rickandmortyapi.com/api/character/1060911827",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1453098721",
+        "https://rickandmortyapi.com/api/character/1464346484",
+        "https://rickandmortyapi.com/api/character/1469661207",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1627995673",
+        "https://rickandmortyapi.com/api/character/1727832740",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/6/episode/9",
       "created": ""
@@ -1968,9 +1980,13 @@
       "air_date": "2022-12-11",
       "episode": "S06E10",
       "characters": [
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5"
+        "https://rickandmortyapi.com/api/character/1",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1307863589",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1854657044",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/6/episode/10",
       "created": ""
@@ -1981,12 +1997,22 @@
       "air_date": "2023-10-15",
       "episode": "S07E01",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/47"
+        "https://rickandmortyapi.com/api/character/331",
+        "https://rickandmortyapi.com/api/character/1037386789",
+        "https://rickandmortyapi.com/api/character/1047359651",
+        "https://rickandmortyapi.com/api/character/1080748383",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1328461209",
+        "https://rickandmortyapi.com/api/character/1435692371",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1666963270",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1700812773",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1909925308",
+        "https://rickandmortyapi.com/api/character/1911624752",
+        "https://rickandmortyapi.com/api/character/1959640012"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/7/episode/1",
       "created": ""
@@ -1997,12 +2023,15 @@
       "air_date": "2023-10-22",
       "episode": "S07E02",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/137"
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1324708194",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1565341384",
+        "https://rickandmortyapi.com/api/character/1627995673",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1832107115",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/7/episode/2",
       "created": ""
@@ -2013,12 +2042,17 @@
       "air_date": "2023-10-29",
       "episode": "S07E03",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/372"
+        "https://rickandmortyapi.com/api/character/1095361478",
+        "https://rickandmortyapi.com/api/character/1174875163",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1307863589",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1775961517",
+        "https://rickandmortyapi.com/api/character/1854657044",
+        "https://rickandmortyapi.com/api/character/1911624752",
+        "https://rickandmortyapi.com/api/character/1987691389"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/7/episode/3",
       "created": ""
@@ -2029,12 +2063,16 @@
       "air_date": "2023-11-05",
       "episode": "S07E04",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/257"
+        "https://rickandmortyapi.com/api/character/437",
+        "https://rickandmortyapi.com/api/character/1204963791",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1529037147",
+        "https://rickandmortyapi.com/api/character/1664615901",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/7/episode/4",
       "created": ""
@@ -2045,12 +2083,16 @@
       "air_date": "2023-11-12",
       "episode": "S07E05",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/327"
+        "https://rickandmortyapi.com/api/character/94",
+        "https://rickandmortyapi.com/api/character/1187265939",
+        "https://rickandmortyapi.com/api/character/1199019955",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1330559624",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/7/episode/5",
       "created": ""
@@ -2061,14 +2103,17 @@
       "air_date": "2023-11-19",
       "episode": "S07E06",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/47",
-        "https://rickandmortyapi.com/api/character/257",
-        "https://rickandmortyapi.com/api/character/356"
+        "https://rickandmortyapi.com/api/character/1047359651",
+        "https://rickandmortyapi.com/api/character/1071173514",
+        "https://rickandmortyapi.com/api/character/1204963791",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1409561824",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1495846371",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/7/episode/6",
       "created": ""
@@ -2079,13 +2124,16 @@
       "air_date": "2023-11-26",
       "episode": "S07E07",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/251",
-        "https://rickandmortyapi.com/api/character/257"
+        "https://rickandmortyapi.com/api/character/1204963791",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1360177292",
+        "https://rickandmortyapi.com/api/character/1451447482",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1857448723",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/7/episode/7",
       "created": ""
@@ -2096,14 +2144,21 @@
       "air_date": "2023-12-03",
       "episode": "S07E08",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/212",
-        "https://rickandmortyapi.com/api/character/239",
-        "https://rickandmortyapi.com/api/character/257"
+        "https://rickandmortyapi.com/api/character/162",
+        "https://rickandmortyapi.com/api/character/1058114644",
+        "https://rickandmortyapi.com/api/character/1204963791",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1307863589",
+        "https://rickandmortyapi.com/api/character/1330559624",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1564525882",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1818345078",
+        "https://rickandmortyapi.com/api/character/1854657044",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1902668425",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/7/episode/8",
       "created": ""
@@ -2114,11 +2169,17 @@
       "air_date": "2023-12-10",
       "episode": "S07E09",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5"
+        "https://rickandmortyapi.com/api/character/1071173514",
+        "https://rickandmortyapi.com/api/character/1199019955",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1295521160",
+        "https://rickandmortyapi.com/api/character/1330559624",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1872299241",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/7/episode/9",
       "created": ""
@@ -2129,13 +2190,14 @@
       "air_date": "2023-12-17",
       "episode": "S07E10",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/94",
-        "https://rickandmortyapi.com/api/character/244"
+        "https://rickandmortyapi.com/api/character/1091033661",
+        "https://rickandmortyapi.com/api/character/1150570841",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1879544810",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/7/episode/10",
       "created": ""
@@ -2146,12 +2208,14 @@
       "air_date": "2025-05-25",
       "episode": "S08E01",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/271"
+        "https://rickandmortyapi.com/api/character/1071173514",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1911624752",
+        "https://rickandmortyapi.com/api/character/1924780251"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/8/episode/1",
       "created": ""
@@ -2162,13 +2226,19 @@
       "air_date": "2025-06-01",
       "episode": "S08E02",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/47",
-        "https://rickandmortyapi.com/api/character/257"
+        "https://rickandmortyapi.com/api/character/1021525325",
+        "https://rickandmortyapi.com/api/character/1031218330",
+        "https://rickandmortyapi.com/api/character/1047359651",
+        "https://rickandmortyapi.com/api/character/1204963791",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1261186797",
+        "https://rickandmortyapi.com/api/character/1364705969",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1616512685",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/8/episode/2",
       "created": ""
@@ -2179,11 +2249,11 @@
       "air_date": "2025-06-08",
       "episode": "S08E03",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5"
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/8/episode/3",
       "created": ""
@@ -2194,12 +2264,14 @@
       "air_date": "2025-06-15",
       "episode": "S08E04",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/257"
+        "https://rickandmortyapi.com/api/character/1204963791",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1849702169",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/8/episode/4",
       "created": ""
@@ -2210,12 +2282,28 @@
       "air_date": "2025-06-22",
       "episode": "S08E05",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/257"
+        "https://rickandmortyapi.com/api/character/1002837920",
+        "https://rickandmortyapi.com/api/character/1030247893",
+        "https://rickandmortyapi.com/api/character/1103081882",
+        "https://rickandmortyapi.com/api/character/1204963791",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1234090048",
+        "https://rickandmortyapi.com/api/character/1284230551",
+        "https://rickandmortyapi.com/api/character/1330559624",
+        "https://rickandmortyapi.com/api/character/1390905269",
+        "https://rickandmortyapi.com/api/character/1478687164",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1582177833",
+        "https://rickandmortyapi.com/api/character/1658201508",
+        "https://rickandmortyapi.com/api/character/1668499788",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1853680726",
+        "https://rickandmortyapi.com/api/character/1891009926",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1911624752",
+        "https://rickandmortyapi.com/api/character/1942960711",
+        "https://rickandmortyapi.com/api/character/1983789029"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/8/episode/5",
       "created": ""
@@ -2226,11 +2314,13 @@
       "air_date": "2025-06-29",
       "episode": "S08E06",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5"
+        "https://rickandmortyapi.com/api/character/1012883459",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/8/episode/6",
       "created": ""
@@ -2241,12 +2331,15 @@
       "air_date": "2025-07-06",
       "episode": "S08E07",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/257"
+        "https://rickandmortyapi.com/api/character/1204963791",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1257451396",
+        "https://rickandmortyapi.com/api/character/1398345668",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/8/episode/7",
       "created": ""
@@ -2257,12 +2350,12 @@
       "air_date": "2025-07-13",
       "episode": "S08E08",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/257"
+        "https://rickandmortyapi.com/api/character/1204963791",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/8/episode/8",
       "created": ""
@@ -2273,12 +2366,16 @@
       "air_date": "2025-07-20",
       "episode": "S08E09",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/230"
+        "https://rickandmortyapi.com/api/character/1071173514",
+        "https://rickandmortyapi.com/api/character/1078251209",
+        "https://rickandmortyapi.com/api/character/1168388033",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1854065399",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/8/episode/9",
       "created": ""
@@ -2289,12 +2386,21 @@
       "air_date": "2025-07-27",
       "episode": "S08E10",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/244"
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1306663524",
+        "https://rickandmortyapi.com/api/character/1319338177",
+        "https://rickandmortyapi.com/api/character/1451890310",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1491652648",
+        "https://rickandmortyapi.com/api/character/1644486132",
+        "https://rickandmortyapi.com/api/character/1666963270",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1800057235",
+        "https://rickandmortyapi.com/api/character/1803402841",
+        "https://rickandmortyapi.com/api/character/1879544810",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/8/episode/10",
       "created": ""
@@ -2305,11 +2411,17 @@
       "air_date": "2026-05-24",
       "episode": "S09E01",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5"
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1408673331",
+        "https://rickandmortyapi.com/api/character/1436047093",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1711738912",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1791486287",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1911624752",
+        "https://rickandmortyapi.com/api/character/1993803749"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/9/episode/1",
       "created": ""
@@ -2320,11 +2432,17 @@
       "air_date": "2026-05-31",
       "episode": "S09E02",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5"
+        "https://rickandmortyapi.com/api/character/1050084791",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1265867049",
+        "https://rickandmortyapi.com/api/character/1347095656",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1679522095",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1902264831",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/9/episode/2",
       "created": ""
@@ -2335,11 +2453,14 @@
       "air_date": "2026-06-07",
       "episode": "S09E03",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5"
+        "https://rickandmortyapi.com/api/character/1038409612",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1792441484",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/9/episode/3",
       "created": ""
@@ -2350,11 +2471,13 @@
       "air_date": "2026-06-14",
       "episode": "S09E04",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5"
+        "https://rickandmortyapi.com/api/character/1000975518",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/9/episode/4",
       "created": ""
@@ -2365,11 +2488,14 @@
       "air_date": "2026-06-21",
       "episode": "S09E05",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5"
+        "https://rickandmortyapi.com/api/character/1133057263",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1656576592",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/9/episode/5",
       "created": ""
@@ -2380,11 +2506,14 @@
       "air_date": "2026-06-28",
       "episode": "S09E06",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5"
+        "https://rickandmortyapi.com/api/character/1204145455",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1309145786",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/9/episode/6",
       "created": ""
@@ -2395,11 +2524,15 @@
       "air_date": "2026-07-05",
       "episode": "S09E07",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5"
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1601826773",
+        "https://rickandmortyapi.com/api/character/1647604077",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1811684926",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/9/episode/7",
       "created": ""
@@ -2410,12 +2543,13 @@
       "air_date": "2026-07-12",
       "episode": "S09E08",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/239"
+        "https://rickandmortyapi.com/api/character/1058114644",
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/9/episode/8",
       "created": ""
@@ -2426,11 +2560,12 @@
       "air_date": "2026-07-19",
       "episode": "S09E09",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5"
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/9/episode/9",
       "created": ""
@@ -2441,12 +2576,17 @@
       "air_date": "2026-07-26",
       "episode": "S09E10",
       "characters": [
-        "https://rickandmortyapi.com/api/character/1",
-        "https://rickandmortyapi.com/api/character/2",
-        "https://rickandmortyapi.com/api/character/3",
-        "https://rickandmortyapi.com/api/character/4",
-        "https://rickandmortyapi.com/api/character/5",
-        "https://rickandmortyapi.com/api/character/244"
+        "https://rickandmortyapi.com/api/character/1223364393",
+        "https://rickandmortyapi.com/api/character/1282474936",
+        "https://rickandmortyapi.com/api/character/1357628580",
+        "https://rickandmortyapi.com/api/character/1481621845",
+        "https://rickandmortyapi.com/api/character/1686028351",
+        "https://rickandmortyapi.com/api/character/1770923316",
+        "https://rickandmortyapi.com/api/character/1788636133",
+        "https://rickandmortyapi.com/api/character/1879544810",
+        "https://rickandmortyapi.com/api/character/1886852940",
+        "https://rickandmortyapi.com/api/character/1892009019",
+        "https://rickandmortyapi.com/api/character/1911624752"
       ],
       "url": "https://www.themoviedb.org/tv/60625/season/9/episode/10",
       "created": ""
